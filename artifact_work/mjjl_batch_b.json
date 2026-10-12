@@ -1,0 +1,677 @@
+{
+  "batch": "B",
+  "interface": "MJJL",
+  "marketplace": "US",
+  "as_of": "2026-10-09",
+  "rule": "V4.0: price $5-$40, monthly child-ASIN units >50 and <1000, listing age <10 months, FBA fee available, verified package data, screening margin >40%; current fulfillment need not be FBA if a transfer-to-FBA scenario can be costed; missing core fields = REVIEW.",
+  "calls_used": 64,
+  "directions": [
+    {
+      "keyword": "kinusaiga patterns",
+      "search_terms": ["kinusaiga patterns", "kinusaiga"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HD7386FS",
+          "title": "DIY No-Sew Kinusaiga Fabric Art Kit with Frame and Tools",
+          "price_usd": 18.98,
+          "monthly_units_mjjl": 298,
+          "fulfillment": "FBM",
+          "listing_date_epoch_ms": 1786492800000,
+          "package_weight": "n.a.",
+          "package_dimensions": "n.a.",
+          "status": "REVIEW",
+          "reason": "月销与售价在区间内；当前FBM并非硬性淘汰项，但包装实重/尺寸及可信FBA费用缺失，无法计算转FBA利润；且月销仍需子体核验。"
+        },
+        {
+          "asin": "B0HDT8S3DZ",
+          "title": "WGOHNUAHA Premium No-Sew Kinusaiga Fabric Art Kit for Adults",
+          "price_usd": 16.98,
+          "monthly_units_mjjl": 260,
+          "fulfillment": "FBM",
+          "listing_date_epoch_ms": 1786665600000,
+          "package_weight": "n.a.",
+          "package_dimensions": "n.a.",
+          "status": "REVIEW",
+          "reason": "当前FBM并非硬性淘汰项，但包装实重/尺寸及可信FBA费用缺失，无法计算转FBA利润；且月销仍需子体核验。"
+        }
+      ],
+      "conclusion": "2款当前FBM候选重分类REVIEW：需补子体月销、包装及FBA费用，暂未有利润PASS；PARTIAL。"
+    },
+    {
+      "keyword": "suncatcher puzzle",
+      "search_terms": ["suncatcher puzzle", "suncatcher"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HJC6G5V9",
+          "title": "Acrylic Suncatcher Puzzle, Morning in Bloom",
+          "price_usd": 49.99,
+          "monthly_units_mjjl": 872,
+          "fulfillment": "FBM",
+          "listing_date_epoch_ms": 1789084800000,
+          "package_weight": "2.2 pounds",
+          "package_dimensions": "15.4 x 15.4 x 0.8 inches",
+          "status": "FAIL",
+          "reason": "月销与上架时间看似合格，但售价 $49.99 超过 $40 硬门槛，且为 FBM；不计算利润 PASS。"
+        },
+        {
+          "asin": "B0GYRWZKD8",
+          "title": "Acrylic Jigsaw Puzzle Suncatcher, Stained Glass Suncatcher Puzzle",
+          "price_usd": 16.99,
+          "monthly_units_mjjl": 2932,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1779235200000,
+          "package_weight": "0.75 pounds",
+          "package_dimensions": "9.3 x 8.9 x 1.2 inches",
+          "status": "FAIL",
+          "reason": "月销 2,932 已达到/超过 1,000 硬门槛；即使包装数据齐全也不能通过。"
+        }
+      ],
+      "conclusion": "候选均触发月销或售价/FBA硬门槛；PARTIAL。"
+    },
+    {
+      "keyword": "bee watering station",
+      "search_terms": ["bee watering station", "bee watering", "bee water feeder"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0H3C47158",
+          "title": "6pcs Ceramic Mini Pollinator Watering Station for Garden, Bee & Butterfly Water Drinking Cups",
+          "price_usd": 16.99,
+          "monthly_units_mjjl": 203,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1780358400000,
+          "fba_usd": 4.76,
+          "package_weight_keepa": "0.49 pounds",
+          "package_dimensions_keepa": "10.5 x 3.5 x 3.2 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.3212,
+          "first_mile_usd": 0.72,
+          "screening_margin": "44.8%",
+          "status": "REVIEW",
+          "reason": "近义词严格匹配得到相关商品；竞争接口月销 203、FBA、售价及上架时间合格，Keepa 包装字段已核验，静态毛利约 44.8%；asin_prediction 返回空字段，月销未能二次核验。"
+        },
+        {
+          "asin": "B0GGH8F7NP",
+          "title": "Abtanx 4 Pack Bee Watering Station, Bee Feeder Metal Butterfly Water Feeder",
+          "price_usd": 17.99,
+          "monthly_units_mjjl": 191,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1773187200000,
+          "fba_usd": 5.61,
+          "package_weight_keepa": "1.41 pounds",
+          "package_dimensions_keepa": "8.5 x 4 x 3.7 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.6396,
+          "first_mile_usd": 1.43,
+          "screening_margin": "37.9%",
+          "status": "FAIL",
+          "reason": "静态 V4.0 毛利约 37.9% ≤ 40%，即使月销 191 在区间内也不能通过。"
+        }
+      ],
+      "conclusion": "补查近义词后找到 1 款静态利润达标但待月销核验的 REVIEW，另 1 款毛利不达标 FAIL。"
+    },
+    {
+      "keyword": "microwave cover",
+      "search_terms": ["microwave cover", "microwave splatter cover", "microwave splatter guard"],
+      "status": "PARTIAL",
+      "candidates": [],
+      "conclusion": "返回结果主要为微波炉整机、床垫罩和其他 cover 词商品，未发现与微波炉防溅罩严格匹配且满足硬门槛的候选。"
+    },
+    {
+      "keyword": "screw covers",
+      "search_terms": ["screw covers", "screw cap covers", "screw hole caps"],
+      "status": "PARTIAL",
+      "candidates": [],
+      "conclusion": "返回结果被乳贴、枕套、液体螺纹胶等宽泛 cover/cap 结果主导；未保留不相关 ASIN，暂无合格候选。"
+    },
+    {
+      "keyword": "mini sewing kit",
+      "search_terms": ["mini sewing kit"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HDKP8LNP",
+          "title": "Hand Held Sewing Machine for Adults & Beginners, with Orange Leather Storage Case and 112 PCS Sewing Kit",
+          "price_usd": 38.98,
+          "monthly_units_mjjl": 896,
+          "fulfillment": "NA",
+          "listing_date_epoch_ms": 1787961600000,
+          "fba_usd": 6.13,
+          "package_weight": "2.18 pounds",
+          "package_dimensions": "9.9 x 6.3 x 4.7 inches",
+          "prediction_check": "ERROR_PREDICT",
+          "status": "REVIEW",
+          "reason": "售价/月销/上架时间及包装字段看似可用，但 MJJL fulfillment 返回 NA，无法确认 FBA；asin_prediction 亦返回 ERROR_PREDICT，不能计算最终毛利 PASS。"
+        },
+        {
+          "asin": "B0HFZFW49C",
+          "title": "Handheld Sewing Machine Heavy Duty with 110-Piece Sewing Kit",
+          "price_usd": 39.8,
+          "monthly_units_mjjl": 1508,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1787529600000,
+          "fba_usd": 6.13,
+          "package_weight": "2.12 pounds",
+          "package_dimensions": "10 x 6.4 x 4.6 inches",
+          "status": "FAIL",
+          "reason": "月销 1,508 ≥ 1,000，触发硬门槛。"
+        }
+      ],
+      "conclusion": "无可确认 FBA 且完整通过利润门槛的 2 款；1 款 REVIEW、1 款 FAIL。"
+    },
+    {
+      "keyword": "monitor memo board",
+      "search_terms": ["monitor memo board"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0BY84SYRJ",
+          "title": "Zonon 12 Pieces Monitor Memo Board for Computer Transparent Acrylic",
+          "price_usd": 28.99,
+          "monthly_units_mjjl": 386,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1679184000000,
+          "fba_usd": 5.61,
+          "package_weight": "1.48 pounds",
+          "package_dimensions": "11.3 x 5 x 1.2 inches",
+          "prediction_check": "ERROR_PREDICT",
+          "status": "FAIL",
+          "reason": "月销在区间内且 FBA/包装数据齐全，但上架时间已超过 10 个月；触发 listing-age 硬门槛。"
+        },
+        {
+          "asin": "B0F8B95NCT",
+          "title": "Monitor Memo Board Holder 14x5, Office Organization Memo Holders",
+          "price_usd": 12.99,
+          "monthly_units_mjjl": 2643,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1753833600000,
+          "fba_usd": 3.66,
+          "package_weight": "0.49 pounds",
+          "package_dimensions": "14.1 x 5.5 x 0.7 inches",
+          "status": "FAIL",
+          "reason": "月销 2,643 ≥ 1,000，触发硬门槛。"
+        }
+      ],
+      "conclusion": "无通过候选；分别因上架年龄和月销超限 FAIL。"
+    },
+    {
+      "keyword": "bar mats for countertop",
+      "search_terms": ["bar mats for countertop"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0DJQX91DQ",
+          "title": "4 Pcs Black Bar Mats for Countertop, 18 x 12 Inch Rubber Coffee Bar Mat",
+          "price_usd": 29.99,
+          "monthly_units_mjjl": 829,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1732665600000,
+          "fba_usd": 6.9,
+          "package_weight": "2.91 pounds",
+          "package_dimensions": "13.1 x 9.6 x 1.7 inches",
+          "status": "FAIL",
+          "reason": "月销/售价/FBA及包装数据满足部分门槛，但上架时间超过 10 个月。"
+        },
+        {
+          "asin": "B0DCMM38T3",
+          "title": "4 Pcs Black Bar Mats for Countertop, 18 x 12 Inch Rubber Coffee Bar Mat",
+          "price_usd": 29.99,
+          "monthly_units_mjjl": 756,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1725408000000,
+          "fba_usd": 7.89,
+          "package_weight": "5.64 pounds",
+          "package_dimensions": "13.5 x 13.1 x 2.5 inches",
+          "status": "FAIL",
+          "reason": "上架时间超过 10 个月；同时该 ASIN 的 MJJL FBA/包装信息不足以支持新的利润计算。"
+        }
+      ],
+      "conclusion": "无通过候选；相关商品均超过上架年龄硬门槛。"
+    },
+    {
+      "keyword": "purse charms for handbags",
+      "search_terms": ["purse charms for handbags"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0H4LM59LX",
+          "title": "Sbredit Bag Charm for Women, Stylish Purse Charms for Handbags",
+          "price_usd": 19.99,
+          "monthly_units_mjjl": 1762,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1783555200000,
+          "fba_usd": 3.86,
+          "package_weight": "0.11 pounds",
+          "package_dimensions": "5.1 x 2.8 x 0.8 inches",
+          "status": "FAIL",
+          "reason": "月销 1,762 ≥ 1,000，触发硬门槛。"
+        },
+        {
+          "asin": "B0H2CSDFJJ",
+          "title": "Bag Charm Keychain, Purse Charms Accessories for Women Handbags",
+          "price_usd": 15.99,
+          "monthly_units_mjjl": 1978,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1781136000000,
+          "fba_usd": 3.86,
+          "package_weight": "0.2 pounds",
+          "package_dimensions": "5 x 2.9 x 1 inches",
+          "status": "FAIL",
+          "reason": "月销 1,978 ≥ 1,000，触发硬门槛。"
+        }
+      ],
+      "conclusion": "无通过候选；相关候选月销均超上限。"
+    },
+    {
+      "keyword": "googly eyes for crafts",
+      "search_terms": ["googly eyes for crafts"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0C6Q3YL5L",
+          "title": "2500PCS Googly Eyes Self Adhesive for Crafts",
+          "price_usd": 9.99,
+          "monthly_units_mjjl": 1442,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1687996800000,
+          "fba_usd": 3.5,
+          "package_weight": "0.55 pounds",
+          "package_dimensions": "10.4 x 9 x 1 inches",
+          "status": "FAIL",
+          "reason": "月销 1,442 ≥ 1,000，且上架时间超过 10 个月。"
+        },
+        {
+          "asin": "B0BYDCZ795",
+          "title": "7 Inches Giant Googly Wiggle Eyes Self Adhesive for DIY Crafts",
+          "price_usd": 8.99,
+          "monthly_units_mjjl": 1518,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1684108800000,
+          "fba_usd": 3.5,
+          "package_weight": "0.15 pounds",
+          "package_dimensions": "7.1 x 7 x 1.9 inches",
+          "status": "FAIL",
+          "reason": "月销 1,518 ≥ 1,000，且上架时间超过 10 个月。"
+        }
+      ],
+      "conclusion": "无通过候选；相关候选月销超上限且上架过久。"
+    },
+    {
+      "keyword": "backup camera rain shield",
+      "search_terms": ["backup camera rain shield"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HHM2ZD8H",
+          "title": "4Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy",
+          "price_usd": 9.99,
+          "monthly_units_mjjl": 282,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1789084800000,
+          "fba_usd": 2.52,
+          "package_weight_keepa": "0.02 pounds",
+          "package_dimensions_keepa": "6 x 5.3 x 0.7 inches",
+          "prediction_check": "ERROR_PREDICT",
+          "chargeable_weight_kg": 0.0608,
+          "first_mile_usd": 0.14,
+          "screening_margin": "50.4%",
+          "status": "REVIEW",
+          "reason": "竞争接口月销 282、FBA、售价和 Keepa 包装字段齐全，按 V4.0 计算毛利约 50.4%；但 asin_prediction 返回 ERROR_PREDICT，月销未能二次核验，暂不标 PASS。"
+        },
+        {
+          "asin": "B0HHJC5T38",
+          "title": "4 Pcs Car Backup Camera Rain Hood Cover, Black PVC Curved Adhesive Weather Guard",
+          "price_usd": 12.99,
+          "monthly_units_mjjl": 142,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1789171200000,
+          "fba_usd": 3.44,
+          "package_weight_keepa": "0.02 pounds",
+          "package_dimensions_keepa": "5.9 x 5.7 x 0.7 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.0643,
+          "first_mile_usd": 0.14,
+          "screening_margin": "49.4%",
+          "status": "REVIEW",
+          "reason": "竞争接口月销 142、FBA、售价和 Keepa 包装字段齐全，按 V4.0 计算毛利约 49.4%；asin_prediction 返回空字段，月销无法二次核验，暂不标 PASS。"
+        }
+      ],
+      "conclusion": "发现 2 款利润计算达标但月销预测接口不可用的 REVIEW 候选；需补一次可靠月销核验后才能 PASS。"
+    },
+    {
+      "keyword": "flower arranging grid",
+      "search_terms": ["flower arranging grid"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HFVY1DQV",
+          "title": "CubeQwik Silicone Flower Arranging Grid for Vases, Reusable Bouquet Frog",
+          "price_usd": 11.99,
+          "monthly_units_mjjl": 725,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1788825600000,
+          "fba_usd": 3.44,
+          "package_weight_keepa": "0.07 pounds",
+          "package_dimensions_keepa": "4.8 x 4.8 x 0.7 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.0440,
+          "first_mile_usd": 0.10,
+          "screening_margin": "47.5%",
+          "status": "REVIEW",
+          "reason": "竞争接口月销 725、FBA、售价和 Keepa 包装字段齐全，按 V4.0 计算毛利约 47.5%；asin_prediction 返回空字段，月销无法二次核验，暂不标 PASS。"
+        },
+        {
+          "asin": "B0H3Q58BQ9",
+          "title": "Silicone Flower Arranging Grid, Flower Stem Support Grid, 2 Pack",
+          "price_usd": 13.99,
+          "monthly_units_mjjl": 294,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1780963200000,
+          "fba_usd": 3.44,
+          "package_weight_keepa": "0.02 pounds",
+          "package_dimensions_keepa": "4.4 x 3.4 x 0.7 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.0286,
+          "first_mile_usd": 0.06,
+          "screening_margin": "52.0%",
+          "status": "REVIEW",
+          "reason": "竞争接口月销 294、FBA、售价和 Keepa 包装字段齐全，按 V4.0 计算毛利约 52.0%；asin_prediction 返回空字段，月销无法二次核验，暂不标 PASS。"
+        }
+      ],
+      "conclusion": "发现 2 款利润计算达标但月销预测接口为空的 REVIEW 候选；需补月销核验。"
+    },
+    {
+      "keyword": "titanium cutting board",
+      "search_terms": ["titanium cutting board"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HC34Z3GW",
+          "title": "Titanium Cutting Boards for Kitchen, Pure Titanium, 24 x 16",
+          "price_usd": 79.99,
+          "monthly_units_mjjl": 5602,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1786579200000,
+          "status": "FAIL",
+          "reason": "售价 $79.99 超过 $40，且月销 5,602 ≥ 1,000。"
+        },
+        {
+          "asin": "B0DQG2VHKJ",
+          "title": "Titanium Cutting Board for Kitchen, Pure Titanium/PP, 16 x 11",
+          "price_usd": 38.99,
+          "monthly_units_mjjl": 12021,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1734134400000,
+          "status": "FAIL",
+          "reason": "月销 12,021 ≥ 1,000，且上架时间超过 10 个月。"
+        }
+      ],
+      "conclusion": "无通过候选；相关产品价格或月销/上架年龄触发硬门槛。"
+    },
+    {
+      "keyword": "cookie stamps for baking cookies",
+      "search_terms": ["cookie stamps for baking cookies"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HJ2MC8Y3",
+          "title": "4PCS Sunflower Patterned Hand Press Cookie Mold / Cookie Stamps",
+          "price_usd": 12.98,
+          "monthly_units_mjjl": 89,
+          "fulfillment_competitor": "NA",
+          "listing_date_epoch_ms": 1789084800000,
+          "fba_usd": "n.a.",
+          "package_weight_keepa": "0.23 pounds",
+          "package_dimensions_keepa": "9 x 9 x 5 inches",
+          "prediction_check": "not called",
+          "status": "REVIEW",
+          "reason": "售价、月销和上架时间满足区间，Keepa 已补齐包装字段；但 MJJL fulfillment/FBA 返回 NA，无法确认 FBA 费用与利润，不能 PASS。"
+        },
+        {
+          "asin": "B0CRHCKG8M",
+          "title": "Concha Cutter Mexican Bread Mold / Cookie Stamps for Baking Cookies",
+          "price_usd": 9.99,
+          "monthly_units_mjjl": 471,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1707696000000,
+          "fba_usd": 3.24,
+          "package_weight": "0.33 pounds",
+          "package_dimensions": "5 x 4.5 x 1.8 inches",
+          "status": "FAIL",
+          "reason": "上架时间超过 10 个月。"
+        }
+      ],
+      "conclusion": "1 款 REVIEW（FBA/FBA费用缺失），1 款因上架年龄 FAIL。"
+    },
+    {
+      "keyword": "screw rivets",
+      "search_terms": ["screw rivets"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0GBWRC9W8",
+          "title": "110 Sets Matte Black Chicago Screws / Leather Rivets Assorted Kit",
+          "price_usd": 9.99,
+          "monthly_units_mjjl": 859,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1766966400000,
+          "fba_usd": 2.92,
+          "package_weight": "0.66 pounds",
+          "package_dimensions": "5.8 x 4.1 x 0.7 inches",
+          "status": "FAIL",
+          "reason": "上架时间超过 10 个月。"
+        },
+        {
+          "asin": "B0B7WNKZYZ",
+          "title": "YORANYO 110Sets Chicago Screws Leather Rivets Assorted Screw Rivets",
+          "price_usd": 13.99,
+          "monthly_units_mjjl": 601,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1662336000000,
+          "fba_usd": 4.35,
+          "package_weight": "0.54 pounds",
+          "package_dimensions": "5.8 x 4.5 x 2.2 inches",
+          "status": "FAIL",
+          "reason": "上架时间超过 10 个月。"
+        }
+      ],
+      "conclusion": "无通过候选；相关候选均超过上架年龄硬门槛。"
+    },
+    {
+      "keyword": "rice washing bowl",
+      "search_terms": ["rice washing bowl"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0FZT7PJ61",
+          "title": "304 Stainless Steel Colander and Mixing Bowl for Washing Rice",
+          "price_usd": 21.99,
+          "monthly_units_mjjl": 360,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1764374400000,
+          "fba_usd": 7.71,
+          "package_weight": "2.18 pounds",
+          "package_dimensions": "10.4 x 9.8 x 6.1 inches",
+          "status": "FAIL",
+          "reason": "月销和价格在范围内，但上架时间为 2025-11，已超过 10 个月。"
+        },
+        {
+          "asin": "B0D1VHYH6S",
+          "title": "Stainless Steel Colander 2.5QT Rice Washer Strainer with Mixing Bowl",
+          "price_usd": 16.99,
+          "monthly_units_mjjl": 361,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1715126400000,
+          "fba_usd": 6.31,
+          "package_weight": "0.79 pounds",
+          "package_dimensions": "9.3 x 9.1 x 3.9 inches",
+          "status": "FAIL",
+          "reason": "上架时间已超过 10 个月。"
+        }
+      ],
+      "conclusion": "无通过候选；相关商品均触发 listing-age 硬门槛。"
+    },
+    {
+      "keyword": "dog nose print kit",
+      "search_terms": ["dog nose print kit"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0HFX22HHM",
+          "title": "Dog Nose Print Kit, Pet Keepsake Frame with Air-Dry Clay for Dogs & Cats",
+          "price_usd": 28.99,
+          "monthly_units_mjjl": 267,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1787184000000,
+          "fba_usd": 5.76,
+          "package_weight_keepa": "1.23 pounds",
+          "package_dimensions_keepa": "11.8 x 9.5 x 2.1 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.6429,
+          "first_mile_usd": 1.44,
+          "screening_margin": "52.2%",
+          "status": "REVIEW",
+          "reason": "竞争接口的月销/FBA/售价/上架及 Keepa 包装字段齐全，毛利约 52.2%；asin_prediction 返回空字段，月销未能二次核验，暂不 PASS。"
+        },
+        {
+          "asin": "B0H1HRLCDZ",
+          "title": "15-Set Inkless Hand and Footprint Kit, Dog Nose & Paw Print Kit",
+          "price_usd": 20.99,
+          "monthly_units_mjjl": 155,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1782259200000,
+          "fba_usd": 6.02,
+          "package_weight_keepa": "1.01 pounds",
+          "package_dimensions_keepa": "13 x 7.7 x 2.7 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.7382,
+          "first_mile_usd": 1.65,
+          "screening_margin": "40.4%",
+          "status": "REVIEW",
+          "reason": "竞争接口的月销/FBA/售价/上架及 Keepa 包装字段齐全，毛利约 40.4%；asin_prediction 返回空字段，月销未能二次核验，暂不 PASS。"
+        }
+      ],
+      "conclusion": "2 款通过静态利润计算但需月销二次核验，均暂列 REVIEW。"
+    },
+    {
+      "keyword": "sun visor extender for car",
+      "search_terms": ["sun visor extender for car"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0D55VLVZN",
+          "title": "NAZZO Car Visor Extender Sun Blocker, Polarized Sunvisor Extension",
+          "price_usd": 22.99,
+          "monthly_units_mjjl": 1036,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1719964800000,
+          "status": "FAIL",
+          "reason": "月销 1,036 ≥ 1,000，且上架时间超过 10 个月。"
+        },
+        {
+          "asin": "B0G386PPDF",
+          "title": "Veharvim Sun Visor Extender for Car, Adjustable UV400 Polarized",
+          "price_usd": 22.49,
+          "monthly_units_mjjl": 1537,
+          "fulfillment": "FBA",
+          "listing_date_epoch_ms": 1766102400000,
+          "status": "FAIL",
+          "reason": "月销 1,537 ≥ 1,000，且上架时间超过 10 个月。"
+        }
+      ],
+      "conclusion": "无通过候选；相关候选月销超上限。"
+    },
+    {
+      "keyword": "turtle ramp",
+      "search_terms": ["turtle ramp"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0GYPZGR83",
+          "title": "Upgraded Hanging Turtle Basking Platform with Ramp, Built-in Food Tray",
+          "price_usd": 29.99,
+          "monthly_units_mjjl": 528,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1777852800000,
+          "fba_usd": 5.52,
+          "package_weight_keepa": "1.15 pounds",
+          "package_dimensions_keepa": "11.8 x 8.6 x 2 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.5543,
+          "first_mile_usd": 1.24,
+          "screening_margin": "54.5%",
+          "status": "REVIEW",
+          "reason": "竞争接口月销/FBA/售价/上架及 Keepa 包装字段齐全，毛利约 54.5%；asin_prediction 返回空字段，月销未能二次核验，暂不 PASS。"
+        },
+        {
+          "asin": "B0H3D92SQQ",
+          "title": "Hanging Turtle Basking Platform with Ramp & Artificial Grass Floating",
+          "price_usd": 31.67,
+          "monthly_units_mjjl": 171,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1782691200000,
+          "fba_usd": 6.31,
+          "package_weight_keepa": "1.7 pounds",
+          "package_dimensions_keepa": "12.5 x 8.1 x 3.4 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.9402,
+          "first_mile_usd": 2.11,
+          "screening_margin": "50.4%",
+          "status": "REVIEW",
+          "reason": "竞争接口月销/FBA/售价/上架及 Keepa 包装字段齐全，毛利约 50.4%；asin_prediction 返回空字段，月销未能二次核验，暂不 PASS。"
+        }
+      ],
+      "conclusion": "2 款通过静态利润计算但需月销二次核验，均暂列 REVIEW。"
+    },
+    {
+      "keyword": "sports card cleaning kit",
+      "search_terms": ["sports card cleaning kit"],
+      "status": "PARTIAL",
+      "candidates": [
+        {
+          "asin": "B0H52TP6X9",
+          "title": "RENDWP 17-in-1 Professional Card Cleaning & Polishing Kit with Polish Compound",
+          "price_usd": 26.99,
+          "monthly_units_mjjl": 227,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1781308800000,
+          "fba_usd": 5.22,
+          "package_weight_keepa": "1.19 pounds",
+          "package_dimensions_keepa": "8.6 x 5.7 x 2.7 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.5398,
+          "first_mile_usd": 1.21,
+          "screening_margin": "53.2%",
+          "status": "REVIEW",
+          "reason": "静态字段计算毛利约 53.2%，但标题含 polish compound，涉及化学成分/运输分类，且 asin_prediction 返回空字段；需合规及月销核验。"
+        },
+        {
+          "asin": "B0H5VLWCSZ",
+          "title": "TURNRISE Card Cleaning Kit with Cleaning Spray, Cloth, Brush & Polishing Tools",
+          "price_usd": 29.99,
+          "monthly_units_mjjl": 181,
+          "fulfillment_competitor": "FBA",
+          "listing_date_epoch_ms": 1785974400000,
+          "fba_usd": 5.76,
+          "package_weight_keepa": "1.63 pounds",
+          "package_dimensions_keepa": "12.1 x 8.1 x 2.3 inches",
+          "prediction_check": "NULL_FIELDS",
+          "chargeable_weight_kg": 0.7394,
+          "first_mile_usd": 1.66,
+          "screening_margin": "52.3%",
+          "status": "REVIEW",
+          "reason": "静态字段计算毛利约 52.3%，但标题含 cleaning spray，液体/化学品及危险品分类未核实，且 asin_prediction 返回空字段；需合规及月销核验。"
+        }
+      ],
+      "conclusion": "2 款静态利润达标但因清洁剂合规风险和月销预测为空列 REVIEW；不可直接 PASS。"
+    }
+  ],
+  "notes": [
+    "competitor_lookup 返回的 weight/dimension 字段不是包装实重的充分证明；对未通过硬门槛的 ASIN 未调用 keepa_info。",
+    "未调用 Sorftime；未写入共享产品库。",
+    "product_research 的 exploratory 结果出现关键词不相关行，未用于准入判断。",
+    "对 bee water feeder、microwave splatter guard、screw hole caps 做了近义词严格检索；仅 bee water feeder 产生可用相关候选。"
+  ]
+}

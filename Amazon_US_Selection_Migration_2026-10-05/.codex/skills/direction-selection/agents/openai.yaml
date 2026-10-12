@@ -1,0 +1,14 @@
+interface:
+  display_name: "方向选品"
+  short_description: "仅调用 Sorftime，按前三页三个月新品占比和客单价门槛筛选美国站蓝海方向"
+  default_prompt: "使用 $direction-selection 随机调研美国站，先排除避雷方向和历史已存在方向，再用 category_keywords 的前三页三个月新品数占比及边界新品销量占比筛选，并要求平均/中位客单价不超过40美元。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products:
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
+  allow_implicit_invocation: true
+

@@ -1,0 +1,126 @@
+{
+  "batch": "C",
+  "marketplace": "US",
+  "interface": "MJJL",
+  "verified_on": "2026-10-09",
+  "source_file": "artifact_work/mjjl_batch_c.json",
+  "scope": "Seven previously REVIEW candidates; 2026-09 child ASIN sales, current price and V4 profit gates",
+  "summary": {
+    "reviewed": 7,
+    "pass": 0,
+    "review": 1,
+    "fail": 6,
+    "additional_mjjl_calls": {"asin_sales_trend": 7, "keepa_info": 1, "asin_detail": 1, "total": 9},
+    "batch_c_cumulative_mjjl_calls": 37
+  },
+  "candidates": [
+    {
+      "asin": "B0GS1PV4TB",
+      "keyword": "card repair tools",
+      "status": "FAIL",
+      "current_price_usd": 26.99,
+      "sales_2026_09_child_units": null,
+      "listing_date_from_sales_trend": "2026-04-15",
+      "fulfillment": "FBA",
+      "reason": "The MJJL listing states polishing cream and cleaning spray. Liquid/cream composition, transport classification and leakage documentation are unverified, triggering the default complex-product-form exclusion; 2026-09 child ASIN sales are also unavailable. Parent sales (153) were not substituted.",
+      "sources": ["mjjl_asin_sales_trend"]
+    },
+    {
+      "asin": "B0GZ2DQGN3",
+      "keyword": "card repair tools",
+      "status": "FAIL",
+      "current_price_usd": 32.99,
+      "sales_2026_09_child_units": 50,
+      "listing_date_from_sales_trend": "2026-04-28",
+      "fulfillment": "FBA",
+      "reason": "2026-09 child ASIN sales equal 50, failing the strict >50 monthly-sales gate. Parent sales (94) were not substituted.",
+      "sources": ["mjjl_asin_sales_trend"]
+    },
+    {
+      "asin": "B0GRJ53PMK",
+      "keyword": "corner bread box",
+      "status": "FAIL",
+      "current_price_usd": 45.99,
+      "sales_2026_09_child_units": null,
+      "fulfillment": "FBA",
+      "reason": "Current MJJL ASIN-level price exceeds the $40 hard cap; September child sales are unavailable. Earlier competitor-list price of $38.99 was stale/conflicting and is not used.",
+      "sources": ["mjjl_asin_sales_trend"]
+    },
+    {
+      "asin": "B0GSZHLZ3B",
+      "keyword": "travel vacuum bags with pump",
+      "status": "FAIL",
+      "current_price_usd": 33.99,
+      "sales_2026_09_child_units": 5000,
+      "fulfillment": "FBA",
+      "reason": "2026-09 child ASIN sales are 5,000, exceeding the strict <1,000 gate. Cordless pump is a battery-powered form with unresolved battery/transport documentation, an additional exclusion. Parent sales (10,681) were not used.",
+      "sources": ["mjjl_asin_sales_trend"]
+    },
+    {
+      "asin": "B0GGHSBN1J",
+      "keyword": "compression packing cubes",
+      "status": "FAIL",
+      "current_price_usd": 41.99,
+      "sales_2026_09_child_units": null,
+      "listing_date_from_sales_trend": "2023-06-14",
+      "fulfillment": "FBA",
+      "reason": "Current price exceeds $40 and the ASIN-level listing date is older than 10 months; September child sales are unavailable. Earlier competitor-list age/price conflicted with this ASIN detail.",
+      "sources": ["mjjl_asin_sales_trend"]
+    },
+    {
+      "asin": "B0GSQ9F7CT",
+      "keyword": "card centering grading tool",
+      "status": "FAIL",
+      "current_price_usd": 33.99,
+      "sales_2026_09_child_units": 300,
+      "listing_date_from_sales_trend": "2026-03-14",
+      "fulfillment": "FBA",
+      "reason": "Price, listing age and September child sales pass, but the MJJL listing explicitly includes cleaning spray and polishing cream with unverified composition, transport classification and leakage controls, triggering the default complex-product-form exclusion. Parent sales (387) were not used.",
+      "sources": ["mjjl_asin_sales_trend"]
+    },
+    {
+      "asin": "B0H677NLVZ",
+      "keyword": "silicone sink splash guard",
+      "status": "REVIEW",
+      "financial_gates": "PASS",
+      "current_price_usd": 29.99,
+      "sales_2026_09_child_units": 100,
+      "listing_date_from_competitor_lookup": "2026-07-16",
+      "fulfillment": "FBA",
+      "fba_fee_usd": 4.76,
+      "actual_package_weight_kg": 0.295,
+      "package_dimensions_cm_lwh": [24.9, 8.9, 8.9],
+      "chargeable_weight_kg": 0.3287215,
+      "first_mile_usd": 0.735944,
+      "final_screening_margin": 0.586741,
+      "formula": "1 - 4.76/29.99 - 0.15 - 0.08 - 0.7359436567/29.99",
+      "reason": "V4 price, listing-age, child monthly-sales, FBA fee and calculated screening-margin gates pass. Overall status remains REVIEW under the exclusion screen: this is a silicone faucet/sink mat within a potentially saturated basic-kitchen-gadget form. The listing claims a high-back splash wall, angled self-draining channel and integrated sponge/soap holder, but those are seller claims, and similar self-draining silicone mats appeared in the exact-keyword competitor results; objective evidence of material differentiation versus commodity rivals has not been established.",
+      "sources": [
+        "mjjl_asin_sales_trend: asin.price=29.99, salesTrendPoints[2026-09].childUnitSales=100, fulfillment=FBA",
+        "mjjl_competitor_lookup: availableDate=2026-07-16",
+        "mjjl_keepa_info: pkgWeightGram=295, pkgDimensionsSize=[249,89,89] mm, fbaFees=4.76, fbaItems.pickAndPackFee=4.76",
+        "mjjl_asin_detail: seller feature claims and specific product form"
+      ]
+    }
+  ],
+  "status_corrections_to_initial_batch": [
+    {
+      "asin": "B0GTX2MWZF",
+      "keyword": "faucet mat",
+      "corrected_status": "REVIEW",
+      "reason": "Current fulfillment=NA is not a V4 hard-gate failure. Price and age appear eligible, while September child ASIN sales and package inputs were not verified. FBA fee shown in competitor lookup can be used to evaluate a possible FBA conversion after those checks."
+    },
+    {
+      "asin": "B0GZWR29MT",
+      "keyword": "grommets for fabric",
+      "corrected_status": "FAIL",
+      "reason": "The returned product is a shower curtain liner with grommets, not the requested loose fabric grommet supplies. This is a product-form mismatch; fulfillment=AMZ alone is not a V4 hard-gate failure."
+    }
+  ],
+  "notes": [
+    "No parentUnitSales value was used as child ASIN monthly sales.",
+    "MJJL competitor_lookup weight was not treated as packaged actual weight. Only explicit keepa_info pkgWeightGram/pkgDimensionsSize/fbaFees supported a financial calculation.",
+    "MJJL's precomputed competitor profit field was not used as the V4 screening margin.",
+    "No shared workbook or database was modified."
+  ]
+}

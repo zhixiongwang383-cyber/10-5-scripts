@@ -1,0 +1,13 @@
+interface:
+  display_name: 选品数据库导入
+  short_description: 预览导入美国站方向记录，维护第二子表 ASIN 产品模板
+  default_prompt: 使用 $product-database-import 预览最近24小时的方向记录，供我选择导入共享查重数据库。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

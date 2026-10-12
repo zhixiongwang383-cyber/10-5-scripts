@@ -1,0 +1,10 @@
+import fs from "node:fs/promises";
+import { FileBlob, SpreadsheetFile } from "@oai/artifact-tool";
+const path="E:/10.5-脚本/shared-direction-database-us-working.xlsx";
+const wb=await SpreadsheetFile.importXlsx(await FileBlob.load(path));
+const table=await wb.inspect({kind:"table",sheetId:"产品库_ASIN模板",range:"A137:AO147",include:"values,formulas",tableMaxRows:12,tableMaxCols:41,maxChars:24000});
+console.log(table.ndjson);
+const errors=await wb.inspect({kind:"match",searchTerm:"#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!",options:{useRegex:true,maxResults:200},summary:"followup import formula error scan"});
+console.log(errors.ndjson);
+const img=await wb.render({sheetName:"产品库_ASIN模板",range:"A137:AO147",scale:1,format:"png"});
+await fs.writeFile("E:/10.5-脚本/artifact_work/followup_import_preview.png",new Uint8Array(await img.arrayBuffer()));
