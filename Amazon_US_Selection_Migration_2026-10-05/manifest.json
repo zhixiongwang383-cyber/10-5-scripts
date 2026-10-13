@@ -1,0 +1,142 @@
+{
+  "package": "Amazon_US_Selection_Migration_2026-10-05",
+  "created_date": "2026-10-05",
+  "skill_names": [
+    "direction-selection",
+    "profit-selection",
+    "product-database-import"
+  ],
+  "source_database_version": 11,
+  "files": [
+    {
+      "path": ".codex/skills/direction-selection/SKILL.md",
+      "bytes": 10967,
+      "sha256": "89c488f24c2233c321f2ff63d1d60e27b013b2e70316580dea9b9c44863cf416"
+    },
+    {
+      "path": ".codex/skills/direction-selection/agents/openai.yaml",
+      "bytes": 602,
+      "sha256": "8edeeb0efb77b205f9e0b5624fe5fae77c3d73c87d098be55ca270624c8a15f9"
+    },
+    {
+      "path": ".codex/skills/direction-selection/assets/icon.svg",
+      "bytes": 3177,
+      "sha256": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039"
+    },
+    {
+      "path": ".codex/skills/direction-selection/assets/source-script-v4.8.xlsx",
+      "bytes": 33374,
+      "sha256": "cc4ff09213536cc9331eecb4f8b1aa5347274fa8646a3bd59a6447e63ccdbb90"
+    },
+    {
+      "path": ".codex/skills/direction-selection/references/exclusion-screen.md",
+      "bytes": 4939,
+      "sha256": "f6a09e0a8c9ae13ecb318d6b1985640af9d9eb6620c13d48e32d898eb9c4280c"
+    },
+    {
+      "path": ".codex/skills/direction-selection/references/shared-output-schema.md",
+      "bytes": 2909,
+      "sha256": "2fd9bedbc2cec6542b6aa2b294843a925d7d4b60b69c870b26086532ae8a6a88"
+    },
+    {
+      "path": ".codex/skills/direction-selection/references/v4.8-rules.md",
+      "bytes": 7929,
+      "sha256": "b6990648e9de39d9dced91bb48151e9ec478abf673ad9514bbdbea6b3b1a6936"
+    },
+    {
+      "path": ".codex/skills/product-database-import/SKILL.md",
+      "bytes": 6060,
+      "sha256": "58ace46144a0055c9765b1fde4b56adba8a22523db9945b563e28b9cabb798b2"
+    },
+    {
+      "path": ".codex/skills/product-database-import/agents/openai.yaml",
+      "bytes": 428,
+      "sha256": "65cea3bb80f1c3d2a470dd91c8a82399d4b4ce4a17b3d7d8e504ab9e22b68fda"
+    },
+    {
+      "path": ".codex/skills/product-database-import/assets/icon.svg",
+      "bytes": 420,
+      "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+    },
+    {
+      "path": ".codex/skills/product-database-import/assets/shared-direction-database-us.xlsx",
+      "bytes": 137138,
+      "sha256": "727014b9932039595ca5e3ef352ee3c8dceed2f13ccd4f99449cfe00bce6e031"
+    },
+    {
+      "path": ".codex/skills/product-database-import/references/database-schema.md",
+      "bytes": 1999,
+      "sha256": "fc26b14d0a41fccd11ac3a7f46ca5d31077e5cd36a91a8f920a8173f15e0f476"
+    },
+    {
+      "path": ".codex/skills/product-database-import/references/import-protocol.md",
+      "bytes": 3012,
+      "sha256": "714e4432f10094d00bda21914b7a2728a7019c8709edf7ea32f5c880f7f30ea6"
+    },
+    {
+      "path": ".codex/skills/product-database-import/references/product-schema.md",
+      "bytes": 4133,
+      "sha256": "c761f247f921035db8f47d2ebc8eb8af496d54eb111594947acecc3fd70646c6"
+    },
+    {
+      "path": ".codex/skills/profit-selection/SKILL.md",
+      "bytes": 7034,
+      "sha256": "6abf5f13640d944fb772d056f0aa23dd3a6688b6511c8bdaa9d1a34fd5d2edee"
+    },
+    {
+      "path": ".codex/skills/profit-selection/agents/openai.yaml",
+      "bytes": 387,
+      "sha256": "6172bc65ad69c6a12a67b41fe9816c3302f6230be1d83faf743fc449b96f9c30"
+    },
+    {
+      "path": ".codex/skills/profit-selection/assets/icon.svg",
+      "bytes": 420,
+      "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+    },
+    {
+      "path": ".codex/skills/profit-selection/assets/source-script-v3.0.xlsx",
+      "bytes": 39415,
+      "sha256": "36b88362cd17631d9f2e33639d902fffbeeef01b0643ce31ba98d3c2fe907e04"
+    },
+    {
+      "path": ".codex/skills/profit-selection/references/exclusion-screen.md",
+      "bytes": 4931,
+      "sha256": "69a2eb914bacacb08a3d186b2434ff435f1c9bc8b5d20708d95996644f5d0cb3"
+    },
+    {
+      "path": ".codex/skills/profit-selection/references/shared-output-schema.md",
+      "bytes": 2269,
+      "sha256": "7d637dcf6335015115b329d5278773073316305aca12fc2a2fb04e0c067145d8"
+    },
+    {
+      "path": ".codex/skills/profit-selection/references/v4.0-selection-rules.md",
+      "bytes": 3539,
+      "sha256": "0089d9396f4b082cca2c9b0a8032c7f0dd24167a55a74767d0540d66ba78dff5"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1530,
+      "sha256": "0cb431d0fbaef47a69f11ff2c518ffa6490ad019bcf1129936467e6d0fdd47fc"
+    },
+    {
+      "path": "data/Amazon美国站选品脚本_V3.0_单结构毛利优先版_共享查重版.xlsx",
+      "bytes": 39415,
+      "sha256": "36b88362cd17631d9f2e33639d902fffbeeef01b0643ce31ba98d3c2fe907e04"
+    },
+    {
+      "path": "data/共享查重数据库-美国站_人工待复核补录.xlsx",
+      "bytes": 238104,
+      "sha256": "6f5cf85c0df11cf9b468cfd5b3d75bfb6ac68a075557ba03701b040107817773"
+    },
+    {
+      "path": "data/趋势方向雷达轻量脚本_V4.8_自适应P1版_共享查重版.xlsx",
+      "bytes": 33370,
+      "sha256": "7212b1dd676dd2ebea6553932751c55fa30fff91953c9b4acd7d3f065c188aea"
+    },
+    {
+      "path": "安装与使用.md",
+      "bytes": 1801,
+      "sha256": "8f28816ea2f4f690b471035bcd7af1d194cb24429e98354bf9712c47e92ad90c"
+    }
+  ]
+}

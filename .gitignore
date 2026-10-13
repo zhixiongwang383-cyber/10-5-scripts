@@ -1,0 +1,7 @@
+.codex-tmp-*
+artifact_runtime/
+artifact_work/
+outputs/
+*.inspect.ndjson
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json

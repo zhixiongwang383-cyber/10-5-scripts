@@ -1,0 +1,13 @@
+interface:
+  display_name: 利润选品
+  short_description: 仅调用 Sorftime，按销量、价格与毛利筛选美国站 ASIN
+  default_prompt: 使用 $profit-selection 为“[关键词]”筛选满足硬门的美国站产品。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
