@@ -1,0 +1,10 @@
+import { FileBlob, SpreadsheetFile } from "@oai/artifact-tool";
+const path = "E:/10.5-脚本/shared-direction-database-us-working_rebuilt.xlsx";
+const wb = await SpreadsheetFile.importXlsx(await FileBlob.load(path));
+const s = wb.worksheets.getItem("产品库_ASIN模板_重建");
+const vals = s.getRange("A7:M303").values;
+const matches = vals.filter(r => r[12] === "季节性-暂时不做").map(r => ({no:r[0], asin:r[1], status:r[12]}));
+const dvals = (s.dataValidations?.items ?? []).map(x => ({sqref:x.sqref, type:x.type, formula1:x.formula1}));
+const cfs = (s.conditionalFormattings?.items ?? []).flatMap(x => (x.rules ?? []).map(r => ({type:r.type, text:r.text, formula:r.formula})));
+const errors = await wb.inspect({kind:"match", sheetId:"产品库_ASIN模板_重建", searchTerm:"#REF!|#DIV/0!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!", options:{useRegex:true,maxResults:50}, summary:"post seasonal status scan"});
+console.log(JSON.stringify({matches, dvals, seasonalRules:cfs.filter(x => x.text === "季节性-暂时不做" || (x.formula??[]).join("").includes("季节性-暂时不做")), errors:errors.ndjson}, null, 2));

@@ -1,0 +1,2 @@
+{"kind":"sheet","id":"ws/whsskw","name":"产品库_ASIN模板_重建","index":3,"range":"A1:AO303","address":"A1:AO303","tables":1}
+{"kind":"table","sheet":"产品库_ASIN模板_重建","address":"A1:AO303","rows":303,"cols":41,"values":[["美国站 ASIN 产品库｜左侧产品快筛 · 右侧采购与利润测算",null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null],["人民币/美元",6.7,"头程 ¥/kg",15,"佣金率",0.15,"退货预留率",0.08],[null,null,null,null,null,null,null,null]],"valuesTruncated":true,"valuesPreviewRows":4,"valuesPreviewCols":8,"valuesPreviewAddress":"A1:H4"}
