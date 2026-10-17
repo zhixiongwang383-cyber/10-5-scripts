@@ -1,0 +1,95 @@
+{
+  "task_id": "",
+  "shop_id": "",
+  "marketplace": "",
+  "language": "",
+  "seller_sku": "",
+  "asin": "",
+  "product_name": "",
+  "category": "",
+  "version": "v001",
+  "product_version": "p001",
+  "brief_version": "b001",
+  "demo_mode": false,
+  "reviewer": "",
+  "rights_status": "",
+  "rule_review": {
+    "confirmed": false,
+    "source_url": "",
+    "date": ""
+  },
+  "facts": {
+    "bom": [],
+    "colors": [],
+    "dimensions": []
+  },
+  "evidence": [],
+  "assets": [],
+  "approved_claims": [],
+  "prohibited_claims": [],
+  "images": [
+    {
+      "slot": "MAIN",
+      "goal": "识别实际售卖内容",
+      "headline": "",
+      "body": "",
+      "asset_ids": [],
+      "claim_ids": [],
+      "notes": ""
+    },
+    {
+      "slot": "PT01",
+      "goal": "理解日常组合用途",
+      "headline": "",
+      "body": "",
+      "asset_ids": [],
+      "claim_ids": [],
+      "notes": ""
+    },
+    {
+      "slot": "PT02",
+      "goal": "核对包含哪些组件",
+      "headline": "",
+      "body": "",
+      "asset_ids": [],
+      "claim_ids": [],
+      "notes": ""
+    },
+    {
+      "slot": "PT03",
+      "goal": "核对尺寸",
+      "headline": "",
+      "body": "",
+      "asset_ids": [],
+      "claim_ids": [],
+      "notes": ""
+    },
+    {
+      "slot": "PT04",
+      "goal": "看清结构细节",
+      "headline": "",
+      "body": "",
+      "asset_ids": [],
+      "claim_ids": [],
+      "notes": ""
+    },
+    {
+      "slot": "PT05",
+      "goal": "理解使用场景",
+      "headline": "",
+      "body": "",
+      "asset_ids": [],
+      "claim_ids": [],
+      "notes": ""
+    },
+    {
+      "slot": "PT06",
+      "goal": "了解小物整理方式",
+      "headline": "",
+      "body": "",
+      "asset_ids": [],
+      "claim_ids": [],
+      "notes": ""
+    }
+  ]
+}

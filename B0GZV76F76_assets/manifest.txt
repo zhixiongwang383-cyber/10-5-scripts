@@ -1,0 +1,22 @@
+ASIN: B0GZV76F76
+
+主图/副图
+main_01.jpg
+main_02.jpg
+main_03.jpg
+main_04.jpg
+main_05.jpg
+main_06.jpg
+main_07.jpg
+
+A+图片
+aplus_01.jpg
+aplus_02.jpg
+aplus_03.jpg
+aplus_04.jpg
+aplus_05.jpg
+aplus_06.jpg
+aplus_07.jpg
+aplus_08.jpg
+aplus_09.jpg
+aplus_10.jpg

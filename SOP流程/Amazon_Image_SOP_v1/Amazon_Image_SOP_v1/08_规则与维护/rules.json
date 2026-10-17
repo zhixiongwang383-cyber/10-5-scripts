@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "last_reviewed": "2026-10-17",
+  "scope": "普通实物商品Listing图库；特殊类目和A+另行复核",
+  "internal_defaults": {
+    "image_count": 7,
+    "width": 2000,
+    "height": 2000,
+    "format": "JPEG",
+    "color_space": "sRGB",
+    "max_transient_retries": 2,
+    "main_overlay_copy": false
+  },
+  "required_slots": [
+    "MAIN",
+    "PT01",
+    "PT02",
+    "PT03",
+    "PT04",
+    "PT05",
+    "PT06"
+  ],
+  "rules_note": "这些是内部模板设置，不代表亚马逊所有站点统一强制规则。",
+  "sources": [
+    {
+      "id": "R01",
+      "title": "Amazon Product image requirements",
+      "url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+      "note": "主图和商品图片规则入口。登录后的站点及类目要求优先。公开检索可见白底和主体构图要求，入口可能要求登录。"
+    },
+    {
+      "id": "R02",
+      "title": "Amazon Product photography guide",
+      "url": "https://sell.amazon.com/blog/product-photos",
+      "note": "真实呈现产品、拍摄与清晰度建议。不是所有类目的完整规则。"
+    },
+    {
+      "id": "R03",
+      "title": "Amazon A plus Content design guide",
+      "url": "https://sell.amazon.com/blog/a-plus-content-design-guide",
+      "note": "模块选择、移动端可读性和内容设计。具体模块尺寸以后台当前要求为准。"
+    },
+    {
+      "id": "R04",
+      "title": "Amazon A plus Content guidelines",
+      "url": "https://sellercentral.amazon.com/help/hub/reference/external/GGW8U76SSNTRTBX7",
+      "note": "A+限制及生成内容相关要求入口。涉及拟真人物的AI图，上传前复核当前站点元数据要求。"
+    },
+    {
+      "id": "R05",
+      "title": "n8n MCP Client Tool",
+      "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolmcp/",
+      "note": "读取外部MCP工具并选择暴露范围。"
+    },
+    {
+      "id": "R06",
+      "title": "n8n HTTP Request",
+      "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httpRequest/",
+      "note": "对接模型、存储及ERP的REST接口。"
+    }
+  ]
+}

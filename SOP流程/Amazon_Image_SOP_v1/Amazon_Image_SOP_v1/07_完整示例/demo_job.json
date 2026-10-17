@@ -1,0 +1,208 @@
+{
+  "task_id": "DEMO-US-TOTE-001",
+  "shop_id": "DEMO_SHOP",
+  "marketplace": "US",
+  "language": "en-US",
+  "seller_sku": "DEMO-TOTE-3PC",
+  "asin": "",
+  "product_name": "Canvas tote and pouch set",
+  "category": "Reusable tote bags",
+  "version": "v001",
+  "product_version": "p001",
+  "brief_version": "b001",
+  "demo_mode": true,
+  "reviewer": "演示负责人",
+  "rights_status": "DEMO_ONLY",
+  "rule_review": {
+    "confirmed": false,
+    "source_url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+    "date": "2026-10-17"
+  },
+  "facts": {
+    "bom": [
+      {
+        "name": "tote bag",
+        "quantity": 1
+      },
+      {
+        "name": "pouch",
+        "quantity": 1
+      },
+      {
+        "name": "card",
+        "quantity": 1
+      }
+    ],
+    "colors": [
+      "natural beige",
+      "sage green"
+    ],
+    "dimensions": [
+      {
+        "label": "tote bag body",
+        "values": [
+          36,
+          32,
+          10
+        ],
+        "unit": "cm",
+        "scope": "handles excluded",
+        "evidence_id": "E002"
+      },
+      {
+        "label": "pouch",
+        "values": [
+          20,
+          14
+        ],
+        "unit": "cm",
+        "scope": "flat measurement",
+        "evidence_id": "E002"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E001",
+      "type": "DEMO_SPEC",
+      "path": "demo_source.md",
+      "demo_only": true
+    },
+    {
+      "id": "E002",
+      "type": "DEMO_MEASUREMENT",
+      "path": "demo_source.md",
+      "demo_only": true
+    }
+  ],
+  "assets": [
+    {
+      "id": "A001",
+      "role": "product_schematic",
+      "path": "demo_product.svg",
+      "demo_only": true
+    }
+  ],
+  "approved_claims": [
+    {
+      "id": "C001",
+      "text": "Contains one tote bag, one pouch and one card.",
+      "evidence_ids": [
+        "E001"
+      ]
+    },
+    {
+      "id": "C002",
+      "text": "Bag body measures 36 x 32 x 10 cm, excluding handles.",
+      "evidence_ids": [
+        "E002"
+      ]
+    },
+    {
+      "id": "C003",
+      "text": "The included pouch can hold small items.",
+      "evidence_ids": [
+        "E001"
+      ]
+    }
+  ],
+  "prohibited_claims": [
+    "waterproof",
+    "certified organic",
+    "10 kg load capacity",
+    "lifetime guarantee"
+  ],
+  "images": [
+    {
+      "slot": "MAIN",
+      "goal": "识别实际售卖内容",
+      "headline": "",
+      "body": "",
+      "asset_ids": [
+        "A001"
+      ],
+      "claim_ids": [
+        "C001"
+      ],
+      "notes": "教学示例，禁止发布；实际生产时补齐真实角度与实拍细节。"
+    },
+    {
+      "slot": "PT01",
+      "goal": "理解日常组合用途",
+      "headline": "A matching everyday set",
+      "body": "Tote, pouch and card",
+      "asset_ids": [
+        "A001"
+      ],
+      "claim_ids": [
+        "C001"
+      ],
+      "notes": "教学示例，禁止发布；实际生产时补齐真实角度与实拍细节。"
+    },
+    {
+      "slot": "PT02",
+      "goal": "核对包含哪些组件",
+      "headline": "What is included",
+      "body": "1 tote bag · 1 pouch · 1 card",
+      "asset_ids": [
+        "A001"
+      ],
+      "claim_ids": [
+        "C001"
+      ],
+      "notes": "教学示例，禁止发布；实际生产时补齐真实角度与实拍细节。"
+    },
+    {
+      "slot": "PT03",
+      "goal": "核对尺寸",
+      "headline": "Check the size",
+      "body": "Bag body: 36 × 32 × 10 cm. Handles excluded.",
+      "asset_ids": [
+        "A001"
+      ],
+      "claim_ids": [
+        "C002"
+      ],
+      "notes": "教学示例，禁止发布；实际生产时补齐真实角度与实拍细节。"
+    },
+    {
+      "slot": "PT04",
+      "goal": "看清结构细节",
+      "headline": "A closer look",
+      "body": "View the tote and pouch details",
+      "asset_ids": [
+        "A001"
+      ],
+      "claim_ids": [
+        "C001"
+      ],
+      "notes": "教学示例，禁止发布；实际生产时补齐真实角度与实拍细节。"
+    },
+    {
+      "slot": "PT05",
+      "goal": "理解使用场景",
+      "headline": "Ready for your day",
+      "body": "Scene props are not included.",
+      "asset_ids": [
+        "A001"
+      ],
+      "claim_ids": [
+        "C001"
+      ],
+      "notes": "教学示例，禁止发布；实际生产时补齐真实角度与实拍细节。"
+    },
+    {
+      "slot": "PT06",
+      "goal": "了解小物整理方式",
+      "headline": "Keep small items together",
+      "body": "Use the included pouch for small items.",
+      "asset_ids": [
+        "A001"
+      ],
+      "claim_ids": [
+        "C003"
+      ],
+      "notes": "教学示例，禁止发布；实际生产时补齐真实角度与实拍细节。"
+    }
+  ]
+}

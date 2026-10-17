@@ -1,0 +1,31 @@
+{
+  "config_version": "1.0",
+  "note": "配置示例，无可调用服务；不要填入明文密钥",
+  "mcp": {
+    "server_url": null,
+    "credential_reference": null,
+    "selected_tools": []
+  },
+  "image_provider": {
+    "base_url": null,
+    "model": null,
+    "credential_reference": null,
+    "supports_reference_images": null,
+    "supports_async_polling": null
+  },
+  "storage": {
+    "output_location": null
+  },
+  "listing": {
+    "provider": null,
+    "api_base_url": null,
+    "credential_reference": null
+  },
+  "limits": {
+    "max_concurrency": 1,
+    "max_transient_retries": 2,
+    "max_cost_per_sku": null,
+    "currency": null,
+    "require_human_review": true
+  }
+}

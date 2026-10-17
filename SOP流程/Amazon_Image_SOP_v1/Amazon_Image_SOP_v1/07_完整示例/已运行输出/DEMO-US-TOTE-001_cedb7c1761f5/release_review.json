@@ -1,0 +1,105 @@
+{
+  "job_hash": "cedb7c1761f516d2bfeaf7803b98d0edaa00cb025f63056726b38b058d301f50",
+  "reviewer": "",
+  "reviewed_at": "",
+  "images": [
+    {
+      "slot": "MAIN",
+      "status": "PENDING",
+      "approved_version": "v001",
+      "file": "",
+      "sha256": "",
+      "checks": {
+        "identity": "PENDING",
+        "facts": "PENDING",
+        "rights": "PENDING",
+        "platform": "PENDING",
+        "visual": "PENDING"
+      }
+    },
+    {
+      "slot": "PT01",
+      "status": "PENDING",
+      "approved_version": "v001",
+      "file": "",
+      "sha256": "",
+      "checks": {
+        "identity": "PENDING",
+        "facts": "PENDING",
+        "rights": "PENDING",
+        "platform": "PENDING",
+        "visual": "PENDING"
+      }
+    },
+    {
+      "slot": "PT02",
+      "status": "PENDING",
+      "approved_version": "v001",
+      "file": "",
+      "sha256": "",
+      "checks": {
+        "identity": "PENDING",
+        "facts": "PENDING",
+        "rights": "PENDING",
+        "platform": "PENDING",
+        "visual": "PENDING"
+      }
+    },
+    {
+      "slot": "PT03",
+      "status": "PENDING",
+      "approved_version": "v001",
+      "file": "",
+      "sha256": "",
+      "checks": {
+        "identity": "PENDING",
+        "facts": "PENDING",
+        "rights": "PENDING",
+        "platform": "PENDING",
+        "visual": "PENDING"
+      }
+    },
+    {
+      "slot": "PT04",
+      "status": "PENDING",
+      "approved_version": "v001",
+      "file": "",
+      "sha256": "",
+      "checks": {
+        "identity": "PENDING",
+        "facts": "PENDING",
+        "rights": "PENDING",
+        "platform": "PENDING",
+        "visual": "PENDING"
+      }
+    },
+    {
+      "slot": "PT05",
+      "status": "PENDING",
+      "approved_version": "v001",
+      "file": "",
+      "sha256": "",
+      "checks": {
+        "identity": "PENDING",
+        "facts": "PENDING",
+        "rights": "PENDING",
+        "platform": "PENDING",
+        "visual": "PENDING"
+      }
+    },
+    {
+      "slot": "PT06",
+      "status": "PENDING",
+      "approved_version": "v001",
+      "file": "",
+      "sha256": "",
+      "checks": {
+        "identity": "PENDING",
+        "facts": "PENDING",
+        "rights": "PENDING",
+        "platform": "PENDING",
+        "visual": "PENDING"
+      }
+    }
+  ]
+}

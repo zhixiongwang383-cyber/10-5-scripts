@@ -1,0 +1,17 @@
+{
+  "status": "COMPILED_DRAFT",
+  "job_hash": "cedb7c1761f516d2bfeaf7803b98d0edaa00cb025f63056726b38b058d301f50",
+  "demo_mode": true,
+  "created_at": "2026-10-17T02:28:00.295447+00:00",
+  "outputs": {
+    "job_snapshot.json": "ab505460ca34a903a1132ba7a700243694494e84f00437be8de495e7de476ca7",
+    "storyboard.html": "105ed1dace9a6b0fe719233bea75c25f5d08d5bfefafa2c634b75a4edd3e6be2",
+    "prompts/MAIN.md": "aa45bf527d18d10242db100ea70e93ac3bfa327aa9761d9ddea734c73dd84c13",
+    "prompts/PT01.md": "19f732d20078d4a58bf33ec0f3710b31653c60ba47d0ceee0271fbf89d46d737",
+    "prompts/PT02.md": "2883b9ddf74203ef350eb6685a5dd94f8257a333b14c52773e4e9295a70e9889",
+    "prompts/PT03.md": "6e789072c0b7e27921ec03396a753fa437ef3d30f6902d0deda2e21c63d4b648",
+    "prompts/PT04.md": "e920c7ee042167b629402c57be6260740ecd53e7f4ae5741459a4219fe090b8e",
+    "prompts/PT05.md": "ea5eae0550ab3eeb2828e2163fb36fb36c440db02412916e6370be545e18bfc6",
+    "prompts/PT06.md": "fa0f10cd456090660191c8aaf7f7909bf17adb59cfc75e8b0e551238cc25b168"
+  }
+}

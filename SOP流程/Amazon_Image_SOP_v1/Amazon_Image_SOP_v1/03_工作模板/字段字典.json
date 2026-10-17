@@ -1,0 +1,173 @@
+{
+  "version": "1.0",
+  "fields": [
+    {
+      "field": "task_id",
+      "required": "是",
+      "description": "唯一作图任务编号",
+      "example": "DEMO-US-TOTE-001",
+      "evidence": "由运营创建，不能复用到另一商品"
+    },
+    {
+      "field": "shop_id",
+      "required": "是",
+      "description": "内部店铺编号",
+      "example": "DEMO_SHOP",
+      "evidence": "内部店铺登记"
+    },
+    {
+      "field": "marketplace",
+      "required": "是",
+      "description": "目标站点",
+      "example": "US",
+      "evidence": "以实际销售站点填写"
+    },
+    {
+      "field": "language",
+      "required": "是",
+      "description": "目标语言",
+      "example": "en-US",
+      "evidence": "与站点和Listing一致"
+    },
+    {
+      "field": "seller_sku",
+      "required": "是",
+      "description": "子SKU",
+      "example": "DEMO-TOTE-3PC",
+      "evidence": "卖家后台或ERP"
+    },
+    {
+      "field": "asin",
+      "required": "发布前",
+      "description": "对应子ASIN",
+      "example": "",
+      "evidence": "新建前可空，发布时核对"
+    },
+    {
+      "field": "category",
+      "required": "是",
+      "description": "实际类目与规则链接",
+      "example": "Reusable tote bags",
+      "evidence": "后台类目与规则"
+    },
+    {
+      "field": "product_name",
+      "required": "是",
+      "description": "准确商品名称",
+      "example": "Canvas tote and pouch set",
+      "evidence": "商品规格单"
+    },
+    {
+      "field": "brand_text",
+      "required": "是",
+      "description": "实物品牌文字，无则填无",
+      "example": "无",
+      "evidence": "实拍包装及标签"
+    },
+    {
+      "field": "materials",
+      "required": "条件必填",
+      "description": "拟写入图片的材质",
+      "example": "棉帆布",
+      "evidence": "供应商规格及实物核实"
+    },
+    {
+      "field": "colors",
+      "required": "是",
+      "description": "实物颜色描述",
+      "example": "自然米白及鼠尾草绿",
+      "evidence": "中性光下实拍"
+    },
+    {
+      "field": "bom",
+      "required": "是",
+      "description": "名称、数量、单位逐项列出",
+      "example": "托特包1个；小袋1个；卡片1张",
+      "evidence": "实物清点或签样记录"
+    },
+    {
+      "field": "dimensions",
+      "required": "条件必填",
+      "description": "对象、数值、单位、是否含提手",
+      "example": "包身36×32×10 cm，不含提手",
+      "evidence": "实测记录，不用竞品尺寸"
+    },
+    {
+      "field": "package_included",
+      "required": "是",
+      "description": "包装是否交付及是否展示",
+      "example": "普通运输包装，不展示",
+      "evidence": "采购确认"
+    },
+    {
+      "field": "approved_claims",
+      "required": "是",
+      "description": "可使用的卖点及证据编号",
+      "example": "包含托特包、小袋和卡片",
+      "evidence": "每项必须对应证据"
+    },
+    {
+      "field": "prohibited_claims",
+      "required": "是",
+      "description": "未证实或明确禁止的说法",
+      "example": "防水；有机认证；承重10kg",
+      "evidence": "事实审校形成"
+    },
+    {
+      "field": "audience_scene",
+      "required": "是",
+      "description": "用途、场景及适用边界",
+      "example": "日常整理与携带",
+      "evidence": "运营定位，不视作性能证明"
+    },
+    {
+      "field": "asset_ids",
+      "required": "是",
+      "description": "已核实素材编号",
+      "example": "A001；A002；A003",
+      "evidence": "素材台账"
+    },
+    {
+      "field": "rights_status",
+      "required": "是",
+      "description": "素材使用权状态",
+      "example": "演示素材",
+      "evidence": "实拍或书面授权记录"
+    },
+    {
+      "field": "template_family",
+      "required": "是",
+      "description": "选择图片模板组",
+      "example": "生活家居",
+      "evidence": "礼品套装／生活家居／纺织品／功能配件"
+    },
+    {
+      "field": "output_spec",
+      "required": "是",
+      "description": "本项目内部导出规格",
+      "example": "2000×2000 JPEG sRGB",
+      "evidence": "内部默认，可按类目修改"
+    },
+    {
+      "field": "rule_checked_on",
+      "required": "是",
+      "description": "站点类目规则复核日期",
+      "example": "2026-10-17",
+      "evidence": "本次发布前复核"
+    },
+    {
+      "field": "reviewer",
+      "required": "是",
+      "description": "实际审核负责人",
+      "example": "",
+      "evidence": "填写姓名或内部工号"
+    },
+    {
+      "field": "version",
+      "required": "是",
+      "description": "产品事实和图需版本",
+      "example": "v001",
+      "evidence": "变化后升级，不覆盖旧版本"
+    }
+  ]
+}
