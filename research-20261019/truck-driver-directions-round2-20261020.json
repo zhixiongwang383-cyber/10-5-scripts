@@ -1,0 +1,368 @@
+{
+  "audited_at_utc": "2026-10-20T07:07:28Z",
+  "note": "该时刻为汇总核验时刻，不是所有接口单次调用时刻；本批为定向卡车司机人群，已排除历史库及上一轮已查形态。仅保存方向及结论，不含原始响应或ASIN缓存。",
+  "sorftime_calls": 147,
+  "counts": {
+    "通过": 1,
+    "待复核": 5,
+    "不通过": 14
+  },
+  "rows": [
+    {
+      "keyword": "valve stem caps",
+      "chinese": "气门嘴防尘盖",
+      "standard_key": "valve stem caps",
+      "new_count_share": 13.41,
+      "new_sales_share": 1.25,
+      "price_n": 20,
+      "mean_usd": 6.2,
+      "median_usd": 5.99,
+      "status": "通过",
+      "conclusion": "适用于卡车的通用易遗失替换件；返回以防尘盖为主，优先普通无车标款。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "3152433011",
+        "page": 1,
+        "price_method": "keyword_search_results",
+        "price_page": 1,
+        "position_type": 1
+      }
+    },
+    {
+      "keyword": "oneblade replacement blades",
+      "chinese": "OneBlade兼容替换刀片",
+      "standard_key": "oneblade replacement blades",
+      "new_count_share": 17,
+      "new_sales_share": 4.69,
+      "price_n": 16,
+      "mean_usd": 27.48125,
+      "median_usd": 25.295,
+      "status": "待复核",
+      "conclusion": "返回混有整机、充电线与梳齿；4条无有效报价，仅按16个有效价格计算。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "13271098011",
+        "page": 2,
+        "price_method": "keyword_search_results",
+        "price_page": 1,
+        "position_type": 1
+      }
+    },
+    {
+      "keyword": "rubber tape",
+      "chinese": "橡胶修补胶带",
+      "standard_key": "rubber tape",
+      "new_count_share": 12.86,
+      "new_sales_share": 1.52,
+      "price_n": 20,
+      "mean_usd": 11.5105,
+      "median_usd": 9.98,
+      "status": "待复核",
+      "conclusion": "返回混有医用胶带、握柄带、密封条及自融硅胶带，不能将聚合值归于某一修补形态。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "256160011",
+        "page": 3,
+        "price_method": "keyword_search_results",
+        "price_page": 1,
+        "position_type": 1
+      }
+    },
+    {
+      "keyword": "trailer reflective tape",
+      "chinese": "拖车反光警示胶带",
+      "standard_key": "trailer reflective tape",
+      "new_count_share": 12.24,
+      "new_sales_share": 1.72,
+      "price_n": 20,
+      "mean_usd": 16.135,
+      "median_usd": 8.99,
+      "status": "待复核",
+      "conclusion": "目标场景匹配；DOT安全性能及声明文件未核实。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "3430087011",
+        "page": 3,
+        "price_method": "keyword_search_results",
+        "price_page": 1,
+        "position_type": 1
+      }
+    },
+    {
+      "keyword": "seat belt cushion",
+      "chinese": "安全带软肩垫",
+      "standard_key": "seat belt cushion",
+      "new_count_share": 11.54,
+      "new_sales_share": 5.83,
+      "price_n": 20,
+      "mean_usd": 13.0235,
+      "median_usd": 9.99,
+      "status": "待复核",
+      "conclusion": "成人普通/装饰肩垫11，儿童/动物抱枕5，术后医疗4；目标形态混杂。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "318324011",
+        "page": 1,
+        "price_method": "keyword_search_results",
+        "price_page": 1,
+        "position_type": 1
+      }
+    },
+    {
+      "keyword": "shark wandvac filter",
+      "chinese": "便携吸尘器兼容替换滤芯",
+      "standard_key": "shark wandvac filter",
+      "new_count_share": 8.7,
+      "new_sales_share": 66.89,
+      "price_n": 20,
+      "mean_usd": 17.3455,
+      "median_usd": 14.24,
+      "status": "待复核",
+      "conclusion": "返回含整机、机器人及其他机型滤芯；需确认Wandvac具体适配型号。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "695501011",
+        "page": 3,
+        "price_method": "keyword_search_results",
+        "price_page": 1,
+        "position_type": 1
+      }
+    },
+    {
+      "keyword": "lug nut covers",
+      "chinese": "车轮螺母保护帽",
+      "standard_key": "lug nut covers",
+      "new_count_share": 2.22,
+      "new_sales_share": 0,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "15706641",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "disposable cutting boards",
+      "chinese": "一次性切菜板",
+      "standard_key": "disposable cutting boards",
+      "new_count_share": 3,
+      "new_sales_share": 2.86,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "289863",
+        "page": 7
+      }
+    },
+    {
+      "keyword": "aluminum pans with lids",
+      "chinese": "带盖铝箔餐盒",
+      "standard_key": "aluminum pans with lids",
+      "new_count_share": 5,
+      "new_sales_share": 1.46,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "6054383011",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "wrapped silverware set disposable",
+      "chinese": "独立包装一次性餐具套装",
+      "standard_key": "wrapped silverware set disposable",
+      "new_count_share": 1,
+      "new_sales_share": 0.04,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "6190511011",
+        "page": 3
+      }
+    },
+    {
+      "keyword": "sporks disposable",
+      "chinese": "一次性叉勺一体餐具",
+      "standard_key": "sporks disposable",
+      "new_count_share": 2,
+      "new_sales_share": 1.08,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "15754781",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "deli paper",
+      "chinese": "熟食及托盘衬纸",
+      "standard_key": "deli paper",
+      "new_count_share": 9,
+      "new_sales_share": 1.91,
+      "status": "不通过",
+      "conclusion": "8%至不足12%边界档的新品销售占比不足5%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "8794575011",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "coffee stirrers",
+      "chinese": "一次性咖啡搅拌棒",
+      "standard_key": "coffee stirrers",
+      "new_count_share": 4,
+      "new_sales_share": 1.05,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "5016449011",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "crock pot liners",
+      "chinese": "慢炖锅一次性内衬袋",
+      "standard_key": "crock pot liners",
+      "new_count_share": 3.85,
+      "new_sales_share": 0.84,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "289940",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "diesel fuel cap",
+      "chinese": "柴油箱替换盖",
+      "standard_key": "diesel fuel cap",
+      "new_count_share": 2.86,
+      "new_sales_share": 1,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "15723051",
+        "page": 2
+      }
+    },
+    {
+      "keyword": "car door seal strip",
+      "chinese": "车门干式密封条",
+      "standard_key": "car door seal strip",
+      "new_count_share": 4.65,
+      "new_sales_share": 0.17,
+      "status": "不通过",
+      "conclusion": "新品数占比低于8%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "15710311",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "self adhesive leather repair patch",
+      "chinese": "自粘座椅皮革修补贴",
+      "standard_key": "self adhesive leather repair patch",
+      "new_count_share": 9,
+      "new_sales_share": 1.7,
+      "status": "不通过",
+      "conclusion": "边界档新品销售占比不足5%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "15718561",
+        "page": 3
+      }
+    },
+    {
+      "keyword": "seat covers for trucks",
+      "chinese": "卡车座套",
+      "standard_key": "seat covers for trucks",
+      "new_count_share": 0,
+      "new_sales_share": 0,
+      "status": "不通过",
+      "conclusion": "返回的通用关键词新品数占比不足；不将其描述为车型专配市场指标。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "15736771",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "steering wheel cover",
+      "chinese": "方向盘保护套",
+      "standard_key": "steering wheel cover",
+      "new_count_share": 0,
+      "new_sales_share": 0,
+      "status": "不通过",
+      "conclusion": "返回的通用关键词新品数占比不足；未取得重卡大直径专配指标。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "15737161",
+        "page": 1
+      }
+    },
+    {
+      "keyword": "exfoliating glove",
+      "chinese": "干式搓澡手套",
+      "standard_key": "exfoliating glove",
+      "new_count_share": 10,
+      "new_sales_share": 4.38,
+      "status": "不通过",
+      "conclusion": "边界档新品销售占比不足5%。",
+      "source": {
+        "provider": "Sorftime",
+        "marketplace": "US",
+        "new_product_metric": "category_keywords: first-three-page within-3-month shares",
+        "node_id": "13861697011",
+        "page": 1
+      }
+    }
+  ]
+}
