@@ -2,6 +2,11 @@
 artifact_runtime/
 artifact_work/
 outputs/
+tmp/
+node_modules/
+**/node_modules/
+inspect_output/
 *.inspect.ndjson
+~$*.xlsx
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json

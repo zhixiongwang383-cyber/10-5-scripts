@@ -1,0 +1,31 @@
+{
+  "marketplace": "US",
+  "date": "2026-10-21",
+  "seed": 1560040939,
+  "threshold": ">20%",
+  "requested": 20,
+  "returned": 1,
+  "discovery_calls": 145,
+  "keyword_requests": 98,
+  "unique_keywords": 1085,
+  "records": [
+    {
+      "keyword": "3d printer stand",
+      "direction": "3D打印机专用支架/工作台",
+      "node_id": "8481419011",
+      "new_product_count_share": 22,
+      "new_product_sales_share": 16.16,
+      "average_price": 22.72,
+      "monthly_search_volume": 92348,
+      "status": "EXCELLENT_CASE — 新品数占比核心通过",
+      "review_status": "待复核",
+      "checks_not_run": [
+        "趋势",
+        "轻小件",
+        "P1"
+      ],
+      "history_check": "标准方向键及关键词未重复",
+      "risk": "关键词同形态和体积承重待复核；接口峰值月份为12月，全年需求未验证"
+    }
+  ]
+}
