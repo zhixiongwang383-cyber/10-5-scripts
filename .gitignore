@@ -5,6 +5,7 @@ outputs/
 tmp/
 node_modules/
 **/node_modules/
+.workbuddy/
 inspect_output/
 *.inspect.ndjson
 ~$*.xlsx

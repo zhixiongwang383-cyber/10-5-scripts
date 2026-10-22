@@ -7,7 +7,15 @@
 - 三个项目级 Skill：`Amazon_US_Selection_Migration_2026-10-05/.codex/skills/`
 - 根目录的 `shared-direction-database-us-working.xlsx` 和 `_rebuilt.xlsx` 是旧脚本使用的独立工作簿，仍予保留。
 
-使用前请阅读 `Amazon_US_Selection_Migration_2026-10-05/AGENTS.md` 和 `安装与使用.md`。
+使用前请阅读根目录的 `AGENTS.md`（Codex 与 WorkBuddy 通用）以及 `Amazon_US_Selection_Migration_2026-10-05/AGENTS.md` 和 `安装与使用.md`。
+
+## 双平台使用
+
+同一个仓库可同时被 Codex 和 WorkBuddy 打开：
+
+- Skill 的唯一源是 `Amazon_US_Selection_Migration_2026-10-05/.codex/skills/`，根目录 `.workbuddy/skills/` 是指向它的镜像链接，改源文件即可两边同步（重建命令见 `AGENTS.md`）。
+- 项目规则写在根目录 `AGENTS.md`，两个平台都会读取。
+- 实时数据连接（Sorftime 等）必须分别配到 `~/.codex/config.toml` 与 `~/.workbuddy/mcp.json`，两份配置无法共享。
 
 ## 仓库体积
 
