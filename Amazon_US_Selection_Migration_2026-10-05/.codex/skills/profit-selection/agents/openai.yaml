@@ -1,13 +1,13 @@
 interface:
-  display_name: 利润选品
-  short_description: 仅调用 Sorftime，按销量、价格与毛利筛选美国站 ASIN
-  default_prompt: 使用 $profit-selection 为“[关键词]”筛选满足硬门的美国站产品。
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  display_name: "利润选品"
+  short_description: "默认 MJJL，按采购前剩余金额初筛美国站 ASIN，交人工询价"
+  default_prompt: "使用 $profit-selection 为“[关键词或已确定方向]”做美国站采购前初筛；默认 MJJL，每轮最多1000次、每方向最多50次调用，输出剩余金额和待人工询价事项；如需切换请指定接口=Sorftime。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
 policy:
   products:
-  - chatgpt
-  - codex
-  - api
-  - atlas
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
   allow_implicit_invocation: true

@@ -4,12 +4,15 @@
 
 ## 一、Skill 位置（单一源 + 镜像）
 
-- 唯一源文件：`Amazon_US_Selection_Migration_2026-10-05/.codex/skills/`
-- WorkBuddy 镜像：`E:\10.5-脚本\.workbuddy\skills\`（三个 Junction，指向上面的源目录）
+- 项目级唯一源文件：`Amazon_US_Selection_Migration_2026-10-05/.codex/skills/`
+- 用户级标准源：`C:\Users\27310\.codex\skills\`（仅本项目三个同名 Skill 为规则基准，不复制其他全局 Skill）
+- WorkBuddy 项目级发现目录：`E:\10.5-脚本\.workbuddy\skills\`，三个 Skill 目录应以 Junction 指向项目级 Codex 源目录，确保两平台运行同一份项目文件；用户级目录不作为 WorkBuddy 的运行时路径。
 
 三个 Skill：`direction-selection`（方向选品）、`profit-selection`（利润选品）、`product-database-import`（选品数据库导入）。
 
-**改 Skill 只改 `.codex/skills/` 里的源文件**，镜像会自动同步。若镜像丢失（例如克隆到新机器），在工作区根目录执行：
+**用户级目录是更新规则时的基准，项目级 Codex 目录是两平台共用的运行源。** 更新时先同步用户级三个同名 Skill 的全部配套规则至项目级 `.codex/skills/`，再核验或重建 WorkBuddy Junction。不要将其他用户级 Skill 引入本项目。
+
+若 WorkBuddy Junction 丢失（例如克隆到新机器），在工作区根目录执行：
 
 ```powershell
 $src="E:\10.5-脚本\Amazon_US_Selection_Migration_2026-10-05\.codex\skills"; $dst="E:\10.5-脚本\.workbuddy\skills"

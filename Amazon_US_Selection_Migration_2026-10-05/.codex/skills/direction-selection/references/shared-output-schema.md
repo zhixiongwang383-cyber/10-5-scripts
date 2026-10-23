@@ -1,29 +1,63 @@
-# Shared Amazon US research output
+# V5.0 方向结果、兼容字段与数据库状态
 
-Use this exact section order and exact result-table columns in the trend-direction workflow. Return data that the chosen workflow actually obtained; never derive unavailable fields from guesses.
+数值标准和计算只引用[V5.0执行规则](v4.8-rules.md)，本文件规定展示及记录契约。保留现有标准方向键和字段含义；新增版本与必查证据，不追溯把历史结果改标为V5.0。
 
 ## 调研摘要
 
-For direction work, state the Amazon marketplace, the local random seed, the random sampling scope and sampled category paths, the number of sampled nodes and attempt counts, the research method, the data source, the data time, the number of returned rows, and the number of qualified rows in two concise sentences. No user seed keyword is required. For each row, 核心关键词 is the returned buyer keyword from Sorftime.
+用两三句话说明US、规则版本、本地随机种子、实际抽样范围/类目路径、Sorftime及北京时间、目标数、全部达标数和剩余数。附紧凑的调用/跳过/淘汰/待验证汇总；不把本次局部随机抽样称为全市场均匀样本或全市场增长已确认。
 
 ## 结果表
 
-Render one Markdown table with this header, without removing or reordering columns:
+默认主表只展示全部必查达标方向，按下列顺序列出有实际内容的列：
 
-| 排名 | 调研类型 | 核心关键词 | 中文方向 | 产品形态 | ASIN | Amazon 链接 | 一级类目 | 售价 USD | 上架月数 | 月销 | FBA USD | 包装实重 kg | 尺寸 cm (L×W×H) | 计费重 kg | 头程 USD/件 | 最终毛利率 | 趋势 / 快筛信号 | 准入状态 | 共享查重 | 数据来源与时间 | 风险 / 淘汰理由 | 下一步 |
-| --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- | --- | --- | --- | --- | --- | --- |
+| 排名 | 英文关键词 | 中文方向 | 月搜索量 | 3个月新品数占比 | 3个月新品销售占比 | P1平均价 USD | P1中位价 USD | 高评分数产品占比 | 近3个月搜索同比 | 近12个月搜索同比 | 状态 | 风险 / 下一步 |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
 
-## Field policy
+- 高评分数产品占比注明“评分数量>=1,000”，用实际同形态分母，可紧凑写“3/14（21.43%）”；不能写成文字评论数量、前三页已核验或固定20分母。
+- 新品两项占比明确为Sorftime原关键词前三页近3个月口径；价格及评分竞争明确为P1。样本明细可在表后用紧凑说明列出原始返回数、唯一ASIN数、同形态数、有效价格数。
+- 按近3个月搜索同比、新品销售占比、新品数占比、月搜索量依次降序；全相同时按标准方向键升序。近3个月环比可作提示，不改变这四级排序。
+- 金额通常显示两位小数、百分比按来源精度显示；使用未舍入值判定。边界附近需要增加显示精度以免展示值与判定看似矛盾。
+- 不强制显示旧23列。不展示整列空白、全未执行或不适用的ASIN、FBA、尺寸、重量、头程、毛利等字段。只获部分值的有意义列可保留，缺格标“未获取”，不能填0。
+- 新兴/缺数/样本不准确方向用独立精简待验证表列出关键词、已有证据、缺失原因和状态，明确不计目标数；没有待验证项时不建空表。主表无达标记录时直接报告0条，不输出空表或以待验证补足。
+- 默认淘汰、禁用、历史跳过只给汇总；用户要求完整调研集时展开标准化记录及理由，不暴露原始响应或ASIN缓存。
+- 表后最多三条结论，包含实际达标数、主要限制及下一步；按需附加检查明确为附加证据。
 
-- Use n.a. — reason for every unsupported or intentionally uncalled field. Never write 0 for unavailable data.
-- Create an ASIN link as https://www.amazon.com/dp/<ASIN> only when the ASIN is confirmed.
-- Write percentages with one decimal place and USD with two decimals when the source supports those precisions.
-- For direction work, use EXCELLENT_CASE, NOT_QUALIFIED, NOT_ELIGIBLE, or STOP_NO_DATA in 准入状态.
-- In 趋势 / 快筛信号, state that the new-product metrics come from the Sorftime `category_keywords` first-three-page aggregate, then report the three-month new-product-count share, the three-month new-product-sales share when used for the `8%` to `<12%` borderline rule, the valid price sample count from the organic `keyword_search_results` page-1 response, the average Amazon selling price, and the median Amazon selling price. Treat an average or median above $40 as NOT_QUALIFIED — 客单价超限. Use STOP_NO_DATA when the required category-keyword fields or prices cannot support the calculation.
-- Keep the random seed, random sampling scope, category path, source, timestamp, and relevant attempt counts in 数据来源与时间. Keep disqualifying facts in 风险 / 淘汰理由.
-- Do not hide rejected, excluded, historical-skip, or no-data rows when the user asks for the research set. Put qualified rows first, then clearly labelled rejects, skips, and reviews.
+## 内部标准化记录
 
-## 结论
+只保存方向层记录、汇总指标及可恢复进度，不保存原始接口JSON、逐ASIN缓存或工具调用日志。
 
-After the table, provide at most three bullets: the leading result, the key evidence, and the immediate next action. Do not introduce a different table or a separate product-format section.
+### 兼容字段
 
+保留原有字段名：`keyword`、`chinese`、`direction_key`、`node_id`、`page`、`new_product_count_share`、`new_product_sales_share`、`monthly_search_volume`、`average_price`、`median_price`、`price_samples`、`admission_status`、`database_status`、`source`、`query_date`。已有显示字段和风险字段可继续保留。
+
+- `node_id/page`指发现关键词的类目来源，不是P1检查页码；自然结果检查始终仅page=1。
+- 新品占比字段存接口原值，未改成选中子形态或6个月统计。
+- `average_price/median_price`存未显示舍入的价格统计；`price_samples`为实际有效正价格数量。
+
+### V5.0补充证据
+
+- `rules_version="5.0"`；`eligible_for_count`为布尔值，仅全部必查通过为true。
+- 执行中 `admission_status=null`、`eligible_for_count=false`，`gate_results`逐项记录 `pass/fail/pending/not_run`；未请求项用 `not_run`，不标缺数或终态。检查点可续查未完成项，但未完成记录不作为可导入的最终结论。
+- 记录P1原始数量、唯一ASIN数量、同形态数量、已知评分数量、高评分数量及比例；只记聚合计数，不落盘ASIN列表。
+- 记录趋势所需/实际月份范围、完整性、近3个月同比/环比、近12个月同比、同比为正月份数及低基数提示。
+- 记录A/B/C/D/E汇总、绝对搜索增量和必查结论，便于审查计算；不存原始月度响应。没有完成计算的项存null及具体原因，非零替代。
+- 源方法、统计范围、数据时点/执行时点、具体失败或待验证原因保持可追溯。保存紧凑的种子、已探索类目/分页、目标/完成/剩余数，不重复保存大量已见原始列表。
+
+## 状态与计数
+
+| 准入状态 | 展示含义 | 计入目标数量 |
+| --- | --- | --- |
+| `EXCELLENT_CASE — 规则筛选达标，待复核` | 全部V5.0必查通过 | 是 |
+| `NOT_QUALIFIED` | 已有明确数值失败 | 否 |
+| `NOT_ELIGIBLE` | 命中排除规则 | 否 |
+| `REVIEW` | 新兴、历史不足、样本不准或正常响应缺必需字段 | 否 |
+| `STOP_NO_DATA` | 请求重试后不可得或数据库不可读 | 否 |
+
+兼容旧状态代码不等于保留旧“新品数量通过即EXCELLENT_CASE”的含义。未执行检查不标通过；缺数不冒充淘汰事实。
+
+## 数据库导入契约
+
+- 所有达标源记录显式设置 `database_status="待复核"`。近期筛选达标不自动等同数据库“通过”，不允许省略字段后由导入逻辑猜测。
+- 导入时“最近结果”概括规则版本与实际筛选结论，“复查状态”遵循源状态；通过全部V5.0筛选的方向仍为待复核。
+- 待验证源记录也明确为待复核；淘汰或禁用项提供真实准入状态和原因，交由导入skill按现有字段约定处理，不冒充达标。
+- 用户要求导入时调用 `product-database-import`，复用已明确选择/授权，写当前工作库既有方向表 `共享查重数据库`。不新增子表，不改写历史结论，不把方向记录写入ASIN产品表。

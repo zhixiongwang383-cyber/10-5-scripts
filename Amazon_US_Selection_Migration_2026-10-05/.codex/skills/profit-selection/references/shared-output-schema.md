@@ -1,27 +1,38 @@
-# Shared Amazon US research output
+# V4.1 product screening output
 
-Use this exact section order and exact result-table columns in both the trend-direction skill and the product-selection skill. Return data that the chosen workflow actually obtained; never derive unavailable fields from guesses.
+This file is local to `profit-selection`. It does not define or change the direction-selection skill's output despite the historical filename.
 
 ## 调研摘要
 
-State the Amazon marketplace, seed keyword, research method, data source, data time, number of returned rows, and number of qualified rows in two concise sentences.
+State Amazon US, the supplied direction/keyword, provider, effective gates/overrides, requested and verified-pass counts, and actual calls against direction/run limits. State whether coverage is complete or `PARTIAL` and the stop reason. Describe results as pre-procurement screening, with procurement review separate.
 
-## 结果表
+Show effective exchange, freight, volumetric divisor, commission, and return-reserve assumptions once; identify product-specific overrides in their rows. Optional advertising/other/profit budgets must be explicit, not hidden defaults.
 
-Render one Markdown table with this header, without removing or reordering columns:
+## 产品结果
 
-| 排名 | 调研类型 | 核心关键词 | 中文方向 | 产品形态 | ASIN | Amazon 链接 | 一级类目 | 售价 USD | 上架月数 | 月销 | FBA USD | 包装实重 kg | 尺寸 cm (L×W×H) | 计费重 kg | 头程 USD/件 | 最终毛利率 | 趋势 / 快筛信号 | 准入状态 | 共享查重 | 数据来源与时间 | 风险 / 淘汰理由 | 下一步 |
-| --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | --- | --- | --- | --- | --- | --- |
+Use the following columns for the product table. Put requested verified passes first, sorted according to V4.1. Place reviews and rejected products in a clearly labelled separate block using the same columns; they do not count toward the passing quota. Show their actual triggers and do not pad a shortage with estimates. If the user requests only a shortlist, summarize other screened outcomes by count/reason; provide all rows when asked for full research or export.
+
+| 排名 | 方向/关键词 | 中文产品/规格 | ASIN / Amazon 链接 | 售价 USD | 月销 / 统计月 | 上架月数 / 标签 | FBA USD | 包装实重 kg | 包装尺寸 cm (L×W×H) | 计费重 kg | 头程 USD/件 | 采购前剩余金额 USD | 采购前筛选剩余率 | 可承受采购相关成本上限 RMB | 初筛状态 | 人工采购复核 | 数据依据 / 核验时间 | 风险 / 下一步 |
+| ---: | --- | --- | --- | ---: | --- | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
 
 ## Field policy
 
-- Use `n.a. — <reason>` for every unsupported or intentionally uncalled field. Never write `0` for unavailable data.
-- Create an ASIN link as `https://www.amazon.com/dp/<ASIN>` only when the ASIN is confirmed.
-- Write percentages with one decimal place and USD with two decimals when the source supports those precisions.
-- Make `准入状态` explicit: trend work uses `EXCELLENT_CASE`, `NOT_QUALIFIED`, `NOT_ELIGIBLE`, or `STOP_NO_DATA`; use `NOT_ELIGIBLE` for a specific exclusion-screen match, not a failed new-product gate. Product selection uses `PASS`, `REVIEW`, `FAIL`, or `PARTIAL`; use `FAIL` for a confirmed specific subcategory/product-form exclusion and `REVIEW` when compliance classification or documents are unresolved.
-- Keep evidence and source timestamp in `数据来源与时间`; keep disqualifying facts in `风险 / 淘汰理由`.
-- Do not hide rejected rows when the user asks for research results. Put qualified rows first, then clearly labelled rejects/reviews.
+- `初筛状态`: `PASS — 初筛通过`, `REVIEW — 数据待核`, or `FAIL — 淘汰`. `PARTIAL` is run-level only. Never describe the rate as final gross margin, net margin, or confirmed purchasing profitability.
+- `人工采购复核`: retain the evidenced manual state (`未询价`, `已询价`, `可采购`, `不采购`); ordinarily `未询价`. An automatic pass cannot establish `可采购`.
+- Unknown age is `未知` and is not by itself a review state. Apply `高销量参考款` and `成熟参考款` labels where relevant without turning them into failures.
+- Use `n.a. — 原因` for unavailable required fields; never fill gaps with zero. The optional procurement cap stays blank if its user-supplied scenario is incomplete; state missing scenario inputs in notes without changing the screening verdict.
+- Label every estimated package value and any dependent weight, freight, remaining-rate, or cap calculation `估算`. Preserve the estimate's basis and review status. Keep a suspect source value distinguishable from a later correction.
+- Retain actual provider/tool, offer/pack and sales scope, metric period, and capture/verification time. Use an explicit time zone, normally Asia/Shanghai. Do not refresh timestamps just by rereading a cache.
+- Form `https://www.amazon.com/dp/<ASIN>` only for a confirmed ASIN. Keep row identity and specification consistent across inputs.
+- Display money with two decimals and percentages with one decimal where appropriate; use full precision for decisions. If rounding hides a boundary decision, show extra precision and explain the strict threshold.
+- Structured exports keep `screening_status`, `procurement_review_status`, and run completion separate. Keep source and assumption evidence with exported values.
 
-## 结论
+## 人工复核与入库交接
 
-After the table, provide at most three bullets: the leading result, the key evidence, and the immediate next action. Do not introduce a different table or a separate product-format section.
+Close with the most useful sourcing candidate, outstanding evidence/manual work, and any unfinished directions. An optional procurement cap is a scenario ceiling for remaining procurement-related costs, not a quote.
+
+Only invoke product import when requested or already authorized. Hand over selected ASINs, normalized direction keys, provenance, fields, and both states. For existing databases:
+
+- A screening pass without a verified quote stays product-table `待复核`, with `初筛通过、待人工询价` in notes.
+- Inspect actual headers/formulas before mapping fields; do not assume column letters from an older template. Do not overwrite procurement-after-cost profit formulas with V4.1 remaining values or invent new workbook columns for them.
+- Keep estimates labelled, preserve manual sourcing data, and do not write product outcomes into the direction sheet. A search with no candidate belongs in the task report, not a rewritten direction status.

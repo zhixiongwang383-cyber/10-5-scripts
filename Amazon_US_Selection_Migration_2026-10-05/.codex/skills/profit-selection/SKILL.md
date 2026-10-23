@@ -1,55 +1,37 @@
 ---
 name: profit-selection
-description: "Use for Amazon US product selection when the user supplies a specific keyword and wants concrete ASIN-level candidates ranked by the V4.0 profit-priority hard gates. Use Sorftime MCP exclusively for keyword-focused product search, ASIN screening, package data, shipping calculation, and margin ranking. Use for requests such as 按关键词选品, 找五个产品, 美国站选品, 毛利优先筛品, or 筛选 ASIN."
+description: "按指定关键词或已确定方向，对 Amazon US 具体 ASIN 做采购前自动初筛，按采购前剩余金额排序并交人工询价。用于利润选品、按关键词选品或筛选 ASIN；默认 MJJL，可明确选择 Sorftime。方向发现与数据库导入由各自技能处理。"
 ---
 
-# 利润选品
+# 利润选品 V4.1
 
-Screen concrete Amazon US products from a user-specified keyword. Use a focused fuzzy keyword search, not a random whole-site investigation. Apply the V4.0 operational configuration derived from the supplied V3.0 template and the user's current exchange-rate setting.
+Find concrete Amazon US products worth manual sourcing review within a supplied keyword or established direction. Purchase quotes are intentionally outside the automatic gate. A screening pass is not a purchase approval or a net-profit claim.
 
-## Required setup
+## Setup and routing
 
-- Work only on Amazon US. Exclude all Japan-market data, links, and analysis.
-- Require a specific keyword or a direction returned by the trend-direction skill. Ask for one if absent.
-- Use the connected Sorftime MCP exclusively for discovery, ASIN screening, and package details. Do not call MJJL or another Amazon data connector, even when connected. Inspect the actual Sorftime tool descriptions and use US-site parameters. If Sorftime is unavailable, stop and say it must be connected; if a required field is absent, mark the product `REVIEW` rather than switching providers, using web search, or inventing a value.
-- Read [V4.0 selection rules](references/v4.0-selection-rules.md) and [the shared output schema](references/shared-output-schema.md) before research.
-- Read [category and product exclusions](references/exclusion-screen.md) before screening. Apply exclusions to the specific subcategory or product form; never reject an entire Amazon primary category.
-- Check the shared direction database when available. Normalize direction keys as lowercase trimmed keywords. Respect an already-researched direction unless the user asks for a recheck.
+- Read [V4.1 rules](references/v4.1-selection-rules.md) for gates, formulas, evidence, budgets, and states. Read [product exclusions](references/exclusion-screen.md) before screening and [product output](references/shared-output-schema.md) before reporting.
+- Default to **MJJL**. Accept explicit `接口=MJJL` or `接口=Sorftime`, including equivalent natural language. Keep the selected provider throughout the run; report unavailability rather than silently switching. Read [MJJL mode](references/mjjl-mode.md) only for that provider.
+- Apply the user's explicit task thresholds, budgets, and parameter overrides before defaults, and disclose them. Work on Amazon US only. If neither a keyword nor an established direction is available, request it.
+- Use the established direction as input. Do not rerun direction trends, new-product share, or market competition gates. Check only candidate relevance and specific product-form exclusions; a primary department label cannot reject a product.
+- When using history, normalize direction keys by trimming, lowercasing, and collapsing whitespace. An existing direction row alone does not prove prior profit screening. Reuse attributable product research and respect an explicit avoid marker or recheck instruction.
 
-## Workflow
+## Product workflow
 
-1. Search only the user's keyword and close fuzzy variants with Sorftime `product_search_from_name` (up to 20 per page). Use Sorftime `product_search` with `search_name` and US price/sales filters where useful. Keep the query anchored to the requested product intent; do not scan the whole marketplace randomly.
-2. Create ASIN candidates from those Sorftime results. For each candidate, obtain or verify the ASIN, Amazon link, primary category, current US price, listing age, monthly sales estimate, and FBA fee. Use Sorftime `product_detail` for a missing decisive ASIN-level field; use `product_report` only if the detail response lacks a decision-changing field. Use `product_variations` only when parent/child ASIN data must be resolved.
-3. Apply the price, listing-age, monthly-sales, specific subcategory, and product-complexity gates before a package-data call. Unless the user explicitly changes it, require monthly sales strictly above 50 and below 1,000 units. Treat missing sales as `REVIEW` and values outside the range as `FAIL`. Do not use a primary-category name alone as a red-ocean rejection reason. Stop deep verification immediately for a failed ASIN.
-4. For a preliminary pass, obtain package actual weight and, where available, length, width, and height from Sorftime ASIN-level data. Calculate chargeable weight, first-mile shipping, and final screening margin using the V4.0 rules. If Sorftime does not supply FBA or usable package weight after the targeted check, keep `REVIEW` and leave the margin unavailable.
-5. Mark only fully populated passing rows as `PASS`. Mark missing core fields as `REVIEW`; request only the missing field. Mark hard-gate failures as `FAIL` with the exact reason.
-6. Stop the current direction after three consecutive `FAIL` rows. If fewer than the requested number of qualified products remain, return the valid rows as `PARTIAL`; never weaken a hard gate to meet quota.
-7. Record the direction conclusion to the shared direction database, but do not save raw tool responses, per-ASIN cache entries, or logs as direction history.
+1. Inspect the selected provider's current tool schema. Search the supplied intent and close variants, normally about 20 results per page. In Sorftime mode use US `product_search_from_name` / `product_search` and targeted detail/report/variation tools as available; in MJJL mode follow its reference.
+2. Remove irrelevant matches and deduplicate known parent families. Confirm the actual selling ASIN, pack count, and specification. Keep price, monthly-sales scope, FBA, and package evidence tied to that same offer; never assign parent-family sales to each child.
+3. Reuse applicable evidence and run cheap gates first. Prefer the original core price/age/sales band for discovery without imposing the removed sales ceiling or age cutoff. Retrieve package/FBA details only for candidates whose decision can still change.
+4. Calculate and classify using V4.1. Missing procurement is expected; missing or estimated required market/package evidence is not a verified pass. Query only decision-relevant missing or conflicting fields, using batches where supported.
+5. Stop at the requested number of screening passes, exhausted relevant candidates, provider unavailability, or the direction/run call limit. Three failed candidates do not stop a direction. Report unfinished coverage separately from a confirmed product failure.
+6. Rank the verified passing set by remaining USD, remaining rate, then listing recency. Report the requested passes plus clearly separated reviews/rejects as required by the output reference; never count estimates toward the passing quota.
 
-## Margin and ranking
+## Output and database handoff
 
-- Use the exact monthly-sales, price, listing-age, and margin thresholds in [V4.0 selection rules](references/v4.0-selection-rules.md), plus the specific subcategory and product-form exclusions in [category and product exclusions](references/exclusion-screen.md).
-- Calculate chargeable weight as `max(actual package weight kg, L cm × W cm × H cm ÷ 6000)`. When any dimension is missing, use actual package weight only and label the calculation basis.
-- Calculate first-mile cost as `chargeable weight × ¥15/kg ÷ 6.7`. Use the fixed commission rate of 15% and fixed return rate of 8%.
-- Calculate final screening margin as `1 − FBA/price − 15% − 8% − first-mile/price`. Do not add purchase cost, storage, advertising, ROI, or a dynamic return rate; label the result as the script's screening margin, not a complete landed-profit forecast.
-- Sort `PASS` rows by final screening margin descending, listing age ascending, then price ascending.
+Use the product-only [output schema](references/shared-output-schema.md). Keep automatic screening and manual procurement review separate. Document model parameters, field evidence, sales period, verification time, overrides, and actual call counts.
 
-## Guardrails
+Profit selection does not write direction conclusions. Do not modify direction-table results, review status, summaries, or notes, including when no ASIN qualifies. Keep that outcome in the task report or an authorized product research record.
 
-- Preserve the 100 effective-call budget: direction exploration 25%, initial screening plus package deep check 60%, and review/overflow 15%. History lookup, automatic calculation, and history write-back do not consume this product-data budget.
-- Reuse complete, current fields. Call only when a missing, stale, conflicting, or newly introduced field can change the decision.
-- Count only Sorftime calls toward the 100-call product-data budget. If a Sorftime endpoint or field is unavailable, report it and continue only with fields already returned by Sorftime; do not use another provider to fill the gap.
-- Treat a missing required field as `REVIEW`, never as zero or a pass.
-- Do not reject a candidate solely because it belongs to a broad Amazon primary category. Record the actual subcategory or product-form trigger from [category and product exclusions](references/exclusion-screen.md). Do not invent compliance requirements; if a product's classification or documents are unclear, mark `REVIEW` and state what must be verified.
-- Do not use a purchase-cost-rate assumption, warehouse-rate assumption, advertising ACOS, or ROI threshold.
-- Keep an ASIN's Amazon link only after confirming its ASIN. Do not infer product details from a title alone.
+When product import is requested or already authorized, hand the selected ASINs and their evidence to `product-database-import`:
 
-## Output
-
-Render the result exactly according to [the shared output schema](references/shared-output-schema.md).
-
-- Set `调研类型` to `利润选品`.
-- Populate the ASIN, Amazon link, category, price, age, FBA, package data, chargeable weight, first-mile cost, and final screening margin where verified.
-- Set `趋势 / 快筛信号` to `n.a. — 未运行趋势方向雷达` unless the user supplied a verified trend result.
-- Use `PASS`, `REVIEW`, `FAIL`, or `PARTIAL` exactly in `准入状态`; place every failed gate and incomplete field in `风险 / 淘汰理由`.
-- Return no more rows than the user asks for when enough `PASS` rows exist. If fewer pass, return the smaller valid set and state `PARTIAL` rather than padding the table with guesses.
+- A V4.1 `PASS` lacking a verified purchase quote maps to the existing product sheet's `待复核`, with `初筛通过、待人工询价` in its notes. Do not translate screening `PASS` directly to final database `通过`.
+- Preserve the workbook's existing procurement-based profit formulas and manual data. Do not put the procurement-before-cost rate into a formula column representing procurement-after-cost profit; put the V4.1 measures in an appropriate existing input field or notes after inspecting actual headers.
+- Do not change workbook columns, dropdowns, direction records, or import authorization merely to accommodate this skill. Estimated package values keep their estimate labels through handoff.

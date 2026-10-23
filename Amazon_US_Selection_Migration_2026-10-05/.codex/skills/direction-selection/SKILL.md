@@ -1,55 +1,36 @@
 ---
 name: direction-selection
-description: "Use for Amazon US opportunity discovery when the user wants randomly sampled, blue-ocean product directions rather than a finished product shortlist. First exclude listed avoid-list forms and every direction already present in the shared history database, then use Sorftime's first-three-page organic aggregate for three-month new-product share and apply a hard average/median selling-price cap. Use for requests such as 随机找趋势方向, 找蓝海方向, 美国站趋势雷达, or 规避历史方向后找新品。"
+description: "Discover randomly sampled Amazon US product directions with Sorftime using the V5.0 new-product, sales, price, rating-competition and search-growth gates. Exclude banned forms and all researched directions first. Use for 方向选品, 随机找趋势方向, 找蓝海方向, 美国站趋势雷达 or 规避历史方向后找新品; concrete ASIN profit selection belongs to profit-selection."
 ---
 
-# 方向选品
+# 方向选品 V5.0
 
-Discover and validate Amazon US product directions through random market sampling. Return direction-level opportunities, not a random product dump, ASIN shortlist, or full profitability study.
+寻找通过全部必查条件的美国站方向候选。方向筛选达标后仍待复核，不代表具体 ASIN、利润或整个市场的可做性已确认。
 
-## Required setup
+## 执行前
 
-- Work only on Amazon US.
-- Do not require or ask for a seed keyword. The workflow starts from Sorftime's Amazon US category tree or another Sorftime category-discovery equivalent.
-- Use the connected Sorftime MCP exclusively for every market and product-data call. Do not invoke MJJL, web search, or another Amazon data connector. Inspect Sorftime's available tool descriptions before calling it. If Sorftime is unavailable or does not return a required field, preserve the missing-data state; do not invent figures.
-- Read the V4.8 rules, shared output schema, and category/product exclusion screen before sampling. The current rules use Sorftime `category_keywords`'s first-three-page aggregate field `search_result_top3_pages_new_product_3m_count_share` as the new-product metric, use the matching sales-share field for the borderline band, and require a returned-product average/median price guard.
-- Read the current shared direction database before sampling. Use the main direction sheet's standard direction key column when available. Normalize Unicode text with case folding, trimmed text, collapsed internal spaces, and the separator " | ". Build a canonical key as normalized core buyer keyword + " | " + normalized specific product form, and keep the normalized core keyword as a secondary duplicate key.
-- Treat every existing canonical or secondary normalized direction key as already researched and unavailable for this run, including rows marked as researched, pending review, or avoid. Treat rows containing an avoid conclusion as an explicit stop list. If the current database cannot be read, return STOP_NO_DATA rather than claiming that history was excluded.
-- Exclude the specific saturated subcategories and complex product forms in the exclusion screen before the new-product gate. Never exclude an entire Amazon primary category from its name alone.
+- 市场及产品数据仅调用 Sorftime MCP，站点固定 US；先检查当前工具说明。无需用户提供种子词，不使用 MJJL、网页或记忆中的产品制造候选。
+- 加载唯一的数值与计算规则：[V5.0 执行规则](references/v4.8-rules.md)。沿用旧文件路径以保持兼容，文件内容以 V5.0 为准；历史源表不是现行规则。
+- 加载[排除规则](references/exclusion-screen.md)和[输出与状态约定](references/shared-output-schema.md)。
+- 先读取当前共享数据库及可取得的既有标准化调研结果，包括尚未导入的批次。当前项目工作库为 `E:/10.5-脚本/Amazon_US_Selection_Migration_2026-10-05/data/共享查重数据库-美国站_人工待复核补录.xlsx`，方向子表为 `共享查重数据库`；用户另行指定时使用其指定工作库。数据库不可读时返回 `STOP_NO_DATA`，不能宣称已查重。
 
-## Random discovery workflow
+## 发现与筛选
 
-1. Load the exclusion screen and the shared direction database. Build two in-memory stop lists: excluded product forms/categories and all normalized historical direction keys.
-2. Generate a local pseudo-random seed from the Asia/Shanghai execution timestamp and record it. Query the Amazon US category tree with Sorftime, locally shuffle the returned roots, recursively expand sampled nodes until a specific queryable subcategory is reached, and sample without replacement. This is a bounded local shuffle of Sorftime results, not a statistically uniform whole-market sample. Use the returned category path and node ID; do not choose categories from memory or web search.
-3. For each sampled node, query Sorftime `category_keywords`, normally page 1. Preserve the returned core buyer keyword, specific product form, and subcategory. Treat `search_result_top3_pages_new_product_3m_count_share` as the authoritative first-three-page, within-three-month new-product-count share and retain `search_result_top3_pages_new_product_3m_sales_share` for the borderline rule.
-4. Normalize the returned canonical direction key and secondary core-key. Skip it before scoring when either key matches the history stop list, the exclusion screen, or another candidate already seen in this run. Keep a compact sampling audit note so the skipped reason remains visible.
-5. For each remaining eligible direction, use the returned category-keywords fields to apply the three-month first-three-page gate: `>=12%` passes; `8%` to `<12%` passes only when the matching three-month new-product sales share is `>=5%`; `<8%` fails. Then query Sorftime `keyword_search_results` once with page 1 and organic positions only, up to 20 products, for the returned-product price guard. Across all valid returned USD selling prices, calculate the arithmetic average and median. Exclude directions when either price value is strictly greater than $40. Never fill missing aggregate fields, sales shares, or prices with zero or infer them.
-6. On the first direction that passes both the three-month first-three-page new-product gate and the price guard, mark it EXCELLENT_CASE — 新品数占比与客单价通过 and output it. Rank qualified directions by three-month new-product-count share descending, then three-month new-product-sales share descending. The default request returns one direction and stops after the first pass. Continue sampling only when the user asks for more than one direction.
-7. On a three-month new-product gate failure, mark the direction NOT_QUALIFIED — 新品数占比未通过. When the average or median returned selling price is above $40, mark NOT_QUALIFIED — 客单价超限. Keep the row visible when research results are requested and continue sampling until the requested qualified count is reached. A missing required three-month aggregate, borderline sales share, or price response is STOP_NO_DATA; optional checks cannot rescue a failed or unevaluable required gate.
-8. Do not impose an internal Sorftime call-count budget or stop solely because an attempt count is high. Continue sampling until the requested qualified count is reached; if the user does not specify a count, stop after the first direction that passes both required gates. Count every sampled node, duplicate, exclusion, review, price check, retry, and no-data response for audit and report those counts. Stop when the requested result count is reached, a required field cannot be evaluated, Sorftime returns a category/source stop or fails, or the user stops the run.
-9. Run optional checks only when the user expressly selects them. The required keyword_search_results page-1 price response must be reused if P1 is later selected; do not make a duplicate call. When more than one optional check is selected, use this order: keyword_trend; product_search_from_name with 10 same-form samples; P1 checks on the already returned keyword_search_results page. P1 is always last.
-10. Prepare one normalized direction record for the shared database after the conclusion. Use the product-database-import workflow's preview and user-selection step before writing a workbook row. Store only the direction and conclusion, never raw responses, ASIN caches, or logs.
+1. 由 Asia/Shanghai 执行时间生成本地伪随机种子，查询 Sorftime 类目树，打乱返回节点，逐层扩展到可查询子类目。使用实际返回的路径、节点及核心买家词，不放回抽样；这不是全市场均匀随机样本。
+2. 建立历史标准方向键、核心关键词及本轮已见集合。统一 Unicode、大小写和空白，标准键为 `核心关键词 | 具体产品形态`；任一历史键或明显同义方向命中即跳过，不论原状态。只有明确要求复查才重做历史方向。
+3. 从类目关键词接口发现候选，通常从第1页开始。立即按已返回词、类目及用途排除明显季节性、节日、年份方向，手机/智能手表及全部相关配件，以及其他禁用形态。不要为明显排除项追加数据调用。
+4. 执行关键词基础指标，随后只查自然搜索第1页做形态、价格与评分竞争检查，最后对仍符合条件的词查询一次月度趋势。数值、分母、样本下限、窗口及缺数处理全部遵循执行规则。
+5. 任一明确硬失败即淘汰并停止该方向后续查询。样本不准、历史不足、口径不明或缺少必需数据的方向单列待验证，不计数；绝不以缺数、可选信号或6个月补充核验救回失败项。
+6. 只有全部必查条件通过，才标为“规则筛选达标，待复核”并计入目标数量。默认找1个，用户要求多个时持续寻找至达到该数量。
+7. 默认不设费用或调用次数上限，取消旧25次上限。复用本轮响应并记录已探索节点/分页，不循环请求同一结果；服务持续不可用或本次已探索范围耗尽时保存进度，报告实际达标数、剩余数及恢复位置。
+   - 恢复同一轮时先读检查点，沿用已完成的有效结论，仅续查未执行项；检查点中的未完成候选不作为新的历史重复而丢弃。执行中不提前授予终态，遵循输出约定。
 
-## Guardrails
+## 数据与交付边界
 
-- The absence of a seed keyword is intentional. Never stop only because the user did not provide one.
-- Random means bounded local pseudo-random sampling of Sorftime category markets. Record the seed, sampled roots, sampled category paths, and attempt counts. Do not run an unbounded whole-site product scan or select a direction from memory.
-- Exclude all existing canonical and secondary history keys before the core gate, regardless of their current review status. Do not recreate a historical direction unless the user explicitly asks for a recheck.
-- Apply the exclusion screen to the most specific returned subcategory and product form. A broad department name such as Home & Kitchen, Beauty & Personal Care, Pet Supplies, Sports & Outdoors, Toys & Games, Clothing, Grocery, Health & Household, or Electronics is not a rejection reason by itself.
-- Treat the first-three-page three-month new-product-count aggregate and the returned-product price guard as required core gates. The three-month count share is the primary ranking signal, and the matching three-month sales share is used only for the `8%` to `<12%` borderline band. In this workflow, an eligible unseen direction that passes both gates is a new-product blue-ocean candidate. This status is an opportunity signal, not a claim that the whole market has low concentration unless a concentration/P1 check is also run. Trend, lightweight, and P1 remain optional annotations.
-- Do not automatically run any optional check after a core pass. An optional failure adds a review note but cannot reverse a core pass.
-- Do not call product detail, Top100 reports, full VOC, supplier search, or profitability deep dives in this skill. The required price guard may use only the returned product-level selling-price fields from the single keyword_search_results page.
-- Retry missing required category-keyword or price data once after 75 seconds when a retry is possible. Retry a selected optional response once after 75 seconds. Record STOP_NO_DATA or n.a. — 数据未获取 when the response remains unavailable.
-- Keep duplicate directions, excluded directions, source errors, timeouts, and no-data states visible in the result. Never fill missing fields with zero or guessed values.
-
-## Output
-
-Render the result according to the shared output schema.
-
-- Set 调研类型 to 趋势方向.
-- In the summary, state Amazon US, the local random seed, the random sampling scope and sampled category paths, the number of sampled nodes and attempt counts, the Sorftime method, the category-keyword/price response times when available, returned rows, and qualified rows. Do not describe a nonexistent user seed.
-- Set 核心关键词 to the returned buyer keyword for each direction. It is not a required user input.
-- Start 趋势 / 快筛信号 with the first-three-page three-month new-product-count share, the three-month new-product-sales share when used for the borderline band, the valid price sample count, average selling price, and median selling price. Set 准入状态 to EXCELLENT_CASE — 新品数占比与客单价通过 after both required gates pass. Use NOT_QUALIFIED — 新品数占比未通过 for a three-month gate failure, NOT_QUALIFIED — 客单价超限 for an average or median price above $40, NOT_ELIGIBLE — 排除规则命中 for an exclusion match, and STOP_NO_DATA when the required aggregate, borderline sales share, or prices cannot support the required calculation.
-- Set product-specific fields, including ASIN, FBA, size, and margin, to n.a. — 方向阶段未调用产品详情 unless the same field was explicitly returned and is essential to the direction verdict. The selling-price average and median are required direction-level signals and must be reported separately.
-- Rank qualified directions first by three-month first-three-page new-product-count share, then by the matching three-month new-product-sales share. Keep sampled rejects and skipped reasons after them when the user asks for the research set.
-
+- 趋势为必查项。一次月度响应同时用于增长计算和隐藏季节性判断；不另做季节性报告，不假设每个词都有完整两年历史。
+- 近6个月具体新品核验、轻小件与销量集中度仅在用户要求时执行；附加结果与必查结论分开记录。
+- 本 skill 不做产品详情、Top100 全量报告、完整 VOC、供应商或利润深挖。按需6个月核验使用带上架日期范围的产品搜索，不能把它冒充前三页新品占比。
+- 超时或无响应的重试、正常但不完整响应的处理，以及服务中断见执行规则。缺失值不用零或猜测填充。
+- 只保存标准化方向、指标、结论和紧凑进度；原始响应、ASIN列表缓存及工具日志不落盘。实际数据只作本轮内存计算。
+- 按输出约定排序并隐藏整列空白/未执行字段。全部达标仍明确提供 `database_status=待复核`，不自动改成“通过”。
+- 写工作簿走 `product-database-import` 的预览和用户选择流程，复用已明确授权范围，写现有方向子表。调用方向选品本身不授权导入，不新增子表，不追溯改写历史结论或修改定时任务。
