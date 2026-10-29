@@ -1,5 +1,7 @@
 # ASIN product worksheet schema
 
+Current working database: `E:\10.5-脚本\shared-direction-database-us-working.xlsx`. Read the actual worksheet names, headers, and formulas from this file before importing. The bundled workbook and column maps below are schema references only; do not select the template as the live database or assume its layout matches this working file.
+
 The second worksheet of `assets/shared-direction-database-us.xlsx` is `产品库_ASIN模板`. Its header is row 6, data/examples begin at row 7, and A:AO contains 41 columns. Rows 7–11 are five sourced examples from the prior product workbook, not automatically approved live records. Two examples have reported non-placeholder purchase prices (¥7 and ¥34.66); the other three have blank quotes. A ¥10 placeholder is not an actual quote. The market prices and sales in the source have no unified observation time; preserve that limitation in column O.
 
 | Area | Columns | Fields |

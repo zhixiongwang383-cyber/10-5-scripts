@@ -1,0 +1,215 @@
+{
+  "run_time": "2026-10-27T15:16:26+08:00",
+  "rules_version": "5.0",
+  "target_count": 40,
+  "queried_keyword_count": 92,
+  "numeric_pass_count": 3,
+  "pending_verification_count": 21,
+  "failed_or_excluded_count": 27,
+  "imported_count": 24,
+  "skipped_existing_count": 27,
+  "database_written": true,
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "sheet": "共享查重数据库",
+  "write_rows": [
+    837,
+    860
+  ],
+  "new_rows": [
+    {
+      "row": 837,
+      "serial": 831,
+      "direction_key": "egg cracker | egg cracker",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 838,
+      "serial": 832,
+      "direction_key": "screw hole repair kit | screw hole repair kit",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 839,
+      "serial": 833,
+      "direction_key": "counted cross stitch kits | counted cross stitch kits",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 840,
+      "serial": 834,
+      "direction_key": "wood shims for leveling | wood shims for leveling",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 841,
+      "serial": 835,
+      "direction_key": "stretch food covers | stretch food covers",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 842,
+      "serial": 836,
+      "direction_key": "disposable food covers | disposable food covers",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 843,
+      "serial": 837,
+      "direction_key": "squishy opener tool | squishy opener tool",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 844,
+      "serial": 838,
+      "direction_key": "field recorder | field recorder",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 845,
+      "serial": 839,
+      "direction_key": "hot chocolate maker | hot chocolate maker",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 846,
+      "serial": 840,
+      "direction_key": "milk steamer | milk steamer",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 847,
+      "serial": 841,
+      "direction_key": "milk frother and steamer | milk frother and steamer",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 848,
+      "serial": 842,
+      "direction_key": "cold foam maker | cold foam maker",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 849,
+      "serial": 843,
+      "direction_key": "nut milk maker | nut milk maker",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 850,
+      "serial": 844,
+      "direction_key": "small freezer | small freezer",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 851,
+      "serial": 845,
+      "direction_key": "mini fridge cabinet | mini fridge cabinet",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 852,
+      "serial": 846,
+      "direction_key": "hot plate electric | hot plate electric",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 853,
+      "serial": 847,
+      "direction_key": "electric skillet with lid | electric skillet with lid",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 854,
+      "serial": 848,
+      "direction_key": "mini food processor | mini food processor",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 855,
+      "serial": 849,
+      "direction_key": "blender and food processor combo | blender and food processor combo",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 856,
+      "serial": 850,
+      "direction_key": "slushie machine | slushie machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 857,
+      "serial": 851,
+      "direction_key": "soft serve ice cream machine | soft serve ice cream machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 858,
+      "serial": 852,
+      "direction_key": "small ice cream maker | small ice cream maker",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 859,
+      "serial": 853,
+      "direction_key": "chocolate fondue mug | chocolate fondue mug",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    },
+    {
+      "row": 860,
+      "serial": 854,
+      "direction_key": "air mattress repair patch kit | air mattress repair patch kit",
+      "status": "待复核",
+      "first_query_date": "2026-10-27 15:16:26",
+      "last_query_date": "2026-10-27 15:16:26"
+    }
+  ],
+  "unique_direction_keys": true,
+  "paused_fields": "not_run",
+  "notes": "本轮局部随机抽样，未达到40；已写入本轮去重后的新增数值通过方向，待复核项保留真实缺口。"
+}

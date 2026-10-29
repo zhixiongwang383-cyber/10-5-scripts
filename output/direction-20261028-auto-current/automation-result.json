@@ -1,0 +1,62 @@
+{
+  "automation_id": "5-20",
+  "rules_version": "5.0",
+  "status": "STOP_NO_DATA",
+  "started_at_utc": "2026-10-28T07:48:43.432Z",
+  "checked_at_utc": "2026-10-28 07:49:46 UTC",
+  "timezone": "Asia/Shanghai",
+  "target": 40,
+  "found": 0,
+  "pending_verification": 0,
+  "failed": 0,
+  "remaining": 40,
+  "candidate_counts_note": "未取得任何本轮关键词候选，0不是已完成筛选后的市场结论。",
+  "source": "Sorftime MCP",
+  "amz_site": "US",
+  "hard_conditions": {
+    "monthly_search_volume": ">1000",
+    "search_result_top3_pages_new_product_3m_count_share": ">15"
+  },
+  "suspended_rules": {
+    "new_product_sales_share": "not_run",
+    "p1_prices": "not_run",
+    "p1_same_form_count": "not_run",
+    "rating_competition": "not_run",
+    "keyword_trends": "not_run"
+  },
+  "sampled_category_pages": [],
+  "queried_keywords": [],
+  "candidate_records": [],
+  "blocking_reason": "Sorftime category_tree 美国站查询被审批机制拒绝：调用需要审批，当前审批策略为 never。未返回类目树或关键词数据。",
+  "successful_market_requests": 0,
+  "blocked_market_requests": 1,
+  "resume_from": "审批配置允许 Sorftime 后，从 US category_tree 开始新抽样；先重读共享工作库与最新历史研究。",
+  "import": {
+    "skill": "product-database-import",
+    "authorization": "用户已授权本轮全部新增自动导入，包括不足40条时",
+    "preview_candidates": 0,
+    "new": 0,
+    "updated": 0,
+    "skipped": 0,
+    "non_importable": 0,
+    "database_written": false,
+    "target": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+    "reason": "本轮没有实际查询获得的方向记录，无可导入数据。"
+  },
+  "output_policy": "只保存标准化结论及紧凑运行状态，未保存原始响应、ASIN缓存或工具日志。",
+  "database_audit": {
+    "direction_records": 1007,
+    "unique_direction_keys": 1007,
+    "max_serial": 1007,
+    "last_data_row": 1013,
+    "worksheets": [
+      "共享查重数据库",
+      "产品库_ASIN模板",
+      "供应链信息-二筛"
+    ],
+    "sha256": "79593e3879814d860920530e87674697097bf4dac28dbe01936151da2644bb92",
+    "database_unchanged": true
+  },
+  "completed_at_utc": "2026-10-28T07:50:59.382546+00:00",
+  "completed_at_local": "2026-10-28T15:50:59.382546+08:00"
+}

@@ -1,0 +1,761 @@
+{
+  "automation_id": "5-20",
+  "completed_at": "2026-10-29T12:49:19.085379+08:00",
+  "rules_version": "5.0",
+  "status": "TARGET_SHORTFALL_IMPORTED",
+  "target": 40,
+  "found": 3,
+  "remaining": 37,
+  "pending_verification": 8,
+  "numeric_failed": 43,
+  "excluded": 10,
+  "failed_or_excluded": 53,
+  "non_importable_keywords": 303,
+  "imported": 64,
+  "updated": 0,
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "database_written": true,
+  "written_rows": [
+    1253,
+    1316
+  ],
+  "fixed_serials": [
+    1247,
+    1310
+  ],
+  "database_directions_after": 1310,
+  "observations": 5558,
+  "unique_queried_keywords": 4452,
+  "keyword_call_count": 509,
+  "category_tree_call_count": 47,
+  "capture_note": "27 requests completed before local normalization failed; responses unavailable, these exact pages retried once for capture.",
+  "scope": "Sorftime US；Luggage & Travel Gear、Bedding、Shoe/Jewelry/Watch Accessories、Camera/Photo Accessories、Furniture、Sports Apparel & Equipment返回分支的选定节点与分页。并非全站均匀随机样本。",
+  "stop_reason": "本轮预选节点及可用分页已完成，实际仅3个新增方向达标；不将未探索类目解释为无合格方向。",
+  "seed": 29035455,
+  "qualified": [
+    {
+      "keyword": "inflatable couch",
+      "monthly_search_volume": "108461",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "path": "Furniture > Living Room Furniture > Sofas & Couches",
+      "node_id": "3733551",
+      "page": 2,
+      "query_time": "2026-10-29T12:30:46+08:00",
+      "direction_key": "inflatable couch | inflatable couch",
+      "chinese": "充气沙发",
+      "request_started_at": "2026-10-29T12:30:46+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "EXCELLENT_CASE",
+      "database_status": "待复核",
+      "eligible_for_count": true,
+      "reason": "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词",
+      "aliases": [
+        "inflatable couch",
+        "blow up couch"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 2,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        2,
+        3
+      ],
+      "source_pages": [
+        {
+          "node_id": "3733551",
+          "page": 2
+        },
+        {
+          "node_id": "3733531",
+          "page": 3
+        }
+      ],
+      "candidate_id": 40
+    },
+    {
+      "keyword": "expandable dining table",
+      "monthly_search_volume": "37400",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "path": "Furniture > Kitchen Furniture > Kitchen & Dining Room Sets",
+      "node_id": "8566630011",
+      "page": 3,
+      "query_time": "2026-10-29T12:30:46+08:00",
+      "direction_key": "expandable dining table | expandable dining table",
+      "chinese": "可扩展餐桌",
+      "request_started_at": "2026-10-29T12:30:46+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "EXCELLENT_CASE",
+      "database_status": "待复核",
+      "eligible_for_count": true,
+      "reason": "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词",
+      "aliases": [
+        "extendable dining tables",
+        "expandable dining table"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 3,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        2,
+        3
+      ],
+      "source_pages": [
+        {
+          "node_id": "8566630011",
+          "page": 2
+        },
+        {
+          "node_id": "8566630011",
+          "page": 3
+        }
+      ],
+      "candidate_id": 24
+    },
+    {
+      "keyword": "collapsible stool with cushion",
+      "monthly_search_volume": "6312",
+      "search_result_top3_pages_new_product_3m_count_share": "17.00",
+      "path": "Furniture > Game & Recreation Room Furniture > Folding Stools",
+      "node_id": "681149011",
+      "page": 3,
+      "query_time": "2026-10-29T12:30:46+08:00",
+      "direction_key": "collapsible stool with cushion | collapsible stool with cushion",
+      "chinese": "带坐垫折叠凳",
+      "request_started_at": "2026-10-29T12:30:46+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "EXCELLENT_CASE",
+      "database_status": "待复核",
+      "eligible_for_count": true,
+      "reason": "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词",
+      "aliases": [
+        "folding step stool",
+        "collapsible stool",
+        "foldable step stool",
+        "folding stool",
+        "foldable stool",
+        "folding bar stool",
+        "collapsible step stool",
+        "folding step stools for adults",
+        "folding stools for adults portable",
+        "small folding step stool",
+        "foldable bar stool",
+        "foldable stool chair",
+        "foldable step stool for adults",
+        "portable folding stool",
+        "folding stools",
+        "collapsible stool with cushion",
+        "folding step stool for kids",
+        "small folding stool",
+        "collapsable stool",
+        "fold up stool",
+        "foldable step stool for kids",
+        "folding foot stool"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 3,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source_pages": [
+        {
+          "node_id": "681149011",
+          "page": 1
+        },
+        {
+          "node_id": "681149011",
+          "page": 1
+        },
+        {
+          "node_id": "681149011",
+          "page": 1
+        },
+        {
+          "node_id": "681149011",
+          "page": 1
+        },
+        {
+          "node_id": "681149011",
+          "page": 1
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 2
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        },
+        {
+          "node_id": "681149011",
+          "page": 3
+        }
+      ],
+      "candidate_id": 17
+    }
+  ],
+  "pending": [
+    {
+      "keyword": "360 car camera",
+      "monthly_search_volume": "6742",
+      "search_result_top3_pages_new_product_3m_count_share": "17.89",
+      "path": "Camera & Photo Accessories > Action Camera Accessories",
+      "node_id": "75364150011",
+      "page": 2,
+      "query_time": "2026-10-29T12:07:55+08:00",
+      "direction_key": "360 car camera | car camera",
+      "chinese": "车载相机",
+      "request_started_at": "2026-10-29T12:07:55+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "车载相机的用途、供电及无线属性未明确，安装安全及所需产品文件未确认",
+      "aliases": [
+        "360 car camera"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 2,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        2
+      ],
+      "source_pages": [
+        {
+          "node_id": "75364150011",
+          "page": 2
+        }
+      ],
+      "candidate_id": 14
+    },
+    {
+      "keyword": "car window projector",
+      "monthly_search_volume": "15345",
+      "search_result_top3_pages_new_product_3m_count_share": "29.00",
+      "path": "Camera & Photo Accessories > Slide Projectors",
+      "node_id": "525464",
+      "page": 1,
+      "query_time": "2026-10-29T12:01:27+08:00",
+      "direction_key": "car window projector | car window projector",
+      "chinese": "车窗投影设备",
+      "request_started_at": "2026-10-29T12:01:27+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "车窗投影设备的供电、无线属性和实际全年用途未确认",
+      "aliases": [
+        "car window projector",
+        "holiday car window projector"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 1,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        1
+      ],
+      "source_pages": [
+        {
+          "node_id": "525464",
+          "page": 1
+        },
+        {
+          "node_id": "525464",
+          "page": 1
+        }
+      ],
+      "candidate_id": 15
+    },
+    {
+      "keyword": "brottar display cabinet with glass doors, 4-tier curio cabinet",
+      "monthly_search_volume": "8015",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "path": "Furniture > Accent Furniture > Glass Display Cabinets",
+      "node_id": "3733841",
+      "page": 3,
+      "query_time": "2026-10-29T12:30:46+08:00",
+      "direction_key": "brottar display cabinet with glass doors, 4-tier curio cabinet | display cabinet",
+      "chinese": "玻璃展示柜",
+      "request_started_at": "2026-10-29T12:30:46+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "数值通过词含brottar名称和具体商品描述，品牌/型号或通用形态尚未确认；该词指标不得改称整个展示柜市场指标",
+      "aliases": [
+        "display cabinet",
+        "glass display cabinet",
+        "curio cabinet",
+        "display cabinet with glass doors",
+        "glass cabinet",
+        "curio cabinets with glass doors",
+        "corner display cabinet",
+        "corner curio cabinet",
+        "glass cabinet display case",
+        "display cabinet with lights",
+        "arched display cabinet",
+        "brottar display cabinet with glass doors, 4-tier curio cabinet"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 3,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source_pages": [
+        {
+          "node_id": "681151011",
+          "page": 2
+        },
+        {
+          "node_id": "10824421",
+          "page": 2
+        },
+        {
+          "node_id": "10824421",
+          "page": 3
+        },
+        {
+          "node_id": "3733841",
+          "page": 1
+        },
+        {
+          "node_id": "16187580011",
+          "page": 3
+        },
+        {
+          "node_id": "3733841",
+          "page": 1
+        },
+        {
+          "node_id": "3733841",
+          "page": 2
+        },
+        {
+          "node_id": "3733841",
+          "page": 2
+        },
+        {
+          "node_id": "3733841",
+          "page": 3
+        },
+        {
+          "node_id": "3733841",
+          "page": 3
+        },
+        {
+          "node_id": "3733841",
+          "page": 3
+        },
+        {
+          "node_id": "3733841",
+          "page": 3
+        }
+      ],
+      "candidate_id": 20
+    },
+    {
+      "keyword": "heart rate monitor",
+      "monthly_search_volume": "111827",
+      "search_result_top3_pages_new_product_3m_count_share": "16.05",
+      "path": "Sports Apparel & Equipment > Running Equipment > Heart Rate Monitors",
+      "node_id": "3407971",
+      "page": 1,
+      "query_time": "2026-10-29T12:16:31+08:00",
+      "direction_key": "heart rate monitor | heart rate monitor",
+      "chinese": "心率监测设备",
+      "request_started_at": "2026-10-29T12:16:31+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "未明确运动记录或医疗监测用途，带电属性及适用文件未确认",
+      "aliases": [
+        "heart rate monitor",
+        "heart rate monitor chest strap",
+        "coros heart rate monitor",
+        "garmin heart rate monitor"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 1,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        1
+      ],
+      "source_pages": [
+        {
+          "node_id": "3407971",
+          "page": 1
+        },
+        {
+          "node_id": "3407971",
+          "page": 1
+        },
+        {
+          "node_id": "3407971",
+          "page": 1
+        },
+        {
+          "node_id": "3407971",
+          "page": 1
+        }
+      ],
+      "candidate_id": 38
+    },
+    {
+      "keyword": "portable tv",
+      "monthly_search_volume": "158987",
+      "search_result_top3_pages_new_product_3m_count_share": "17.00",
+      "path": "Furniture > Game & Recreation Room Furniture > TV Trays",
+      "node_id": "8516652011",
+      "page": 1,
+      "query_time": "2026-10-29T12:24:46+08:00",
+      "direction_key": "portable tv | portable tv",
+      "chinese": "便携式电视",
+      "request_started_at": "2026-10-29T12:24:46+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "便携电视的电池、无线属性及所需运输/产品文件未确认",
+      "aliases": [
+        "portable tv"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 1,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        1
+      ],
+      "source_pages": [
+        {
+          "node_id": "8516652011",
+          "page": 1
+        }
+      ],
+      "candidate_id": 48
+    },
+    {
+      "keyword": "pregnancy seat belt",
+      "monthly_search_volume": "25746",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "path": "Sports Apparel & Equipment > Golf Equipment > Golf Cart Accessories",
+      "node_id": "3410871",
+      "page": 2,
+      "query_time": "2026-10-29T12:30:46+08:00",
+      "direction_key": "pregnancy seat belt | pregnancy seat belt",
+      "chinese": "孕期汽车安全带调整装置",
+      "request_started_at": "2026-10-29T12:30:46+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "孕期乘员约束装置用途，未确认实际结构、适配及安全测试文件",
+      "aliases": [
+        "pregnancy seat belt"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 2,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        2
+      ],
+      "source_pages": [
+        {
+          "node_id": "3410871",
+          "page": 2
+        }
+      ],
+      "candidate_id": 49
+    },
+    {
+      "keyword": "rower",
+      "monthly_search_volume": "17659",
+      "search_result_top3_pages_new_product_3m_count_share": "20.75",
+      "path": "Sports Apparel & Equipment > Boating & Sailing > Rowing & Crew Equipment",
+      "node_id": "2342466011",
+      "page": 1,
+      "query_time": "2026-10-29T12:19:07+08:00",
+      "direction_key": "rower | rower",
+      "chinese": "划船训练器",
+      "request_started_at": "2026-10-29T12:19:07+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "同词来源为Rowing & Crew Equipment，未确认指室内训练器还是水上划船设备；结构及带电属性不明",
+      "aliases": [
+        "rower",
+        "concept 2 rower accessories"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 1,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        1
+      ],
+      "source_pages": [
+        {
+          "node_id": "2342466011",
+          "page": 1
+        },
+        {
+          "node_id": "2342466011",
+          "page": 1
+        }
+      ],
+      "candidate_id": 51
+    },
+    {
+      "keyword": "seat belt extender",
+      "monthly_search_volume": "97626",
+      "search_result_top3_pages_new_product_3m_count_share": "21.00",
+      "path": "Sports Apparel & Equipment > Golf Equipment > Golf Cart Accessories",
+      "node_id": "3410871",
+      "page": 1,
+      "query_time": "2026-10-29T12:19:07+08:00",
+      "direction_key": "seat belt extender | seat belt extender",
+      "chinese": "汽车安全带延长器",
+      "request_started_at": "2026-10-29T12:19:07+08:00",
+      "source_time_basis": "本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点",
+      "source_skill": "direction-selection V5.0 / automation 5-20",
+      "rules_version": "5.0",
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "reason": "车辆乘员约束系统用途，未确认适配结构、测试和安全文件",
+      "aliases": [
+        "seat belt extender",
+        "seatbelt extender",
+        "seat belt extenders for cars"
+      ],
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "search_result_top3_pages_new_product_3m_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "p1_same_form_count": "not_run",
+        "competition": "not_run",
+        "search_trend": "not_run"
+      },
+      "keyword_metric_scope": "所列原关键词前三页近3个月统计，未重标为任何选定子形态",
+      "category_keyword_discovery_page": 1,
+      "search_result_statistic_page_range": "1–3",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "source_pages": [
+        {
+          "node_id": "3410871",
+          "page": 1
+        },
+        {
+          "node_id": "3410871",
+          "page": 2
+        },
+        {
+          "node_id": "3410871",
+          "page": 3
+        }
+      ],
+      "candidate_id": 57
+    }
+  ],
+  "keyword_audit_status_counts": {
+    "HISTORY_SKIP": 2962,
+    "NOT_ELIGIBLE": 140,
+    "NOT_QUALIFIED": 1034,
+    "REVIEW": 10,
+    "EXCELLENT_CASE": 3,
+    "UNMAPPED_KEYWORD": 303
+  },
+  "database_sha256_after": "466c0b7adceedb38d23ce5468791f281a0b256d37c1d02877454b15625463986",
+  "verification": {
+    "keys_unique": true,
+    "typed_dates": true,
+    "old_xml_rows_preserved": 1252,
+    "non_direction_package_parts_unchanged": 12,
+    "products_and_supply_unchanged": true,
+    "existing_wrapped_styles_reused": true,
+    "rendered_new_rows_checked": true,
+    "source_metrics_and_paused_fields_independently_verified": true
+  },
+  "files": {
+    "directions": "E:\\10.5-脚本\\output\\direction-20261029-1155\\directions-and-reasons.csv",
+    "queried_keywords": "E:\\10.5-脚本\\output\\direction-20261029-1155\\queried-keywords-and-reasons.csv",
+    "non_importable": "E:\\10.5-脚本\\output\\direction-20261029-1155\\non-importable-keywords.csv",
+    "preview_and_import": "E:\\10.5-脚本\\output\\direction-20261029-1155\\result.json"
+  }
+}

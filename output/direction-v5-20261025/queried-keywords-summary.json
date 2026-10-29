@@ -1,0 +1,15 @@
+{
+  "raw_records": 5182,
+  "unique_keywords": 5172,
+  "overall_status_counts": {
+    "不通过": 5151,
+    "待验证": 20,
+    "未终态": 1
+  },
+  "new_count_gate_counts": {
+    "新品数占比不通过 (<=15%)": 5013,
+    "新品数占比通过 (>15%)": 159
+  },
+  "qualified_keywords": [],
+  "csv": "E:\\10.5-脚本\\output\\direction-v5-20261025\\queried-keywords-new-product-shares.csv"
+}

@@ -1,5 +1,7 @@
 # Shared direction database schema
 
+Current working database: `E:\10.5-脚本\shared-direction-database-us-working.xlsx`. Read the actual worksheet names, headers, and formulas from this file before importing. The bundled workbook and column maps below are schema references only; do not select the template as the live database or assume its layout matches this working file.
+
 The bundled source is `assets/shared-direction-database-us.xlsx`. Worksheet 1, `共享查重数据库`, is the writable direction sheet; worksheet 2, `产品库_ASIN模板`, is the 41-column ASIN product sheet; worksheet 3, `Sheet1`, is a legacy direction mirror and not a normal import target. Both active sheets have headers in row 6 and records or product examples beginning in row 7. See [product schema](product-schema.md) for the second worksheet.
 
 ## Main-sheet fields

@@ -1,0 +1,679 @@
+{
+  "rules_version": "5.0",
+  "marketplace": "US",
+  "target": 3,
+  "completed": 0,
+  "remaining": 3,
+  "random_seed": 1661429168,
+  "query_date": "2026-10-23",
+  "resumed_from": "2026-10-22",
+  "not_written_to_database": true,
+  "history_database": "E:/10.5-脚本/Amazon_US_Selection_Migration_2026-10-05/data/共享查重数据库-美国站_人工待复核补录.xlsx",
+  "sampling_summary": {
+    "tree_calls": 20,
+    "keyword_calls": 59,
+    "p1_calls": 2,
+    "trend_calls": 0,
+    "usage_calls": 1,
+    "discovery_filter_calls": 3
+  },
+  "sampled_nodes": [
+    {
+      "node_id": "12897241",
+      "path": "Arts > Needlework > Cross-Stitch",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "12897251",
+      "path": "Arts > Needlework > Embroidery",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090910011",
+      "path": "Arts > Needlework > Needle Felting",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090714011",
+      "path": "Arts > Needlework > Punch Needle",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090934011",
+      "path": "Arts > Needlework > Tatting & Lace",
+      "page": 1,
+      "total": 9,
+      "history": 0,
+      "basic_fail": 9,
+      "repeat": 0
+    },
+    {
+      "node_id": "12898501",
+      "path": "Arts > Printmaking > Etching",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "12898581",
+      "path": "Arts > Printmaking > Relief & Block",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090971011",
+      "path": "Arts > Sewing > Patterns & Templates",
+      "page": 1,
+      "total": 20,
+      "history": 2,
+      "basic_fail": 17,
+      "repeat": 0
+    },
+    {
+      "node_id": "7756234011",
+      "path": "Arts > Sewing > Serger Accessories",
+      "page": 1,
+      "total": 9,
+      "history": 0,
+      "basic_fail": 9,
+      "repeat": 0
+    },
+    {
+      "node_id": "12899361",
+      "path": "Arts > Sewing > Trim & Embellishments",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "262616011",
+      "path": "Arts > Cross-Stitch > Aida Cloth",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "262659011",
+      "path": "Arts > Needlework > Thread & Floss",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "262621011",
+      "path": "Arts > Embroidery > Hoops",
+      "page": 1,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 18,
+      "repeat": 1
+    },
+    {
+      "node_id": "8090914011",
+      "path": "Arts > Needle Felting > Needles",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090918011",
+      "path": "Arts > Needle Felting > Tools",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 10,
+      "repeat": 10
+    },
+    {
+      "node_id": "8090930011",
+      "path": "Arts > Punch Needle > Supplies",
+      "page": 1,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 17,
+      "repeat": 0
+    },
+    {
+      "node_id": "12898611",
+      "path": "Arts > Printmaking > Brayers",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090954011",
+      "path": "Arts > Printmaking > Linoleum Cutters",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 15,
+      "repeat": 5
+    },
+    {
+      "node_id": "12899371",
+      "path": "Arts > Sewing > Applique Patches",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "8091006011",
+      "path": "Arts > Sewing > Piping Trim",
+      "page": 1,
+      "total": 16,
+      "history": 0,
+      "basic_fail": 16,
+      "repeat": 0
+    },
+    {
+      "node_id": "262692011",
+      "path": "Arts > Sewing Elastic",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "262694011",
+      "path": "Arts > Sewing Interfacing",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "262695011",
+      "path": "Arts > Sewing Stabilizers",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 7,
+      "repeat": 13
+    },
+    {
+      "node_id": "13838311",
+      "path": "Arts > Bobbins",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "262612011",
+      "path": "Arts > Crochet Hooks",
+      "page": 1,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 19,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090898011",
+      "path": "Arts > Knitting Looms",
+      "page": 1,
+      "total": 20,
+      "history": 7,
+      "basic_fail": 11,
+      "repeat": 2
+    },
+    {
+      "node_id": "12899521",
+      "path": "Arts > Seam Rippers",
+      "page": 1,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 18,
+      "repeat": 1
+    },
+    {
+      "node_id": "12899511",
+      "path": "Arts > Pinking Shears",
+      "page": 1,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 19,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090727011",
+      "path": "Arts > Embroidery Floss",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 12,
+      "repeat": 8
+    },
+    {
+      "node_id": "23703915011",
+      "path": "Arts > Lace Applique Patches",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "262616011",
+      "path": "Arts > Aida Cloth",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "262621011",
+      "path": "Arts > Embroidery Hoops",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 19,
+      "repeat": 1
+    },
+    {
+      "node_id": "8090914011",
+      "path": "Arts > Felting Needles",
+      "page": 2,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090930011",
+      "path": "Arts > Punch Needle Supplies",
+      "page": 2,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 18,
+      "repeat": 0
+    },
+    {
+      "node_id": "12898611",
+      "path": "Arts > Brayers",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 19,
+      "repeat": 1
+    },
+    {
+      "node_id": "8090954011",
+      "path": "Arts > Linoleum Cutters",
+      "page": 2,
+      "total": 14,
+      "history": 0,
+      "basic_fail": 13,
+      "repeat": 1
+    },
+    {
+      "node_id": "262612011",
+      "path": "Arts > Crochet Hooks",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090898011",
+      "path": "Arts > Knitting Looms",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 19,
+      "repeat": 0
+    },
+    {
+      "node_id": "12899521",
+      "path": "Arts > Seam Rippers",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090971011",
+      "path": "Arts > Sewing Patterns",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "23703915011",
+      "path": "Arts > Lace Applique",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090727011",
+      "path": "Arts > Embroidery Floss",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "262621011",
+      "path": "Arts > Embroidery Hoops",
+      "page": 3,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 19,
+      "repeat": 0
+    },
+    {
+      "node_id": "262612011",
+      "path": "Arts > Crochet Hooks",
+      "page": 3,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 18,
+      "repeat": 2
+    },
+    {
+      "node_id": "8090898011",
+      "path": "Arts > Knitting Looms",
+      "page": 3,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 19,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090727011",
+      "path": "Arts > Embroidery Floss",
+      "page": 3,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 18,
+      "repeat": 2
+    },
+    {
+      "node_id": "7756210011",
+      "path": "Arts > Paint-By-Number Kits",
+      "page": 1,
+      "total": 0,
+      "history": 0,
+      "basic_fail": 0,
+      "repeat": 0
+    },
+    {
+      "node_id": "262655011",
+      "path": "Arts > Latch Hook Supplies",
+      "page": 1,
+      "total": 6,
+      "history": 0,
+      "basic_fail": 5,
+      "repeat": 1
+    },
+    {
+      "node_id": "262612011",
+      "path": "Arts > Crochet Hooks",
+      "page": 4,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 17,
+      "repeat": 3
+    },
+    {
+      "node_id": "8090708011",
+      "path": "Arts > Beading Mats/Trays/Boards",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090798011",
+      "path": "Arts > Jewelry Hammers",
+      "page": 1,
+      "total": 18,
+      "history": 0,
+      "basic_fail": 18,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090979011",
+      "path": "Arts > Beading Needles",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 19,
+      "repeat": 1
+    },
+    {
+      "node_id": "3298701011",
+      "path": "Arts > Jewelry Clasps",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090800011",
+      "path": "Arts > Jewelry Pliers",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 18,
+      "repeat": 2
+    },
+    {
+      "node_id": "8090802011",
+      "path": "Arts > Jewelry Loupes",
+      "page": 1,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090708011",
+      "path": "Arts > Beading Mats/Trays/Boards",
+      "page": 2,
+      "total": 20,
+      "history": 1,
+      "basic_fail": 17,
+      "repeat": 2
+    },
+    {
+      "node_id": "3298701011",
+      "path": "Arts > Jewelry Clasps",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    },
+    {
+      "node_id": "8090800011",
+      "path": "Arts > Jewelry Pliers",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 18,
+      "repeat": 1
+    },
+    {
+      "node_id": "8090802011",
+      "path": "Arts > Jewelry Loupes",
+      "page": 2,
+      "total": 20,
+      "history": 0,
+      "basic_fail": 20,
+      "repeat": 0
+    }
+  ],
+  "records": [
+    {
+      "rules_version": "5.0",
+      "keyword": "christmas embroidery patterns",
+      "chinese": "圣诞刺绣图样",
+      "direction_key": "christmas embroidery patterns | 圣诞刺绣图样",
+      "node_id": "8090971011",
+      "page": 1,
+      "monthly_search_volume": 5803,
+      "new_product_count_share": 20,
+      "new_product_sales_share": 7.22,
+      "admission_status": "NOT_ELIGIBLE — 明显节日用途",
+      "eligible_for_count": false,
+      "source": "Sorftime category_keywords",
+      "query_date": "2026-10-23"
+    },
+    {
+      "rules_version": "5.0",
+      "keyword": "prac",
+      "chinese": "买家词含义不明，P1主要为普通筷子",
+      "direction_key": "prac | 普通筷子混杂样本",
+      "node_id": "19201446011",
+      "page": 1,
+      "monthly_search_volume": 340914,
+      "new_product_count_share": 33.33,
+      "new_product_sales_share": 13.2,
+      "average_price": 10.625,
+      "median_price": 7.99,
+      "price_samples": 20,
+      "admission_status": "REVIEW — 关键词匹配不足",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "source": "Sorftime category_keywords(2026-10-22) + keyword_search_results(P1,2026-10-23)",
+      "query_date": "2026-10-23",
+      "risk": "关键词含义不明，P1混入普通餐用筷、儿童训练筷、游戏指套筷和发光筷，不能确立至少14个同一目标形态；未调用趋势",
+      "gate_results": {
+        "basic": "pass",
+        "relevance": "pending",
+        "price": "pass",
+        "competition": "not_run",
+        "trend": "not_run"
+      }
+    },
+    {
+      "keyword": "poke art kits for adults",
+      "path": "Arts > Punch Needle > Supplies",
+      "node_id": "8090930011",
+      "page": 1,
+      "monthly_search_volume": 32923,
+      "new_product_count_share": 36,
+      "new_product_sales_share": 13.09,
+      "rules_version": "5.0",
+      "chinese": "成人戳布画套装",
+      "direction_key": "poke art kits for adults | 成人戳布画套装",
+      "average_price": 14.850526315789473,
+      "median_price": 15.99,
+      "price_samples": 19,
+      "p1_raw_count": 20,
+      "p1_unique_count": 20,
+      "same_form_count": 0,
+      "admission_status": "REVIEW — 关键词匹配不足",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "source": "Sorftime category_keywords + keyword_search_results(P1)",
+      "query_date": "2026-10-23",
+      "risk": "P1未确认成人戳布画同形态样本，混入儿童戳布/箔纸画、钻石画、节日套装等；未调用趋势",
+      "gate_results": {
+        "basic": "pass",
+        "relevance": "pending",
+        "price": "pass",
+        "competition": "not_run",
+        "trend": "not_run"
+      }
+    },
+    {
+      "keyword": "needle punch kits for adults",
+      "path": "Arts > Punch Needle > Supplies",
+      "node_id": "8090930011",
+      "page": 1,
+      "monthly_search_volume": 6321,
+      "new_product_count_share": 20,
+      "new_product_sales_share": 5.62,
+      "rules_version": "5.0",
+      "chinese": "成人戳针绣套装",
+      "admission_status": "NOT_ELIGIBLE — 历史同义方向",
+      "eligible_for_count": false,
+      "query_date": "2026-10-23",
+      "source": "Sorftime category_keywords + 历史库",
+      "risk": "与历史punch needle kits adults beginner为同形态近义方向"
+    },
+    {
+      "keyword": "fabric punch wreath kit",
+      "path": "Arts > Punch Needle Supplies",
+      "node_id": "8090930011",
+      "page": 2,
+      "monthly_search_volume": 6446,
+      "new_product_count_share": 64,
+      "new_product_sales_share": 50.14,
+      "rules_version": "5.0",
+      "chinese": "戳布花环套装",
+      "admission_status": "NOT_ELIGIBLE — 历史同义方向",
+      "eligible_for_count": false,
+      "query_date": "2026-10-23",
+      "source": "Sorftime category_keywords + 历史库",
+      "risk": "与历史fabric poke wreath diy kit同一形态"
+    },
+    {
+      "keyword": "caydo electric knitting machine",
+      "path": "Arts > Knitting Looms",
+      "node_id": "8090898011",
+      "page": 2,
+      "monthly_search_volume": 16833,
+      "new_product_count_share": 17,
+      "new_product_sales_share": 7.06,
+      "rules_version": "5.0",
+      "chinese": "Caydo电动编织机",
+      "admission_status": "NOT_ELIGIBLE — 已调研同形态",
+      "eligible_for_count": false,
+      "query_date": "2026-10-23",
+      "source": "Sorftime category_keywords + 既有调研",
+      "risk": "此前Caydo knitting machine已调研并因价格超限排除，本轮不复查"
+    }
+  ],
+  "random_state": 696708136,
+  "execution_status": "ended_early_by_user",
+  "ended_on": "2026-10-23"
+}

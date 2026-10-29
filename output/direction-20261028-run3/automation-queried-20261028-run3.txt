@@ -1,0 +1,37 @@
+Run: 2026-10-28T10:16:08+08:00 Asia/Shanghai
+Source: Sorftime US category_tree/category_name_search/category_keywords; category_keywords fields only; candidate keyword pages 1-3 where queried.
+Hard gates: monthly_search_volume strictly >1000; search_result_top3_pages_new_product_3m_count_share strictly >15%.
+Paused: new product sales share, P1 price, same-form, rating competition, trend = not_run.
+
+Candidate keywords evaluated in this round:
+jumping spider hide | node_id=2975511011 | page=2 | MSV=21385 | new3m_count_share=17
+massage chair | node_id=3733721 | page=2 | MSV=118855 | new3m_count_share=18
+lift chair | node_id=3733721 | page=2 | MSV=107504 | new3m_count_share=17
+heated chair | node_id=3733721 | page=3 | MSV=37614 | new3m_count_share=18
+120 gallon reptile tank | node_id=2975518011 | page=1 | MSV=89863 | new3m_count_share=17
+40 gallon tank stand | node_id=2975459011 | page=1 | MSV=26871 | new3m_count_share=16
+20 gallon fish tank stand | node_id=2975459011 | page=1 | MSV=27524 | new3m_count_share=18
+10 gallon fish tank stand | node_id=2975459011 | page=1 | MSV=23691 | new3m_count_share=16
+inflatable tents for camping | node_id=1258595011 | page=1 | MSV=99833 | new3m_count_share=19
+hunting saddle | node_id=13364373011 | page=1 | MSV=42558 | new3m_count_share=19
+bow stand | node_id=3395361 | page=1 | MSV=28216 | new3m_count_share=17
+bow buddy bow hanger for truck | node_id=3395361 | page=1 | MSV=17800 | new3m_count_share=16
+wrapping paper cutter tool | node_id=490583011 | page=1 | MSV=1306 | new3m_count_share=16
+cardboard cutter for kids | node_id=12898051 | page=1 | MSV=72117 | new3m_count_share=17
+cardboard cutter electric | node_id=262718011 | page=1 | MSV=86076 | new3m_count_share=20
+porch goose | node_id=14008351 | page=1 | MSV=327182 | new3m_count_share=16
+fountain cover | node_id=13400901 | page=1 | MSV=1373 | new3m_count_share=21.88
+jack nut kit | node_id=383887011 | page=1 | MSV=20808 | new3m_count_share=22.5
+bolt size finder | node_id=383887011 | page=1 | MSV=14780 | new3m_count_share=16
+dog bath tub | node_id=3226859011 | page=1 | MSV=9513 | new3m_count_share=16
+stationary bike for seniors | node_id=3776591 | page=1 | MSV=28570 | new3m_count_share=16.48
+screw hole repair kit | node_id=2257857011 | page=1 | MSV=2451 | new3m_count_share=26.79
+cat calming diffuser | node_id=23690012011 | page=2 | MSV=76042 | new3m_count_share=26
+catnip spray | node_id=2975305011 | page=2 | MSV=37280 | new3m_count_share=22
+herding ball for dogs | node_id=2975414011 | page=1 | MSV=135690 | new3m_count_share=34
+teeth beads | node_id=12899031 | page=2 | MSV=10439 | new3m_count_share=17
+coffee stamp | node_id=8090967011 | page=1 | MSV=4185 | new3m_count_share=17
+heavy duty sewing machine for denim | node_id=262638011 | page=1 | MSV=5200 | new3m_count_share=17
+loom for chunky blanket | node_id=8090898011 | page=1 | MSV=28906 | new3m_count_share=16
+nugget ice maker countertop | node_id=12900891 | page=1 | MSV=177382 | new3m_count_share=29
+shock collar for dogs | node_id=2975429011 | page=1 | MSV=251612 | new3m_count_share=18

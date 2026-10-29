@@ -1,0 +1,19 @@
+﻿候选编号,导入动作,标准方向键,方向原词,月搜索量,前三页近3个月新品数占比,状态,node_id,page,风险/下一步
+1,新增,poke art kits | adult fabric poke art kit,poke art kits,19598,38.0,规则筛选达标，待复核,12890801,1,craft-kit form; P1/price/trend checks not_run
+2,新增,kinusaiga foam | kinusaiga foam craft material,kinusaiga foam,20490,19.7,规则筛选达标，待复核,12896881,2,distinct material form from historical kinusaiga patterns; relation to be reviewed
+3,新增,headliner fabric | automotive headliner fabric,headliner fabric,63380,15.69,规则筛选达标，待复核,12899121,2,automotive upholstery material; fit/material review needed
+4,新增,bead roller | automotive bead roller tool,bead roller,12048,18.0,规则筛选达标，待复核,23696078011,1,automotive body tool; price/P1 checks not_run
+5,新增,an fitting tool | AN fitting tool,an fitting tool,1400,18.0,规则筛选达标，待复核,15707681,1,automotive fitting tool; use/specification review needed
+6,新增,grommet tool kit | grommet tool kit for fabric,grommet tool kit,150831,19.0,规则筛选达标，待复核,16409801,1,tool kit distinct from historical grommets for fabric; material/size review
+7,新增,wall protector behind trash can | trash-can wall protector,wall protector behind trash can,1066,15.56,规则筛选达标，待复核,979128011,1,specific home hardware form; construction/adhesive review
+8,新增,magnetic tool mat for mechanics | magnetic mechanic tool mat,magnetic tool mat for mechanics,2381,22.0,规则筛选达标，待复核,15707811,3,automotive tool mat; magnet/material review
+9,新增,catio outdoor cat enclosure | outdoor cat enclosure,catio outdoor cat enclosure,119032,24.0,规则筛选达标，待复核,17592598011,1,large pet enclosure; fulfillment and product-form review
+10,新增,cat rolling playpen | rolling cat playpen,cat rolling playpen,11313,30.0,规则筛选达标，待复核,17592598011,2,pet enclosure form; fulfillment and safety review
+11,新增,push lawn sweeper | push lawn sweeper,push lawn sweeper,98529,25.0,规则筛选达标，待复核,510094,1,large outdoor equipment; peak months returned but no trend call; review seasonality/fulfillment
+12,新增,meatball press | manual meatball press,meatball press,4412,56.0,待验证,5298291011,1,REVIEW — food-contact material and claims require verification
+13,新增,food saver | food vacuum sealer,food saver,100635,29.0,待验证,18066713011,1,REVIEW — electric/brand/product classification and food-contact compliance
+14,新增,beeswax bread bag | beeswax bread storage bag,beeswax bread bag,113511,18.0,待验证,21579239011,1,REVIEW — food-contact wax/material documentation
+15,新增,automatic ball launcher for dogs | automatic dog ball launcher,automatic ball launcher for dogs,34207,18.0,待验证,17440055011,1,REVIEW — battery/electronic pet product; documentation and safety classification
+16,新增,muzzle for small dog | small dog muzzle,muzzle for small dog,38451,17.0,待验证,2975344011,1,REVIEW — animal safety product; fit and compliance evidence needed
+17,新增,floor scrubber machine | electric floor scrubber,floor scrubber machine,26219,20.0,待验证,510118,1,REVIEW — powered appliance; electrical/safety documentation
+18,新增,steam press | garment steam press,steam press,13162,16.0,待验证,3737881,1,REVIEW — powered heating appliance; electrical/heat safety documentation

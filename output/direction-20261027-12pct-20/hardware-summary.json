@@ -1,0 +1,735 @@
+{
+  "calls": 123,
+  "keyword_calls": 99,
+  "tree_calls": 24,
+  "explored_pages": [
+    {
+      "node_id": "16412281",
+      "page": 1,
+      "category": "Hardware Bumpers",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:04.044+08:00"
+    },
+    {
+      "node_id": "16412281",
+      "page": 2,
+      "category": "Hardware Bumpers",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:07.136+08:00"
+    },
+    {
+      "node_id": "16412281",
+      "page": 3,
+      "category": "Hardware Bumpers",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:10.268+08:00"
+    },
+    {
+      "node_id": "16412911",
+      "page": 1,
+      "category": "Latches",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:14.151+08:00"
+    },
+    {
+      "node_id": "16412911",
+      "page": 2,
+      "category": "Latches",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:18.418+08:00"
+    },
+    {
+      "node_id": "16412911",
+      "page": 3,
+      "category": "Latches",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:21.654+08:00"
+    },
+    {
+      "node_id": "8615542011",
+      "page": 1,
+      "category": "Retail Pricing Supplies",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:26.376+08:00"
+    },
+    {
+      "node_id": "8615542011",
+      "page": 2,
+      "category": "Retail Pricing Supplies",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:29.413+08:00"
+    },
+    {
+      "node_id": "8615542011",
+      "page": 3,
+      "category": "Retail Pricing Supplies",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:32.787+08:00"
+    },
+    {
+      "node_id": "8615543011",
+      "page": 1,
+      "category": "Retail Displays & Racks",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:36.091+08:00"
+    },
+    {
+      "node_id": "8615543011",
+      "page": 2,
+      "category": "Retail Displays & Racks",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:40.176+08:00"
+    },
+    {
+      "node_id": "8615543011",
+      "page": 3,
+      "category": "Retail Displays & Racks",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:22:44.073+08:00"
+    },
+    {
+      "node_id": "11965921",
+      "page": 1,
+      "category": "Sheet Music Stands",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:23:37.191+08:00"
+    },
+    {
+      "node_id": "11965921",
+      "page": 2,
+      "category": "Sheet Music Stands",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:23:41.521+08:00"
+    },
+    {
+      "node_id": "11965921",
+      "page": 3,
+      "category": "Sheet Music Stands",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:23:46.026+08:00"
+    },
+    {
+      "node_id": "11965951",
+      "page": 1,
+      "category": "Sheet Music Folders",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:23:50.297+08:00"
+    },
+    {
+      "node_id": "11965951",
+      "page": 2,
+      "category": "Sheet Music Folders",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:23:54.511+08:00"
+    },
+    {
+      "node_id": "11965951",
+      "page": 3,
+      "category": "Sheet Music Folders",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:23:58.397+08:00"
+    },
+    {
+      "node_id": "11965911",
+      "page": 1,
+      "category": "Music Lyres",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:24:02.616+08:00"
+    },
+    {
+      "node_id": "11965911",
+      "page": 2,
+      "category": "Music Lyres",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:24:06.452+08:00"
+    },
+    {
+      "node_id": "11965911",
+      "page": 3,
+      "category": "Music Lyres",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:24:10.256+08:00"
+    },
+    {
+      "node_id": "8882485011",
+      "page": 1,
+      "category": "Conducting Batons",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:24:14.070+08:00"
+    },
+    {
+      "node_id": "8882485011",
+      "page": 2,
+      "category": "Conducting Batons",
+      "result_count": 9,
+      "query_time": "2026-10-27T17:24:17.936+08:00"
+    },
+    {
+      "node_id": "8882485011",
+      "page": 3,
+      "category": "Conducting Batons",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:24:21.196+08:00"
+    },
+    {
+      "node_id": "255036011",
+      "page": 1,
+      "category": "Industrial Tweezers",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:05.884+08:00"
+    },
+    {
+      "node_id": "2225051011",
+      "page": 1,
+      "category": "Hand Punches",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:25:08.997+08:00"
+    },
+    {
+      "node_id": "553582",
+      "page": 1,
+      "category": "Tool Holsters",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:13.322+08:00"
+    },
+    {
+      "node_id": "15709201",
+      "page": 1,
+      "category": "Tool Trays",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:19.417+08:00"
+    },
+    {
+      "node_id": "11646399011",
+      "page": 1,
+      "category": "Scriber Marking Tools",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:23.335+08:00"
+    },
+    {
+      "node_id": "3006710011",
+      "page": 1,
+      "category": "Carpentry Squares",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:27.096+08:00"
+    },
+    {
+      "node_id": "256411011",
+      "page": 1,
+      "category": "Calipers",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:25:30.560+08:00"
+    },
+    {
+      "node_id": "553242",
+      "page": 1,
+      "category": "Magnetic Sweepers",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:34.578+08:00"
+    },
+    {
+      "node_id": "255036011",
+      "page": 2,
+      "category": "Industrial Tweezers",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:49.458+08:00"
+    },
+    {
+      "node_id": "255036011",
+      "page": 3,
+      "category": "Industrial Tweezers",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:53.222+08:00"
+    },
+    {
+      "node_id": "553582",
+      "page": 2,
+      "category": "Tool Holsters",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:25:57.118+08:00"
+    },
+    {
+      "node_id": "553582",
+      "page": 3,
+      "category": "Tool Holsters",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:01.134+08:00"
+    },
+    {
+      "node_id": "15709201",
+      "page": 2,
+      "category": "Tool Trays",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:05.067+08:00"
+    },
+    {
+      "node_id": "15709201",
+      "page": 3,
+      "category": "Tool Trays",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:09.612+08:00"
+    },
+    {
+      "node_id": "11646399011",
+      "page": 2,
+      "category": "Scriber Marking Tools",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:13.488+08:00"
+    },
+    {
+      "node_id": "11646399011",
+      "page": 3,
+      "category": "Scriber Marking Tools",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:17.227+08:00"
+    },
+    {
+      "node_id": "3006710011",
+      "page": 2,
+      "category": "Carpentry Squares",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:21.522+08:00"
+    },
+    {
+      "node_id": "3006710011",
+      "page": 3,
+      "category": "Carpentry Squares",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:25.330+08:00"
+    },
+    {
+      "node_id": "553242",
+      "page": 2,
+      "category": "Magnetic Sweepers",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:29.679+08:00"
+    },
+    {
+      "node_id": "553242",
+      "page": 3,
+      "category": "Magnetic Sweepers",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:26:33.404+08:00"
+    },
+    {
+      "node_id": "2445485011",
+      "page": 1,
+      "category": "Wall Stickers & Murals",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:27:55.573+08:00"
+    },
+    {
+      "node_id": "511274",
+      "page": 1,
+      "category": "Furniture Legs",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:28:17.039+08:00"
+    },
+    {
+      "node_id": "2380873011",
+      "page": 1,
+      "category": "Furniture Cups",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:28:20.952+08:00"
+    },
+    {
+      "node_id": "686948011",
+      "page": 1,
+      "category": "Cabinet & Furniture Door Catches",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:28:25.463+08:00"
+    },
+    {
+      "node_id": "511238",
+      "page": 1,
+      "category": "Cabinet & Furniture Drawer Slides",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:28:29.708+08:00"
+    },
+    {
+      "node_id": "21227994011",
+      "page": 1,
+      "category": "Retail Eyeglass Displays & Racks",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:28:34.835+08:00"
+    },
+    {
+      "node_id": "8615563011",
+      "page": 1,
+      "category": "Retail Display Cases",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:28:37.901+08:00"
+    },
+    {
+      "node_id": "14236191",
+      "page": 1,
+      "category": "Window Shutter Hardware",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:28:42.165+08:00"
+    },
+    {
+      "node_id": "23807622011",
+      "page": 1,
+      "category": "Window Screen Accessories",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:28:45.849+08:00"
+    },
+    {
+      "node_id": "511274",
+      "page": 2,
+      "category": "Furniture Legs",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:28:59.178+08:00"
+    },
+    {
+      "node_id": "511274",
+      "page": 3,
+      "category": "Furniture Legs",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:03.973+08:00"
+    },
+    {
+      "node_id": "2380873011",
+      "page": 2,
+      "category": "Furniture Cups",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:07.936+08:00"
+    },
+    {
+      "node_id": "2380873011",
+      "page": 3,
+      "category": "Furniture Cups",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:12.068+08:00"
+    },
+    {
+      "node_id": "686948011",
+      "page": 2,
+      "category": "Cabinet & Furniture Door Catches",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:16.290+08:00"
+    },
+    {
+      "node_id": "686948011",
+      "page": 3,
+      "category": "Cabinet & Furniture Door Catches",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:20.503+08:00"
+    },
+    {
+      "node_id": "511238",
+      "page": 2,
+      "category": "Cabinet & Furniture Drawer Slides",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:24.770+08:00"
+    },
+    {
+      "node_id": "511238",
+      "page": 3,
+      "category": "Cabinet & Furniture Drawer Slides",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:29.243+08:00"
+    },
+    {
+      "node_id": "21227994011",
+      "page": 2,
+      "category": "Retail Eyeglass Displays & Racks",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:32.873+08:00"
+    },
+    {
+      "node_id": "21227994011",
+      "page": 3,
+      "category": "Retail Eyeglass Displays & Racks",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:29:37.118+08:00"
+    },
+    {
+      "node_id": "3736681",
+      "page": 1,
+      "category": "Pendant Light Fixtures",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:30:30.974+08:00"
+    },
+    {
+      "node_id": "3736681",
+      "page": 2,
+      "category": "Pendant Light Fixtures",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:30:34.887+08:00"
+    },
+    {
+      "node_id": "3736681",
+      "page": 3,
+      "category": "Pendant Light Fixtures",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:30:39.007+08:00"
+    },
+    {
+      "node_id": "1063296",
+      "page": 1,
+      "category": "Table Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:30:44.291+08:00"
+    },
+    {
+      "node_id": "1063296",
+      "page": 2,
+      "category": "Table Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:30:48.519+08:00"
+    },
+    {
+      "node_id": "1063296",
+      "page": 3,
+      "category": "Table Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:30:53.006+08:00"
+    },
+    {
+      "node_id": "10727221",
+      "page": 1,
+      "category": "Lamp Shades",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:30:56.961+08:00"
+    },
+    {
+      "node_id": "10727221",
+      "page": 2,
+      "category": "Lamp Shades",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:01.329+08:00"
+    },
+    {
+      "node_id": "10727221",
+      "page": 3,
+      "category": "Lamp Shades",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:05.194+08:00"
+    },
+    {
+      "node_id": "3736761",
+      "page": 1,
+      "category": "Picture Lights & Mini Accent Spotlights",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:09.329+08:00"
+    },
+    {
+      "node_id": "3736761",
+      "page": 2,
+      "category": "Picture Lights & Mini Accent Spotlights",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:13.195+08:00"
+    },
+    {
+      "node_id": "3736761",
+      "page": 3,
+      "category": "Picture Lights & Mini Accent Spotlights",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:17.189+08:00"
+    },
+    {
+      "node_id": "3736721",
+      "page": 1,
+      "category": "Wall Sconces",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:21.648+08:00"
+    },
+    {
+      "node_id": "3736721",
+      "page": 2,
+      "category": "Wall Sconces",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:26.123+08:00"
+    },
+    {
+      "node_id": "3736721",
+      "page": 3,
+      "category": "Wall Sconces",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:31:31.434+08:00"
+    },
+    {
+      "node_id": "16163643011",
+      "page": 1,
+      "category": "Billiard & Pool Table Lights",
+      "result_count": 11,
+      "query_time": "2026-10-27T17:31:35.396+08:00"
+    },
+    {
+      "node_id": "16163643011",
+      "page": 2,
+      "category": "Billiard & Pool Table Lights",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:31:38.698+08:00"
+    },
+    {
+      "node_id": "16163643011",
+      "page": 3,
+      "category": "Billiard & Pool Table Lights",
+      "result_count": 0,
+      "query_time": "2026-10-27T17:31:42.435+08:00"
+    },
+    {
+      "node_id": "5486432011",
+      "page": 1,
+      "category": "Indoor Figurine Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:32:57.928+08:00"
+    },
+    {
+      "node_id": "5486432011",
+      "page": 2,
+      "category": "Indoor Figurine Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:01.835+08:00"
+    },
+    {
+      "node_id": "5486432011",
+      "page": 3,
+      "category": "Indoor Figurine Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:05.699+08:00"
+    },
+    {
+      "node_id": "5486424011",
+      "page": 1,
+      "category": "Lamp Finials",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:09.649+08:00"
+    },
+    {
+      "node_id": "5486424011",
+      "page": 2,
+      "category": "Lamp Finials",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:13.470+08:00"
+    },
+    {
+      "node_id": "5486424011",
+      "page": 3,
+      "category": "Lamp Finials",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:17.486+08:00"
+    },
+    {
+      "node_id": "5582393011",
+      "page": 1,
+      "category": "Fixture Replacement Globes & Shades",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:21.494+08:00"
+    },
+    {
+      "node_id": "5582393011",
+      "page": 2,
+      "category": "Fixture Replacement Globes & Shades",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:25.599+08:00"
+    },
+    {
+      "node_id": "5582393011",
+      "page": 3,
+      "category": "Fixture Replacement Globes & Shades",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:29.574+08:00"
+    },
+    {
+      "node_id": "5486435011",
+      "page": 1,
+      "category": "Paper Lantern Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:33.765+08:00"
+    },
+    {
+      "node_id": "5486435011",
+      "page": 2,
+      "category": "Paper Lantern Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:38.010+08:00"
+    },
+    {
+      "node_id": "5486435011",
+      "page": 3,
+      "category": "Paper Lantern Lamps",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:41.938+08:00"
+    },
+    {
+      "node_id": "5486426011",
+      "page": 1,
+      "category": "Ceiling Fan Pull Chains",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:45.731+08:00"
+    },
+    {
+      "node_id": "5486426011",
+      "page": 2,
+      "category": "Ceiling Fan Pull Chains",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:50.081+08:00"
+    },
+    {
+      "node_id": "5486426011",
+      "page": 3,
+      "category": "Ceiling Fan Pull Chains",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:53.852+08:00"
+    },
+    {
+      "node_id": "14328061",
+      "page": 1,
+      "category": "Home Lighting Ceiling Medallions",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:33:57.784+08:00"
+    },
+    {
+      "node_id": "14328061",
+      "page": 2,
+      "category": "Home Lighting Ceiling Medallions",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:34:01.710+08:00"
+    },
+    {
+      "node_id": "14328061",
+      "page": 3,
+      "category": "Home Lighting Ceiling Medallions",
+      "result_count": 20,
+      "query_time": "2026-10-27T17:34:06.169+08:00"
+    }
+  ],
+  "trees": [
+    "16412251",
+    "8615538011",
+    "11965871",
+    "11965881",
+    "553244",
+    "328182011",
+    "16412271",
+    "551238",
+    "13400691",
+    "553268",
+    "551240",
+    "228899",
+    "511228",
+    "2380872011",
+    "2380871011",
+    "517828",
+    "8615543011",
+    "495224",
+    "5486428011",
+    "3736561",
+    "5486429011",
+    "3736531",
+    "495236",
+    "3736551"
+  ],
+  "counts": {
+    "FAIL": 1064,
+    "HISTORY": 340,
+    "NOT_ELIGIBLE": 4,
+    "REVIEW": 1,
+    "EXCELLENT_CASE": 1,
+    "CANDIDATE": 30
+  },
+  "status": "running"
+}

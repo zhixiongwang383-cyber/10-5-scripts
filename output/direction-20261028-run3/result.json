@@ -1,0 +1,1133 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "input": "output\\direction-20261028-run3\\final-records.json",
+  "input_sha256": "26b279a254758a5ed9ac2eb5cd260aec041aaffdee9ede8710645debb1b27390",
+  "source_call_requirement": "actual Sorftime US result with attributable time; supplied final records reviewed by parent",
+  "preview_time": "2026-10-28T10:25:37.366781+08:00",
+  "rolling_cutoff": "2026-10-27T10:25:37.366781+08:00",
+  "database_sha256_before": "cb4aeb506930c0e5ff86cb81fff79e0f3125eb34abf81bcd352f7bdaaa646196",
+  "source_rows": 31,
+  "preview": [
+    {
+      "候选编号": [
+        1
+      ],
+      "导入动作": "新增",
+      "标准方向键": "jumping spider hide | jumping spider hideout",
+      "方向原词": "jumping spider hide",
+      "中文翻译": "跳蛛躲避屋",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 21385；新品数占比17%；爬宠使用、材料与动物安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        2
+      ],
+      "导入动作": "新增",
+      "标准方向键": "massage chair | home massage chair",
+      "方向原词": "massage chair",
+      "中文翻译": "家用按摩椅",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 118855；新品数占比18%；带电、重货与售后履约待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        3
+      ],
+      "导入动作": "新增",
+      "标准方向键": "lift chair | powered lift recliner chair",
+      "方向原词": "lift chair",
+      "中文翻译": "电动起身椅",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 107504；新品数占比17%；重货、带电及可能的辅助器具属性待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        4
+      ],
+      "导入动作": "新增",
+      "标准方向键": "heated chair | electric heated chair",
+      "方向原词": "heated chair",
+      "中文翻译": "电热座椅",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 37614；新品数占比18%；带电/加热安全与季节性待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "新增",
+      "标准方向键": "120 gallon reptile tank | 120 gallon reptile terrarium",
+      "方向原词": "120 gallon reptile tank",
+      "中文翻译": "120加仑爬宠缸",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 89863；新品数占比17%；大体积、易碎和爬宠使用安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        6
+      ],
+      "导入动作": "新增",
+      "标准方向键": "40 gallon fish tank stand | 40 gallon aquarium stand",
+      "方向原词": "40 gallon tank stand",
+      "中文翻译": "40加仑鱼缸底柜",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 26871；新品数占比16%；大件、承重与运输破损风险待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        7
+      ],
+      "导入动作": "新增",
+      "标准方向键": "20 gallon fish tank stand | 20 gallon aquarium stand",
+      "方向原词": "20 gallon fish tank stand",
+      "中文翻译": "20加仑鱼缸底柜",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 27524；新品数占比18%；大件、承重与运输破损风险待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "新增",
+      "标准方向键": "10 gallon fish tank stand | 10 gallon aquarium stand",
+      "方向原词": "10 gallon fish tank stand",
+      "中文翻译": "10加仑鱼缸底柜",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 23691；新品数占比16%；大件、承重与运输破损风险待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        9
+      ],
+      "导入动作": "新增",
+      "标准方向键": "inflatable tents for camping | inflatable camping tent",
+      "方向原词": "inflatable tents for camping",
+      "中文翻译": "充气露营帐篷",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 99833；新品数占比19%；户外季节性、充气结构与大件运输待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "新增",
+      "标准方向键": "hunting saddle | saddle hunting seat",
+      "方向原词": "hunting saddle",
+      "中文翻译": "狩猎吊带座椅",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 42558；新品数占比19%；承重/坠落安全与狩猎装备合规待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bow stand | archery bow stand",
+      "方向原词": "bow stand",
+      "中文翻译": "射箭弓架",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 28216；新品数占比17%；射箭器材收纳形态清晰，运动安全待复核。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bow buddy bow hanger for truck | truck bow hanger",
+      "方向原词": "bow buddy bow hanger for truck",
+      "中文翻译": "卡车弓具挂架",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 17800；新品数占比16%；车载承重、射箭器材与道路使用安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        13
+      ],
+      "导入动作": "新增",
+      "标准方向键": "wrapping paper cutter tool | gift wrap paper cutter",
+      "方向原词": "wrapping paper cutter tool",
+      "中文翻译": "礼品包装纸裁切工具",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 1306；新品数占比16%；礼品包装季节性与刀刃安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "cardboard cutter for kids | kids cardboard cutter",
+      "方向原词": "cardboard cutter for kids",
+      "中文翻译": "儿童纸板裁切工具",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 72117；新品数占比17%；儿童产品与刀具安全/CPC待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：cardboard cutter for kids",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "electric cardboard cutter | electric cardboard cutter",
+      "方向原词": "cardboard cutter electric",
+      "中文翻译": "电动纸板切割机",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 86076；新品数占比20%；带电、刀具和工业安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第788行：electric cardboard cutter | 电动纸板切割器；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "新增",
+      "标准方向键": "porch goose | porch goose yard decor",
+      "方向原词": "porch goose",
+      "中文翻译": "门廊鹅摆件",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 327182；新品数占比16%；户外装饰、版权/造型和季节使用待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        17
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fountain cover | outdoor fountain cover",
+      "方向原词": "fountain cover",
+      "中文翻译": "户外喷泉防护罩",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 1373；新品数占比21.88%；户外尺寸适配与季节性待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        18
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "jack nut kit | jack nut installation kit",
+      "方向原词": "jack nut kit",
+      "中文翻译": "壁虎螺母安装套件",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 20808；新品数占比22.5%；五金安装套件形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第592行：jack nut kit；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        19
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "bolt size finder | bolt size finder tool",
+      "方向原词": "bolt size finder",
+      "中文翻译": "螺栓尺寸识别工具",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 14780；新品数占比16%；手工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第594行：bolt size finder；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        20
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dog bath tub | portable dog bath tub",
+      "方向原词": "dog bath tub",
+      "中文翻译": "便携式宠物洗澡盆",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 9513；新品数占比16%；宠物接触、安全和体积运输待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        21
+      ],
+      "导入动作": "新增",
+      "标准方向键": "stationary bike for seniors | senior stationary exercise bike",
+      "方向原词": "stationary bike for seniors",
+      "中文翻译": "老年人健身车",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 28570；新品数占比16.48%；大件、带电与老年使用安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        22
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "screw hole repair kit | screw hole repair kit",
+      "方向原词": "screw hole repair kit",
+      "中文翻译": "螺丝孔修复套件",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 2451；新品数占比26.79%；五金修复套件形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第838行：screw hole repair kit | screw hole repair kit；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        23
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "cat calming diffuser | cat calming diffuser",
+      "方向原词": "cat calming diffuser",
+      "中文翻译": "猫咪安抚扩香器",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 76042；新品数占比26%；扩香液/动物使用与功效宣称待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第421行：cat calming diffuser；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        24
+      ],
+      "导入动作": "新增",
+      "标准方向键": "catnip spray | catnip spray for cats",
+      "方向原词": "catnip spray",
+      "中文翻译": "猫薄荷喷雾",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 37280；新品数占比22%；液体、动物使用与运输分类待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        25
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "herding ball for dogs | herding ball dog toy",
+      "方向原词": "herding ball for dogs",
+      "中文翻译": "牧羊犬大球玩具",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 135690；新品数占比34%；宠物安全、体积与通用宠物玩具竞争待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：herding ball for dogs",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        26
+      ],
+      "导入动作": "新增",
+      "标准方向键": "teeth beads | teeth beads craft material",
+      "方向原词": "teeth beads",
+      "中文翻译": "牙齿造型珠子材料",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 10439；新品数占比17%；产品形态及是否涉及儿童/口腔用途待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        27
+      ],
+      "导入动作": "新增",
+      "标准方向键": "coffee stamp | coffee art stamp",
+      "方向原词": "coffee stamp",
+      "中文翻译": "咖啡图案印章",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 4185；新品数占比17%；咖啡主题手工印章形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        28
+      ],
+      "导入动作": "新增",
+      "标准方向键": "heavy duty sewing machine for denim | heavy duty denim sewing machine",
+      "方向原词": "heavy duty sewing machine for denim",
+      "中文翻译": "牛仔布重型缝纫机",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 5200；新品数占比17%；带电、重货与传统服装加工用途待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        29
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "loom for chunky blanket | chunky blanket knitting loom",
+      "方向原词": "loom for chunky blanket",
+      "中文翻译": "粗线毯编织环形织机",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 28906；新品数占比16%；手工编织工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：loom for chunky blanket",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        30
+      ],
+      "导入动作": "新增",
+      "标准方向键": "nugget ice maker countertop | countertop nugget ice maker",
+      "方向原词": "nugget ice maker countertop",
+      "中文翻译": "台式颗粒冰制冰机",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 177382；新品数占比29%；带电、制冷、食品接触与重货待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        31
+      ],
+      "导入动作": "新增",
+      "标准方向键": "shock collar for dogs | dog training shock collar",
+      "方向原词": "shock collar for dogs",
+      "中文翻译": "狗训练电击项圈",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 251612；新品数占比18%；带电、动物福利与使用安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "new_direction_count": 23,
+  "updated": 0,
+  "skipped_count": 8,
+  "non_importable_count": 0,
+  "skipped": [
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "cardboard cutter for kids | kids cardboard cutter",
+      "方向原词": "cardboard cutter for kids",
+      "中文翻译": "儿童纸板裁切工具",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 72117；新品数占比17%；儿童产品与刀具安全/CPC待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：cardboard cutter for kids",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "electric cardboard cutter | electric cardboard cutter",
+      "方向原词": "cardboard cutter electric",
+      "中文翻译": "电动纸板切割机",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 86076；新品数占比20%；带电、刀具和工业安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第788行：electric cardboard cutter | 电动纸板切割器；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        18
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "jack nut kit | jack nut installation kit",
+      "方向原词": "jack nut kit",
+      "中文翻译": "壁虎螺母安装套件",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 20808；新品数占比22.5%；五金安装套件形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第592行：jack nut kit；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        19
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "bolt size finder | bolt size finder tool",
+      "方向原词": "bolt size finder",
+      "中文翻译": "螺栓尺寸识别工具",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 14780；新品数占比16%；手工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第594行：bolt size finder；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        22
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "screw hole repair kit | screw hole repair kit",
+      "方向原词": "screw hole repair kit",
+      "中文翻译": "螺丝孔修复套件",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 2451；新品数占比26.79%；五金修复套件形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第838行：screw hole repair kit | screw hole repair kit；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        23
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "cat calming diffuser | cat calming diffuser",
+      "方向原词": "cat calming diffuser",
+      "中文翻译": "猫咪安抚扩香器",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 76042；新品数占比26%；扩香液/动物使用与功效宣称待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第421行：cat calming diffuser；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        25
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "herding ball for dogs | herding ball dog toy",
+      "方向原词": "herding ball for dogs",
+      "中文翻译": "牧羊犬大球玩具",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 135690；新品数占比34%；宠物安全、体积与通用宠物玩具竞争待核实。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：herding ball for dogs",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        29
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "loom for chunky blanket | chunky blanket knitting loom",
+      "方向原词": "loom for chunky blanket",
+      "中文翻译": "粗线毯编织环形织机",
+      "调用时间": "2026-10-28T10:16:08+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 28906；新品数占比16%；手工编织工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：loom for chunky blanket",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "non_importable": [],
+  "records": [
+    {
+      "candidate_ids": [
+        1
+      ],
+      "row": 959,
+      "serial": 953,
+      "keyword": "jumping spider hide",
+      "direction_key": "jumping spider hide | jumping spider hideout",
+      "values": [
+        953,
+        "jumping spider hide | jumping spider hideout",
+        "jumping spider hide",
+        "跳蛛躲避屋",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=21385; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 21385；新品数占比17%；爬宠使用、材料与动物安全待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=2975511011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        2
+      ],
+      "row": 960,
+      "serial": 954,
+      "keyword": "massage chair",
+      "direction_key": "massage chair | home massage chair",
+      "values": [
+        954,
+        "massage chair | home massage chair",
+        "massage chair",
+        "家用按摩椅",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=118855; search_result_top3_pages_new_product_3m_count_share=18; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 118855；新品数占比18%；带电、重货与售后履约待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=3733721；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        3
+      ],
+      "row": 961,
+      "serial": 955,
+      "keyword": "lift chair",
+      "direction_key": "lift chair | powered lift recliner chair",
+      "values": [
+        955,
+        "lift chair | powered lift recliner chair",
+        "lift chair",
+        "电动起身椅",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=107504; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 107504；新品数占比17%；重货、带电及可能的辅助器具属性待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=3733721；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "row": 962,
+      "serial": 956,
+      "keyword": "heated chair",
+      "direction_key": "heated chair | electric heated chair",
+      "values": [
+        956,
+        "heated chair | electric heated chair",
+        "heated chair",
+        "电热座椅",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=37614; search_result_top3_pages_new_product_3m_count_share=18; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 37614；新品数占比18%；带电/加热安全与季节性待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=3733721；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        5
+      ],
+      "row": 963,
+      "serial": 957,
+      "keyword": "120 gallon reptile tank",
+      "direction_key": "120 gallon reptile tank | 120 gallon reptile terrarium",
+      "values": [
+        957,
+        "120 gallon reptile tank | 120 gallon reptile terrarium",
+        "120 gallon reptile tank",
+        "120加仑爬宠缸",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=89863; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 89863；新品数占比17%；大体积、易碎和爬宠使用安全待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=2975518011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        6
+      ],
+      "row": 964,
+      "serial": 958,
+      "keyword": "40 gallon tank stand",
+      "direction_key": "40 gallon fish tank stand | 40 gallon aquarium stand",
+      "values": [
+        958,
+        "40 gallon fish tank stand | 40 gallon aquarium stand",
+        "40 gallon tank stand",
+        "40加仑鱼缸底柜",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=26871; search_result_top3_pages_new_product_3m_count_share=16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 26871；新品数占比16%；大件、承重与运输破损风险待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=2975459011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "row": 965,
+      "serial": 959,
+      "keyword": "20 gallon fish tank stand",
+      "direction_key": "20 gallon fish tank stand | 20 gallon aquarium stand",
+      "values": [
+        959,
+        "20 gallon fish tank stand | 20 gallon aquarium stand",
+        "20 gallon fish tank stand",
+        "20加仑鱼缸底柜",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=27524; search_result_top3_pages_new_product_3m_count_share=18; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 27524；新品数占比18%；大件、承重与运输破损风险待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=2975459011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "row": 966,
+      "serial": 960,
+      "keyword": "10 gallon fish tank stand",
+      "direction_key": "10 gallon fish tank stand | 10 gallon aquarium stand",
+      "values": [
+        960,
+        "10 gallon fish tank stand | 10 gallon aquarium stand",
+        "10 gallon fish tank stand",
+        "10加仑鱼缸底柜",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=23691; search_result_top3_pages_new_product_3m_count_share=16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 23691；新品数占比16%；大件、承重与运输破损风险待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=2975459011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        9
+      ],
+      "row": 967,
+      "serial": 961,
+      "keyword": "inflatable tents for camping",
+      "direction_key": "inflatable tents for camping | inflatable camping tent",
+      "values": [
+        961,
+        "inflatable tents for camping | inflatable camping tent",
+        "inflatable tents for camping",
+        "充气露营帐篷",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=99833; search_result_top3_pages_new_product_3m_count_share=19; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 99833；新品数占比19%；户外季节性、充气结构与大件运输待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=1258595011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        10
+      ],
+      "row": 968,
+      "serial": 962,
+      "keyword": "hunting saddle",
+      "direction_key": "hunting saddle | saddle hunting seat",
+      "values": [
+        962,
+        "hunting saddle | saddle hunting seat",
+        "hunting saddle",
+        "狩猎吊带座椅",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=42558; search_result_top3_pages_new_product_3m_count_share=19; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 42558；新品数占比19%；承重/坠落安全与狩猎装备合规待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=13364373011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        11
+      ],
+      "row": 969,
+      "serial": 963,
+      "keyword": "bow stand",
+      "direction_key": "bow stand | archery bow stand",
+      "values": [
+        963,
+        "bow stand | archery bow stand",
+        "bow stand",
+        "射箭弓架",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=28216; search_result_top3_pages_new_product_3m_count_share=17; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 28216；新品数占比17%；射箭器材收纳形态清晰，运动安全待复核。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=3395361；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        12
+      ],
+      "row": 970,
+      "serial": 964,
+      "keyword": "bow buddy bow hanger for truck",
+      "direction_key": "bow buddy bow hanger for truck | truck bow hanger",
+      "values": [
+        964,
+        "bow buddy bow hanger for truck | truck bow hanger",
+        "bow buddy bow hanger for truck",
+        "卡车弓具挂架",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=17800; search_result_top3_pages_new_product_3m_count_share=16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 17800；新品数占比16%；车载承重、射箭器材与道路使用安全待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=3395361；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        13
+      ],
+      "row": 971,
+      "serial": 965,
+      "keyword": "wrapping paper cutter tool",
+      "direction_key": "wrapping paper cutter tool | gift wrap paper cutter",
+      "values": [
+        965,
+        "wrapping paper cutter tool | gift wrap paper cutter",
+        "wrapping paper cutter tool",
+        "礼品包装纸裁切工具",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=1306; search_result_top3_pages_new_product_3m_count_share=16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 1306；新品数占比16%；礼品包装季节性与刀刃安全待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=490583011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        16
+      ],
+      "row": 972,
+      "serial": 966,
+      "keyword": "porch goose",
+      "direction_key": "porch goose | porch goose yard decor",
+      "values": [
+        966,
+        "porch goose | porch goose yard decor",
+        "porch goose",
+        "门廊鹅摆件",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=327182; search_result_top3_pages_new_product_3m_count_share=16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 327182；新品数占比16%；户外装饰、版权/造型和季节使用待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=14008351；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        17
+      ],
+      "row": 973,
+      "serial": 967,
+      "keyword": "fountain cover",
+      "direction_key": "fountain cover | outdoor fountain cover",
+      "values": [
+        967,
+        "fountain cover | outdoor fountain cover",
+        "fountain cover",
+        "户外喷泉防护罩",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=1373; search_result_top3_pages_new_product_3m_count_share=21.88; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 1373；新品数占比21.88%；户外尺寸适配与季节性待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=13400901；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        20
+      ],
+      "row": 974,
+      "serial": 968,
+      "keyword": "dog bath tub",
+      "direction_key": "dog bath tub | portable dog bath tub",
+      "values": [
+        968,
+        "dog bath tub | portable dog bath tub",
+        "dog bath tub",
+        "便携式宠物洗澡盆",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=9513; search_result_top3_pages_new_product_3m_count_share=16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 9513；新品数占比16%；宠物接触、安全和体积运输待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=3226859011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        21
+      ],
+      "row": 975,
+      "serial": 969,
+      "keyword": "stationary bike for seniors",
+      "direction_key": "stationary bike for seniors | senior stationary exercise bike",
+      "values": [
+        969,
+        "stationary bike for seniors | senior stationary exercise bike",
+        "stationary bike for seniors",
+        "老年人健身车",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=28570; search_result_top3_pages_new_product_3m_count_share=16.48; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 28570；新品数占比16.48%；大件、带电与老年使用安全待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=3776591；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        24
+      ],
+      "row": 976,
+      "serial": 970,
+      "keyword": "catnip spray",
+      "direction_key": "catnip spray | catnip spray for cats",
+      "values": [
+        970,
+        "catnip spray | catnip spray for cats",
+        "catnip spray",
+        "猫薄荷喷雾",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=37280; search_result_top3_pages_new_product_3m_count_share=22; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 37280；新品数占比22%；液体、动物使用与运输分类待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=2975305011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        26
+      ],
+      "row": 977,
+      "serial": 971,
+      "keyword": "teeth beads",
+      "direction_key": "teeth beads | teeth beads craft material",
+      "values": [
+        971,
+        "teeth beads | teeth beads craft material",
+        "teeth beads",
+        "牙齿造型珠子材料",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=10439; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 10439；新品数占比17%；产品形态及是否涉及儿童/口腔用途待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=12899031；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        27
+      ],
+      "row": 978,
+      "serial": 972,
+      "keyword": "coffee stamp",
+      "direction_key": "coffee stamp | coffee art stamp",
+      "values": [
+        972,
+        "coffee stamp | coffee art stamp",
+        "coffee stamp",
+        "咖啡图案印章",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=4185; search_result_top3_pages_new_product_3m_count_share=17; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 4185；新品数占比17%；咖啡主题手工印章形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=8090967011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        28
+      ],
+      "row": 979,
+      "serial": 973,
+      "keyword": "heavy duty sewing machine for denim",
+      "direction_key": "heavy duty sewing machine for denim | heavy duty denim sewing machine",
+      "values": [
+        973,
+        "heavy duty sewing machine for denim | heavy duty denim sewing machine",
+        "heavy duty sewing machine for denim",
+        "牛仔布重型缝纫机",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=5200; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 5200；新品数占比17%；带电、重货与传统服装加工用途待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=262638011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        30
+      ],
+      "row": 980,
+      "serial": 974,
+      "keyword": "nugget ice maker countertop",
+      "direction_key": "nugget ice maker countertop | countertop nugget ice maker",
+      "values": [
+        974,
+        "nugget ice maker countertop | countertop nugget ice maker",
+        "nugget ice maker countertop",
+        "台式颗粒冰制冰机",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=177382; search_result_top3_pages_new_product_3m_count_share=29; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 177382；新品数占比29%；带电、制冷、食品接触与重货待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=12900891；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        31
+      ],
+      "row": 981,
+      "serial": 975,
+      "keyword": "shock collar for dogs",
+      "direction_key": "shock collar for dogs | dog training shock collar",
+      "values": [
+        975,
+        "shock collar for dogs | dog training shock collar",
+        "shock collar for dogs",
+        "狗训练电击项圈",
+        "2026-10-28 10:16:08",
+        "2026-10-28 10:16:08",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=251612; search_result_top3_pages_new_product_3m_count_share=18; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 251612；新品数占比18%；带电、动物福利与使用安全待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T10:16:08+08:00；node_id=2975429011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    }
+  ],
+  "status": "imported",
+  "database_written": true,
+  "authorization": "当前自动任务明确授权导入本轮全部实际查询方向；内部预览后执行，不要求再次批准",
+  "unchanged_package_parts": 12,
+  "old_xml_rows_unchanged": 958,
+  "old_serials_unchanged": true,
+  "all_keys_unique": true,
+  "typed_dates_verified": true,
+  "product_and_supply_sheets_unchanged": true,
+  "database_sha256_after": "73da26177af9e678b04972fef5633dc99225649c7c128897847d8a1cf758f970",
+  "imported": 23,
+  "written_rows": [
+    959,
+    981
+  ],
+  "fixed_serials": [
+    953,
+    975
+  ],
+  "backup": "output\\direction-20261028-run3\\database-before-import.xlsx",
+  "completed_at": "2026-10-28T10:25:38.101159+08:00"
+}

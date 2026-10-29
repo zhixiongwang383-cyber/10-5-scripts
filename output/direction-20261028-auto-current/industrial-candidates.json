@@ -1,0 +1,87 @@
+{
+  "records": [
+    {
+      "keyword": "recessed wall outlet",
+      "monthly_search_volume": "8723",
+      "search_result_top3_pages_new_product_3m_count_share": "27.00",
+      "node_id": "6909200011",
+      "page": 2,
+      "query_date": "2026-10-28T08:06:13Z",
+      "source_time_basis": "批次响应复核时点；首次批次未逐请求记录时间",
+      "rules_version": "5.0",
+      "eligible_for_count": false,
+      "database_status": "待复核",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "screening_status": "REVIEW",
+      "reason": "嵌入式墙面电源插座；具体结构、电气额定值与适用安全文件未确认，合规分类待验证",
+      "direction_key": "recessed wall outlet | recessed electrical wall outlet",
+      "chinese": "嵌入式墙面电源插座",
+      "admission_status": "REVIEW"
+    },
+    {
+      "keyword": "loose outlet plug fix",
+      "monthly_search_volume": "1447",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "node_id": "6909200011",
+      "page": 2,
+      "query_date": "2026-10-28T08:06:13Z",
+      "source_time_basis": "批次响应复核时点；首次批次未逐请求记录时间",
+      "rules_version": "5.0",
+      "eligible_for_count": false,
+      "database_status": "待复核",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "screening_status": "REVIEW",
+      "reason": "关键词未明确产品形态，可能为插座触点/插头紧固修复件；电气适配与安全分类待核实",
+      "direction_key": "loose outlet plug fix | product form unresolved",
+      "chinese": "松动插座修复件（形态待确认）",
+      "admission_status": "REVIEW"
+    },
+    {
+      "keyword": "1/2-28 to 3/4-16 thread adapter",
+      "monthly_search_volume": "4937",
+      "search_result_top3_pages_new_product_3m_count_share": "22.50",
+      "node_id": "6909193011",
+      "page": 1,
+      "query_date": "2026-10-28T08:13:25.313Z",
+      "request_started_at": "2026-10-28T08:13:05.864Z",
+      "rules_version": "5.0",
+      "eligible_for_count": false,
+      "database_status": "待复核",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "screening_status": "REVIEW",
+      "reason": "螺纹规格不能单独确认实际适配用途；机械或受限器材适配形态未确定，分类待验证",
+      "direction_key": "1/2-28 to 3/4-16 thread adapter | threaded adapter",
+      "chinese": "1/2-28转3/4-16螺纹转换接头",
+      "admission_status": "REVIEW",
+      "aliases": [
+        "1/2 x 28 to 3/4 x 16 thread adapter"
+      ]
+    }
+  ],
+  "qualified": 0,
+  "pending_direction_groups": 3
+}

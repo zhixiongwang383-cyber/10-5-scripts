@@ -26,13 +26,13 @@ foreach($n in @("direction-selection","profit-selection","product-database-impor
 
 | 用途 | 路径 |
 | --- | --- |
-| 选品数据库（当前实际工作库） | `Amazon_US_Selection_Migration_2026-10-05/data/共享查重数据库-美国站_人工待复核补录.xlsx` |
+| 选品数据库（当前实际工作库） | `E:\10.5-脚本\shared-direction-database-us-working.xlsx` |
 | 方向选品脚本表 | `Amazon_US_Selection_Migration_2026-10-05/data/趋势方向雷达轻量脚本_V4.8_自适应P1版_共享查重版.xlsx` |
 | 利润选品脚本表 | `Amazon_US_Selection_Migration_2026-10-05/data/Amazon美国站选品脚本_V3.0_单结构毛利优先版_共享查重版.xlsx` |
 
 Skill 内 `assets/shared-direction-database-us.xlsx` 只是早期结构模板，**不是**当前工作数据库。导入前先用只读方式检查工作库的 `共享查重数据库`、`产品库_ASIN模板` 两张表。
 
-根目录的 `shared-direction-database-us-working.xlsx`、`_rebuilt.xlsx` 是旧脚本用的独立工作簿，仍予保留，不要当作当前库。
+根目录的 `shared-direction-database-us-working.xlsx` 是当前共用工作库；迁移目录下原工作库及 `_rebuilt.xlsx` 保留为历史文件，不作为默认读写目标。
 
 ## 三、实时数据规则
 

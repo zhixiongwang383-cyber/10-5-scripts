@@ -1,0 +1,460 @@
+{
+  "calls": [
+    {
+      "category": "Automotive Replacement Clutch Alignment Tools",
+      "node_id": "15724031",
+      "page": 1,
+      "time": "2026-10-27T09:26:19.264Z",
+      "returned": 19,
+      "error": null
+    },
+    {
+      "category": "Flywheel Locks",
+      "node_id": "15707631",
+      "page": 1,
+      "time": "2026-10-27T09:26:22.397Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Muffler Tools",
+      "node_id": "15707621",
+      "page": 1,
+      "time": "2026-10-27T09:26:27.427Z",
+      "returned": 5,
+      "error": null
+    },
+    {
+      "category": "Oxygen Sensor Removers",
+      "node_id": "15708831",
+      "page": 1,
+      "time": "2026-10-27T09:26:31.676Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Riveters",
+      "node_id": "15708911",
+      "page": 1,
+      "time": "2026-10-27T09:26:35.701Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Windshield Wiper Tools",
+      "node_id": "15709221",
+      "page": 1,
+      "time": "2026-10-27T09:26:39.494Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automotive Door Entry Guard",
+      "node_id": "3097820011",
+      "page": 1,
+      "time": "2026-10-27T09:26:43.602Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automobile Decorative Switch Ring Trims",
+      "node_id": "212305252011",
+      "page": 1,
+      "time": "2026-10-27T09:26:48.304Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Oxygen Sensor Removers",
+      "node_id": "15708831",
+      "page": 2,
+      "time": "2026-10-27T09:27:17.031Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Oxygen Sensor Removers",
+      "node_id": "15708831",
+      "page": 3,
+      "time": "2026-10-27T09:27:20.782Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Riveters",
+      "node_id": "15708911",
+      "page": 2,
+      "time": "2026-10-27T09:27:24.593Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Riveters",
+      "node_id": "15708911",
+      "page": 3,
+      "time": "2026-10-27T09:27:29.178Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Windshield Wiper Tools",
+      "node_id": "15709221",
+      "page": 2,
+      "time": "2026-10-27T09:27:33.415Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Windshield Wiper Tools",
+      "node_id": "15709221",
+      "page": 3,
+      "time": "2026-10-27T09:27:37.414Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automotive Door Entry Guard",
+      "node_id": "3097820011",
+      "page": 2,
+      "time": "2026-10-27T09:27:41.474Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automotive Door Entry Guard",
+      "node_id": "3097820011",
+      "page": 3,
+      "time": "2026-10-27T09:27:46.096Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "RV Furniture Parts & Hardware",
+      "node_id": "10961910011",
+      "page": 1,
+      "time": "2026-10-27T09:28:11.515Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "RV Kitchen Furnishings & Accessories",
+      "node_id": "3147866011",
+      "page": 1,
+      "time": "2026-10-27T09:28:15.830Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "RV Bedroom Furnishings & Accessories",
+      "node_id": "2504394011",
+      "page": 1,
+      "time": "2026-10-27T09:28:19.063Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Trailer Hardware",
+      "node_id": "15737691",
+      "page": 1,
+      "time": "2026-10-27T09:28:22.135Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Oil Funnels",
+      "node_id": "15708811",
+      "page": 1,
+      "time": "2026-10-27T09:28:26.255Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automotive Oil Filter Pliers",
+      "node_id": "21602838011",
+      "page": 1,
+      "time": "2026-10-27T09:28:29.547Z",
+      "returned": 5,
+      "error": null
+    },
+    {
+      "category": "Body Repair Panel Flange Tools",
+      "node_id": "15707191",
+      "page": 1,
+      "time": "2026-10-27T09:28:32.747Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Body Repair Upholstery & Trim Tools",
+      "node_id": "15707231",
+      "page": 1,
+      "time": "2026-10-27T09:28:36.514Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "RV Furniture Parts & Hardware",
+      "node_id": "10961910011",
+      "page": 2,
+      "time": "2026-10-27T09:29:41.713Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "RV Furniture Parts & Hardware",
+      "node_id": "10961910011",
+      "page": 3,
+      "time": "2026-10-27T09:29:45.777Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Oil Funnels",
+      "node_id": "15708811",
+      "page": 2,
+      "time": "2026-10-27T09:29:49.692Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Oil Funnels",
+      "node_id": "15708811",
+      "page": 3,
+      "time": "2026-10-27T09:29:53.526Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Body Repair Upholstery & Trim Tools",
+      "node_id": "15707231",
+      "page": 2,
+      "time": "2026-10-27T09:29:58.783Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Body Repair Upholstery & Trim Tools",
+      "node_id": "15707231",
+      "page": 3,
+      "time": "2026-10-27T09:30:02.768Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automobile Decorative Switch Ring Trims",
+      "node_id": "212305252011",
+      "page": 2,
+      "time": "2026-10-27T09:30:07.287Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automobile Decorative Switch Ring Trims",
+      "node_id": "212305252011",
+      "page": 3,
+      "time": "2026-10-27T09:30:10.977Z",
+      "returned": 10,
+      "error": null
+    },
+    {
+      "category": "Truck Tailgate Seals",
+      "node_id": "381760011",
+      "page": 1,
+      "time": "2026-10-27T09:30:29.506Z",
+      "returned": 5,
+      "error": null
+    },
+    {
+      "category": "Cargo Bed Cover Accessories",
+      "node_id": "381759011",
+      "page": 1,
+      "time": "2026-10-27T09:30:33.428Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cargo Brackets",
+      "node_id": "361431011",
+      "page": 1,
+      "time": "2026-10-27T09:30:39.531Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Truck Tie Downs & Anchors",
+      "node_id": "15737881",
+      "page": 1,
+      "time": "2026-10-27T09:30:43.363Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "RV Access Hatches",
+      "node_id": "21580674011",
+      "page": 1,
+      "time": "2026-10-27T09:30:47.142Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "RV Windows & Skylights",
+      "node_id": "21580677011",
+      "page": 1,
+      "time": "2026-10-27T09:30:51.086Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Shift Knobs",
+      "node_id": "15737011",
+      "page": 1,
+      "time": "2026-10-27T09:30:55.904Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Antenna Toppers",
+      "node_id": "15735131",
+      "page": 1,
+      "time": "2026-10-27T09:30:59.972Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cargo Brackets",
+      "node_id": "361431011",
+      "page": 2,
+      "time": "2026-10-27T09:31:16.797Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cargo Brackets",
+      "node_id": "361431011",
+      "page": 3,
+      "time": "2026-10-27T09:31:20.860Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cargo Bed Cover Accessories",
+      "node_id": "381759011",
+      "page": 2,
+      "time": "2026-10-27T09:31:24.834Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cargo Bed Cover Accessories",
+      "node_id": "381759011",
+      "page": 3,
+      "time": "2026-10-27T09:31:28.651Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Shift Knobs",
+      "node_id": "15737011",
+      "page": 2,
+      "time": "2026-10-27T09:31:32.632Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Shift Knobs",
+      "node_id": "15737011",
+      "page": 3,
+      "time": "2026-10-27T09:31:36.614Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "RV Access Hatches",
+      "node_id": "21580674011",
+      "page": 2,
+      "time": "2026-10-27T09:31:40.002Z",
+      "returned": 3,
+      "error": null
+    },
+    {
+      "category": "RV Access Hatches",
+      "node_id": "21580674011",
+      "page": 3,
+      "time": "2026-10-27T09:31:43.281Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Engine Exhaust Tools",
+      "node_id": "15707571",
+      "page": 1,
+      "time": "2026-10-27T09:33:31.043Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Engine Timing Belt Tools",
+      "node_id": "15707601",
+      "page": 1,
+      "time": "2026-10-27T09:33:35.187Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Engine Valve Train Tools",
+      "node_id": "15707611",
+      "page": 1,
+      "time": "2026-10-27T09:33:39.159Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Fuel Line Disconnect Tools",
+      "node_id": "15707681",
+      "page": 1,
+      "time": "2026-10-27T09:33:43.673Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Engine Pulley Tools",
+      "node_id": "3152363011",
+      "page": 1,
+      "time": "2026-10-27T09:33:47.556Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automotive Exterior Mirror Replacement Glass",
+      "node_id": "3094961011",
+      "page": 1,
+      "time": "2026-10-27T09:33:51.536Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Key Shells",
+      "node_id": "21551229011",
+      "page": 1,
+      "time": "2026-10-27T09:33:56.044Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Automotive Replacement Clutch Boots",
+      "node_id": "15724061",
+      "page": 1,
+      "time": "2026-10-27T09:33:59.959Z",
+      "returned": 13,
+      "error": null
+    }
+  ],
+  "status_counts": {
+    "history": 278,
+    "failed": 571,
+    "excluded": 29,
+    "review": 6,
+    "qualified": 3,
+    "duplicate": 2
+  }
+}

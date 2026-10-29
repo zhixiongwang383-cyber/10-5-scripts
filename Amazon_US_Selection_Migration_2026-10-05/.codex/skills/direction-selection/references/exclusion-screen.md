@@ -37,6 +37,10 @@ Also strictly exclude smartwatches and all smartwatch-related accessories: cases
 
 Exclude ambiguous directions with mixed phone/smartwatch and other-product intent rather than counting them toward the qualified total. Record `NOT_ELIGIBLE — 手机/智能手表及相关配件硬性禁用` and the trigger; do not run the new-product gate or use a differentiation exception to rescue them.
 
+## Mandatory exclusion: private customization and traditional apparel
+
+Strictly exclude directions whose primary offer is a made-to-order or buyer-personalized product, including custom names, monograms, photos, dates, selectable text, or one-off dimensions. Also strictly exclude traditional apparel products such as ordinary shirts, dresses, pants, coats, underwear, footwear, and culturally traditional garments sold as clothing. These directions are not rescued by a high new-product share or a niche theme. Record `NOT_ELIGIBLE — 私人定制产品或传统服装产品硬性禁用` with the matched product form and skip all candidate-specific metric calls.
+
 ## Default hard exclusions for complex product forms
 
 Exclude these from the initial direction pool unless the user explicitly asks to research them and has a credible compliance and fulfillment path:

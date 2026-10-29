@@ -1,0 +1,123 @@
+{
+  "rules_version": "5.0",
+  "query_date": "2026-10-27",
+  "source": "Sorftime US category_keywords",
+  "hard_gates": {
+    "monthly_search_volume": ">1000",
+    "new_product_count_share": ">15%"
+  },
+  "records": [
+    {
+      "keyword": "dumpling box",
+      "chinese": "饺子收纳盒",
+      "node_id": "289831",
+      "page": 3,
+      "category": "Steamer Cookware",
+      "monthly_search_volume": 5705,
+      "new_product_count_share": 24.0,
+      "risk": "具体容量/材质/食品接触合规待复核。",
+      "direction_key": "dumpling box | 饺子收纳盒",
+      "source": "Sorftime US category_keywords",
+      "query_date": "2026-10-27",
+      "numeric_pass": true,
+      "admission_status": "EXCELLENT_CASE — 规则筛选达标，待复核",
+      "database_status": "待复核",
+      "import_action": "新增—写入"
+    },
+    {
+      "keyword": "steam juice extractor",
+      "chinese": "蒸汽榨汁器",
+      "node_id": "289831",
+      "page": 3,
+      "category": "Steamer Cookware",
+      "monthly_search_volume": 3166,
+      "new_product_count_share": 26.0,
+      "risk": "结构、材质及食品接触/电器属性待复核；当前仅数值门槛通过。",
+      "direction_key": "steam juice extractor | 蒸汽榨汁器",
+      "source": "Sorftime US category_keywords",
+      "query_date": "2026-10-27",
+      "numeric_pass": true,
+      "admission_status": "EXCELLENT_CASE — 规则筛选达标，待复核",
+      "database_status": "待复核",
+      "import_action": "新增—写入"
+    },
+    {
+      "keyword": "sea glass",
+      "chinese": "海玻璃工艺材料",
+      "node_id": "262672011",
+      "page": 3,
+      "category": "Art Painting Kits",
+      "monthly_search_volume": 38913,
+      "new_product_count_share": 17.0,
+      "risk": "材料来源、碎片安全和包装破损风险待复核。",
+      "direction_key": "sea glass | 海玻璃工艺材料",
+      "source": "Sorftime US category_keywords",
+      "query_date": "2026-10-27",
+      "numeric_pass": true,
+      "admission_status": "EXCELLENT_CASE — 规则筛选达标，待复核",
+      "database_status": "待复核",
+      "import_action": "跳过—库内同义已存在"
+    },
+    {
+      "keyword": "kintsugi fabric art kit",
+      "chinese": "金缮布艺艺术套装",
+      "node_id": "12896881",
+      "page": 1,
+      "category": "Fabric Decorating Kits",
+      "monthly_search_volume": 27174,
+      "new_product_count_share": 24.0,
+      "risk": "具体材料与图案原创风险待复核。",
+      "direction_key": "kintsugi fabric art kit | 金缮布艺艺术套装",
+      "source": "Sorftime US category_keywords",
+      "query_date": "2026-10-27",
+      "numeric_pass": true,
+      "admission_status": "EXCELLENT_CASE — 规则筛选达标，待复核",
+      "database_status": "待复核",
+      "import_action": "新增—写入"
+    },
+    {
+      "keyword": "mosaic kits for adults",
+      "chinese": "成人马赛克套装",
+      "node_id": "262672011",
+      "page": 3,
+      "category": "Art Painting Kits",
+      "monthly_search_volume": 31191,
+      "new_product_count_share": 18.0,
+      "risk": "套装是否含玻璃/胶黏剂及成人定位待复核。",
+      "direction_key": "mosaic kits for adults | 成人马赛克套装",
+      "source": "Sorftime US category_keywords",
+      "query_date": "2026-10-27",
+      "numeric_pass": true,
+      "admission_status": "EXCELLENT_CASE — 规则筛选达标，待复核",
+      "database_status": "待复核",
+      "import_action": "新增—写入"
+    },
+    {
+      "keyword": "coloring blanket for adults",
+      "chinese": "成人涂色毯",
+      "node_id": "12896881",
+      "page": 3,
+      "category": "Fabric Decorating Kits",
+      "monthly_search_volume": 10358,
+      "new_product_count_share": 39.0,
+      "risk": "纺织品材质、印花版权与洗护标识待复核。",
+      "direction_key": "coloring blanket for adults | 成人涂色毯",
+      "source": "Sorftime US category_keywords",
+      "query_date": "2026-10-27",
+      "numeric_pass": true,
+      "admission_status": "EXCELLENT_CASE — 规则筛选达标，待复核",
+      "database_status": "待复核",
+      "import_action": "新增—写入"
+    }
+  ],
+  "paused_fields": [
+    "new_product_sales_share",
+    "P1 price/form/competition",
+    "trend"
+  ],
+  "import_summary": {
+    "new_imported": 5,
+    "semantic_existing_skipped": 1,
+    "database_status": "待复核"
+  }
+}

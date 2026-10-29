@@ -1,0 +1,70 @@
+{
+  "direction_sheet_max_row": 816,
+  "nonblank_direction_rows": 810,
+  "max_serial": 810,
+  "duplicate_keys": [],
+  "product_sheet_max_row": 313,
+  "product_sheet_max_column": 40,
+  "tail": [
+    [
+      807,
+      801,
+      "electric can opener | electric or battery can opener",
+      "datetime"
+    ],
+    [
+      808,
+      802,
+      "squishy filling | squishy filler material",
+      "datetime"
+    ],
+    [
+      809,
+      803,
+      "hump | unspecified industrial product form",
+      "datetime"
+    ],
+    [
+      810,
+      804,
+      "shrink wrap for boats | boat shrink wrap",
+      "datetime"
+    ],
+    [
+      811,
+      805,
+      "dancing skeleton aquarium bubbler | halloween skeleton aquarium bubbler",
+      "datetime"
+    ],
+    [
+      812,
+      806,
+      "dumpling box | 饺子收纳盒",
+      "datetime"
+    ],
+    [
+      813,
+      807,
+      "steam juice extractor | 蒸汽榨汁器",
+      "datetime"
+    ],
+    [
+      814,
+      808,
+      "kintsugi fabric art kit | 金缮布艺艺术套装",
+      "datetime"
+    ],
+    [
+      815,
+      809,
+      "mosaic kits for adults | 成人马赛克套装",
+      "datetime"
+    ],
+    [
+      816,
+      810,
+      "coloring blanket for adults | 成人涂色毯",
+      "datetime"
+    ]
+  ]
+}

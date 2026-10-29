@@ -1,0 +1,20 @@
+{
+  "records": [
+    {
+      "keyword": "the bible study guide",
+      "monthly_search_volume": "38262",
+      "search_result_top3_pages_new_product_3m_count_share": "15.79",
+      "node_id": "1069478",
+      "page": 2,
+      "path": "Office Products > Personal Organizers",
+      "query_date": "2026-10-28T08:34:36.680Z",
+      "direction_key": "the bible study guide | bible study guide product form unresolved",
+      "chinese": "圣经研读指南（产品形态待核）",
+      "admission_status": "REVIEW",
+      "eligible_for_count": false,
+      "database_status": "待复核",
+      "reason": "两项硬条件通过；当前仅有关键词，未确认是纸质读本、研读工作本还是空白页本，产品形态待验证；历史邻近词不直接视为同义。",
+      "gate_results": {"monthly_search_volume":"pass","new_product_count":"pass","new_product_sales_share":"not_run","p1_prices":"not_run","p1_same_form_count":"not_run","rating_competition":"not_run","keyword_trends":"not_run"}
+    }
+  ]
+}

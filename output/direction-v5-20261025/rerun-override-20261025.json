@@ -1,0 +1,20 @@
+{
+  "rules_version": "5.0-user-override",
+  "marketplace": "US",
+  "query_time_utc": "2026-10-24 17:15:40 UTC",
+  "target": 10,
+  "override": {
+    "same_form_check": "default_pass",
+    "rating_competition": "default_pass",
+    "trend_recent3_yoy": "default_pass",
+    "trend_recent12_yoy": "default_pass",
+    "trend_positive_months": "default_pass",
+    "price_samples_min": 14,
+    "price_mean_max": 40,
+    "price_median_max": 40
+  },
+  "execution_status": "STOP_NO_DATA",
+  "new_queries": 0,
+  "reason": "当前会话未挂载 Sorftime MCP，且账户 credits.balance=0；无法沿断点发起新查询",
+  "checkpoint": "E:/10.5-脚本/output/direction-v5-20261025/main-progress.json"
+}

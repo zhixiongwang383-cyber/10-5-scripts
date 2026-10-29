@@ -1,0 +1,63 @@
+{
+  "automation_id": "5-20",
+  "run_date": "2026-10-29",
+  "timezone": "Asia/Shanghai",
+  "rules_version": "5.0",
+  "source": "Sorftime US only",
+  "target": 40,
+  "found": 2,
+  "pending_verification": 4,
+  "failed": 192,
+  "excluded": 26,
+  "historical_or_unclear_not_imported": 4,
+  "unresolved_duplicate_groups": 1,
+  "imported": 224,
+  "written_rows": [
+    1014,
+    1237
+  ],
+  "database_sha256_after": "213b7e6afd76e545cca5490dfad5db3a0978866d5e97ebdd4e8af56b99cc66e5",
+  "database_direction_count_after": 1231,
+  "database_unique_key_count_after": 1231,
+  "database_sheets": [
+    "共享查重数据库",
+    "产品库_ASIN模板",
+    "供应链信息-二筛"
+  ],
+  "hard_conditions": {
+    "monthly_search_volume": ">1000",
+    "search_result_top3_pages_new_product_3m_count_share": ">15"
+  },
+  "suspended_rules": {
+    "new_product_sales_share": "not_run",
+    "p1_prices": "not_run",
+    "p1_same_form_count": "not_run",
+    "rating_competition": "not_run",
+    "keyword_trends": "not_run"
+  },
+  "queried_standardized_observations": 5299,
+  "queried_unique_keywords": 5048,
+  "empty_market_query_pages": 24,
+  "empty_market_query_scope": [
+    "Birdcage Accessories",
+    "Bird Feeding & Watering Supplies",
+    "Cat Doors & Enclosures",
+    "Dog Training & Behavior Aids",
+    "Dog Grooming Supplies",
+    "Outdoor Recreation Accessories",
+    "Camping & Hiking Equipment",
+    "Fishing Equipment"
+  ],
+  "output_files": [
+    "final-records.json",
+    "queried-keywords-and-reasons.csv",
+    "directions-and-reasons.csv",
+    "preview.json",
+    "result.json",
+    "database-before-import.xlsx",
+    "root-audit.json",
+    "industrial-extra-records.json",
+    "office-records.json"
+  ],
+  "note": "两项硬条件通过方向2条：v shaped double sided hanger、foldable shopping bag with wheels。the bible study guide列待验证；其余导入记录按失败/排除状态保留。未调用暂停规则。"
+}

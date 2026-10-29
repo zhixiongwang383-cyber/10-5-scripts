@@ -1,0 +1,16 @@
+{
+  "scope": "synthetic fixture copies only; no real working database writes",
+  "completed_at": "2026-10-26T13:47:10.713292+08:00",
+  "synthetic_rows_added": 2,
+  "validation": {
+    "unchanged_package_parts": 55,
+    "old_xml_rows_unchanged": 803,
+    "old_serials_unchanged": true,
+    "all_keys_unique": true,
+    "typed_dates_verified": true,
+    "product_and_supply_sheets_unchanged": true
+  },
+  "rendered_and_visually_checked": true,
+  "working_database_sha256": "6c860d9e2dba9e42f910de2be4fd01de29f4e8aa9105c39a66413f0e1f52dbbd",
+  "working_database_unchanged": true
+}

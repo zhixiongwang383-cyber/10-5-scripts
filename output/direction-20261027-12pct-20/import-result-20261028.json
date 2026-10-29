@@ -1,0 +1,163 @@
+{
+  "run_date": "2026-10-28",
+  "rules_version": "5.0-run-override-12pct",
+  "source": "Sorftime US category_keywords",
+  "target_found": 20,
+  "previewed": 20,
+  "imported": 20,
+  "pending_verification": 20,
+  "failed": 0,
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "worksheet": "共享查重数据库",
+  "database_before_sha256": "73da26177af9e678b04972fef5633dc99225649c7c128897847d8a1cf758f970",
+  "database_after_sha256": "4345e2dcd180fc24dc2ec0542a0d4c57275074745123ea4cadb3cbe33ccff1da",
+  "written": [
+    {
+      "row": 982,
+      "serial": 976,
+      "direction_key": "steam iron | 蒸汽电熨斗",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 983,
+      "serial": 977,
+      "direction_key": "clothes steamer handheld | 手持衣物挂烫机",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 984,
+      "serial": 978,
+      "direction_key": "automatic ironing machine | 自动熨衣机",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 985,
+      "serial": 979,
+      "direction_key": "hat steamer | 帽子蒸汽整形机",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 986,
+      "serial": 980,
+      "direction_key": "rolling pin guides | 擀面杖厚度导向片",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 987,
+      "serial": 981,
+      "direction_key": "upright clothes steamer | 立式衣物挂烫机",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 988,
+      "serial": 982,
+      "direction_key": "steam press | 蒸汽压烫机",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 989,
+      "serial": 983,
+      "direction_key": "steamer stand | 挂烫机专用支架",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 990,
+      "serial": 984,
+      "direction_key": "nissan frontier camper shell | 日产 Frontier 皮卡货斗硬顶罩",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 991,
+      "serial": 985,
+      "direction_key": "starlink mini magnetic mount | Starlink Mini 磁吸安装支架",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 992,
+      "serial": 986,
+      "direction_key": "shift boot | 汽车换挡杆防尘套",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 993,
+      "serial": 987,
+      "direction_key": "sewing machine table | 缝纫机工作台",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 994,
+      "serial": 988,
+      "direction_key": "photo magnet maker kit | 照片磁贴制作工具套装",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 995,
+      "serial": 989,
+      "direction_key": "dtf oven | DTF 转印粉固化烤箱",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 996,
+      "serial": 990,
+      "direction_key": "cubicle shade | 办公隔间遮光棚",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 997,
+      "serial": 991,
+      "direction_key": "tortilla maker | 玉米饼机",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 998,
+      "serial": 992,
+      "direction_key": "induction heater | 电磁加热器",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 999,
+      "serial": 993,
+      "direction_key": "electric frying pan with lid | 带盖电煎锅",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 1000,
+      "serial": 994,
+      "direction_key": "dehydrators for food and jerky best seller | 食品与肉干脱水机",
+      "status": "待复核",
+      "date_type": "datetime"
+    },
+    {
+      "row": 1001,
+      "serial": 995,
+      "direction_key": "freeze dryer machine for home | 家用冻干机",
+      "status": "待复核",
+      "date_type": "datetime"
+    }
+  ],
+  "paused_gates": [
+    "new_product_sales_share",
+    "P1 price",
+    "P1 same-form",
+    "rating competition",
+    "trend"
+  ]
+}

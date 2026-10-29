@@ -1,0 +1,804 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "worksheet": "共享查重数据库",
+  "source": "E:\\10.5-脚本\\output\\direction-v5-20261026-0949\\automation-result-20261026-0949.json",
+  "source_sha256": "9e6b576fcbe3bce5a0388b188de1ae29c58802dfbbac9081ef65678e64a95e8d",
+  "source_batch_summary_time": "2026-10-26T09:49:18+08:00",
+  "source_call_date_precision": "day; individual MCP call times not stored",
+  "evidence": "当前聊天的真实Sorftime category_keywords工具结果，非仅凭先前总结",
+  "preview_time": "2026-10-26T11:24:42.840262+08:00",
+  "rolling_cutoff": "2026-10-25T11:24:42.840262+08:00",
+  "database_sha256_before": "167bd7c95048a53e2b5ea1e6ff48f9631ac905541a342ed74fb23ba3cbef8c9d",
+  "source_rows": 22,
+  "new_direction_count": 9,
+  "existing_skips": 12,
+  "merged_alias_count": 1,
+  "updated": 0,
+  "non_importable": 0,
+  "original_22_new_claim_corrected": true,
+  "preview": [
+    {
+      "候选编号": "1",
+      "导入动作": "已存在",
+      "标准方向键": "flower arranging grid",
+      "方向原词": "flower arranging grid",
+      "中文翻译": "花艺插花网格",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第553行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "2",
+      "导入动作": "已存在",
+      "标准方向键": "eyebrow stencil",
+      "方向原词": "eyebrow stencils",
+      "中文翻译": "眉形模板",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第742行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "3",
+      "导入动作": "新增",
+      "标准方向键": "coffee stencils latte art | 咖啡拉花模板",
+      "方向原词": "coffee stencils latte art",
+      "中文翻译": "咖啡拉花模板",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 26336；前三页近3个月新品数占比 27%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第795行；具体材质及食品接触用途待复核。"
+    },
+    {
+      "候选编号": "4",
+      "导入动作": "新增",
+      "标准方向键": "gallery rail | 画廊挂画轨道",
+      "方向原词": "gallery rail",
+      "中文翻译": "画廊挂画轨道",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 13514；前三页近3个月新品数占比 19%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第796行；承重、安装方式和配件规格待复核。"
+    },
+    {
+      "候选编号": "5",
+      "导入动作": "已存在",
+      "标准方向键": "chunky blanket loom",
+      "方向原词": "loom for chunky blanket",
+      "中文翻译": "粗线毯编织机架",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第473行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "6",
+      "导入动作": "已存在",
+      "标准方向键": "kinusaiga patterns",
+      "方向原词": "kinusaiga patterns",
+      "中文翻译": "拼布贴画图案",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第491行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "7",
+      "导入动作": "新增",
+      "标准方向键": "copper bracelet | 装饰用铜手链",
+      "方向原词": "copper bracelet",
+      "中文翻译": "装饰用铜手链",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 41339；前三页近3个月新品数占比 22%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第797行；仅按普通装饰手链收录，材质及是否涉及健康宣称待复核。"
+    },
+    {
+      "候选编号": "8",
+      "导入动作": "新增",
+      "标准方向键": "woodworking filler board installation clamp | 木工填板安装夹",
+      "方向原词": "woodworking filler board installation clamp",
+      "中文翻译": "木工填板安装夹",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 1025；前三页近3个月新品数占比 18%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第798行；仅限填板安装夹，具体结构与适配范围待复核。"
+    },
+    {
+      "候选编号": "9",
+      "导入动作": "已存在",
+      "标准方向键": "jack nut kit",
+      "方向原词": "jack nut kit",
+      "中文翻译": "千斤螺母套件",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第592行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "10",
+      "导入动作": "已存在",
+      "标准方向键": "bolt size finder",
+      "方向原词": "bolt size finder",
+      "中文翻译": "螺栓尺寸查找器",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第594行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "11",
+      "导入动作": "已存在",
+      "标准方向键": "screw covers",
+      "方向原词": "screw covers",
+      "中文翻译": "螺钉装饰盖",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第495行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "12",
+      "导入动作": "已存在",
+      "标准方向键": "microwave cover",
+      "方向原词": "microwave splatter cover",
+      "中文翻译": "微波炉防溅罩",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第494行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "13",
+      "导入动作": "已存在",
+      "标准方向键": "microwave cover",
+      "方向原词": "glass microwave splatter cover",
+      "中文翻译": "玻璃微波炉防溅罩",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第494行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "14",
+      "导入动作": "已存在",
+      "标准方向键": "stretch bowl covers",
+      "方向原词": "stretch food covers",
+      "中文翻译": "可伸缩食物罩",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第483行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "15",
+      "导入动作": "已存在",
+      "标准方向键": "stretch bowl covers",
+      "方向原词": "disposable stretch food covers",
+      "中文翻译": "一次性伸缩食物罩",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第483行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "16",
+      "导入动作": "已存在",
+      "标准方向键": "stretch bowl covers",
+      "方向原词": "disposable food covers",
+      "中文翻译": "一次性食物罩",
+      "调用时间": "2026-10-26（时分秒未记录）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "本轮有两项数值指标；历史重复",
+      "复查状态": "待复核",
+      "重复检查": "命中第483行",
+      "导入摘要": "跳过，不更新历史行"
+    },
+    {
+      "候选编号": "17,18",
+      "导入动作": "新增",
+      "标准方向键": "bowl cozy | 碗隔热布套",
+      "方向原词": "bowl cozy",
+      "中文翻译": "碗隔热布套",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 24009；前三页近3个月新品数占比 22%。同义词单独指标见备注。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中；同义组归并",
+      "导入摘要": "追加第799行；合并微波炉碗隔热套同义词；耐热及微波炉适用性待核实。"
+    },
+    {
+      "候选编号": "19",
+      "导入动作": "新增",
+      "标准方向键": "stovetop simmer pot | 炉灶慢煮锅（具体用途待核实）",
+      "方向原词": "stovetop simmer pot",
+      "中文翻译": "炉灶慢煮锅（具体用途待核实）",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 10821；前三页近3个月新品数占比 16%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第800行；烹饪、香薰及季节用途未细化，不宣称已排清隐藏季节性。"
+    },
+    {
+      "候选编号": "20",
+      "导入动作": "新增",
+      "标准方向键": "football cards | 橄榄球收藏卡",
+      "方向原词": "football cards",
+      "中文翻译": "橄榄球收藏卡",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 184481；前三页近3个月新品数占比 18%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第801行；具体品牌授权、供货形态和适用年龄待复核。"
+    },
+    {
+      "候选编号": "21",
+      "导入动作": "新增",
+      "标准方向键": "hamster ball | 仓鼠运动球",
+      "方向原词": "hamster ball",
+      "中文翻译": "仓鼠运动球",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 35891；前三页近3个月新品数占比 18%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第802行；尺寸、通风结构和宠物适用性待复核。"
+    },
+    {
+      "候选编号": "22",
+      "导入动作": "新增",
+      "标准方向键": "giant hamster ball for cats | 猫用大型运动球",
+      "方向原词": "giant hamster ball for cats",
+      "中文翻译": "猫用大型运动球",
+      "调用时间": "2026-10-26（时分秒未记录；批次汇总09:49:18）",
+      "来源技能/脚本": "方向选品V5.0 / Sorftime US",
+      "最近结果": "月搜索量 18810；前三页近3个月新品数占比 19%。",
+      "复查状态": "待复核",
+      "重复检查": "历史未命中",
+      "导入摘要": "追加第803行；猫用大型形态，尺寸、通风结构和宠物适用性待复核。"
+    }
+  ],
+  "records": [
+    {
+      "candidate_ids": [
+        3
+      ],
+      "representative_candidate_id": 3,
+      "direction_key": "coffee stencils latte art | 咖啡拉花模板",
+      "keyword": "coffee stencils latte art",
+      "chinese": "咖啡拉花模板",
+      "aliases": [
+        "coffee stencils latte art"
+      ],
+      "metrics": [
+        {
+          "keyword": "coffee stencils latte art",
+          "monthly_search_volume": "26336",
+          "search_result_top3_pages_new_product_3m_count_share": "27",
+          "source_category": "Artists' Drawing & Lettering Aids",
+          "node_id": "12896671",
+          "category_keywords_page": 2,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。具体材质及食品接触用途待复核。P1、评分、趋势及新品销售占比未执行。",
+      "row": 795,
+      "serial": 789,
+      "values": [
+        789,
+        "coffee stencils latte art | 咖啡拉花模板",
+        "coffee stencils latte art",
+        "咖啡拉花模板",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 26336；前三页近3个月新品数占比 27%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。具体材质及食品接触用途待复核。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Artists' Drawing & Lettering Aids；node_id=12896671；category_keywords page=2。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "representative_candidate_id": 4,
+      "direction_key": "gallery rail | 画廊挂画轨道",
+      "keyword": "gallery rail",
+      "chinese": "画廊挂画轨道",
+      "aliases": [
+        "gallery rail"
+      ],
+      "metrics": [
+        {
+          "keyword": "gallery rail",
+          "monthly_search_volume": "13514",
+          "search_result_top3_pages_new_product_3m_count_share": "19",
+          "source_category": "Hardware Brackets",
+          "node_id": "16412271",
+          "category_keywords_page": 2,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。承重、安装方式和配件规格待复核。P1、评分、趋势及新品销售占比未执行。",
+      "row": 796,
+      "serial": 790,
+      "values": [
+        790,
+        "gallery rail | 画廊挂画轨道",
+        "gallery rail",
+        "画廊挂画轨道",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 13514；前三页近3个月新品数占比 19%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。承重、安装方式和配件规格待复核。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Hardware Brackets；node_id=16412271；category_keywords page=2。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "representative_candidate_id": 7,
+      "direction_key": "copper bracelet | 装饰用铜手链",
+      "keyword": "copper bracelet",
+      "chinese": "装饰用铜手链",
+      "aliases": [
+        "copper bracelet"
+      ],
+      "metrics": [
+        {
+          "keyword": "copper bracelet",
+          "monthly_search_volume": "41339",
+          "search_result_top3_pages_new_product_3m_count_share": "22",
+          "source_category": "Jewelry Metal Stamping Tools",
+          "node_id": "8090814011",
+          "category_keywords_page": 1,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。仅按普通装饰手链收录，材质及是否涉及健康宣称待复核。P1、评分、趋势及新品销售占比未执行。",
+      "row": 797,
+      "serial": 791,
+      "values": [
+        791,
+        "copper bracelet | 装饰用铜手链",
+        "copper bracelet",
+        "装饰用铜手链",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 41339；前三页近3个月新品数占比 22%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。仅按普通装饰手链收录，材质及是否涉及健康宣称待复核。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Jewelry Metal Stamping Tools；node_id=8090814011；category_keywords page=1。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "representative_candidate_id": 8,
+      "direction_key": "woodworking filler board installation clamp | 木工填板安装夹",
+      "keyword": "woodworking filler board installation clamp",
+      "chinese": "木工填板安装夹",
+      "aliases": [
+        "woodworking filler board installation clamp"
+      ],
+      "metrics": [
+        {
+          "keyword": "woodworking filler board installation clamp",
+          "monthly_search_volume": "1025",
+          "search_result_top3_pages_new_product_3m_count_share": "18",
+          "source_category": "Fixturing Clamps",
+          "node_id": "401581011",
+          "category_keywords_page": 1,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。仅限填板安装夹，具体结构与适配范围待复核。P1、评分、趋势及新品销售占比未执行。",
+      "row": 798,
+      "serial": 792,
+      "values": [
+        792,
+        "woodworking filler board installation clamp | 木工填板安装夹",
+        "woodworking filler board installation clamp",
+        "木工填板安装夹",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 1025；前三页近3个月新品数占比 18%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。仅限填板安装夹，具体结构与适配范围待复核。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Fixturing Clamps；node_id=401581011；category_keywords page=1。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        17,
+        18
+      ],
+      "representative_candidate_id": 17,
+      "direction_key": "bowl cozy | 碗隔热布套",
+      "keyword": "bowl cozy",
+      "chinese": "碗隔热布套",
+      "aliases": [
+        "bowl cozy",
+        "microwave bowl cozy"
+      ],
+      "metrics": [
+        {
+          "keyword": "bowl cozy",
+          "monthly_search_volume": "24009",
+          "search_result_top3_pages_new_product_3m_count_share": "22",
+          "source_category": "Tea Cozies",
+          "node_id": "3118182011",
+          "category_keywords_page": 1,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        },
+        {
+          "keyword": "microwave bowl cozy",
+          "monthly_search_volume": "8088",
+          "search_result_top3_pages_new_product_3m_count_share": "16",
+          "source_category": "Tea Cozies",
+          "node_id": "3118182011",
+          "category_keywords_page": 1,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。合并微波炉碗隔热套同义词；耐热及微波炉适用性待核实。P1、评分、趋势及新品销售占比未执行。",
+      "row": 799,
+      "serial": 793,
+      "values": [
+        793,
+        "bowl cozy | 碗隔热布套",
+        "bowl cozy",
+        "碗隔热布套",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 24009；前三页近3个月新品数占比 22%。同义词单独指标见备注。",
+        "待复核",
+        "两项数值条件达标，方向待复核。合并微波炉碗隔热套同义词；耐热及微波炉适用性待核实。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Tea Cozies；node_id=3118182011；category_keywords page=1。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。同义词 microwave bowl cozy：月搜索量8088，新品数占比16%，Tea Cozies node_id=3118182011 page=1；未合并计算。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        19
+      ],
+      "representative_candidate_id": 19,
+      "direction_key": "stovetop simmer pot | 炉灶慢煮锅（具体用途待核实）",
+      "keyword": "stovetop simmer pot",
+      "chinese": "炉灶慢煮锅（具体用途待核实）",
+      "aliases": [
+        "stovetop simmer pot"
+      ],
+      "metrics": [
+        {
+          "keyword": "stovetop simmer pot",
+          "monthly_search_volume": "10821",
+          "search_result_top3_pages_new_product_3m_count_share": "16",
+          "source_category": "Steamers",
+          "node_id": "289831",
+          "category_keywords_page": 2,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。烹饪、香薰及季节用途未细化，不宣称已排清隐藏季节性。P1、评分、趋势及新品销售占比未执行。",
+      "row": 800,
+      "serial": 794,
+      "values": [
+        794,
+        "stovetop simmer pot | 炉灶慢煮锅（具体用途待核实）",
+        "stovetop simmer pot",
+        "炉灶慢煮锅（具体用途待核实）",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 10821；前三页近3个月新品数占比 16%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。烹饪、香薰及季节用途未细化，不宣称已排清隐藏季节性。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Steamers；node_id=289831；category_keywords page=2。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        20
+      ],
+      "representative_candidate_id": 20,
+      "direction_key": "football cards | 橄榄球收藏卡",
+      "keyword": "football cards",
+      "chinese": "橄榄球收藏卡",
+      "aliases": [
+        "football cards"
+      ],
+      "metrics": [
+        {
+          "keyword": "football cards",
+          "monthly_search_volume": "184481",
+          "search_result_top3_pages_new_product_3m_count_share": "18",
+          "source_category": "Collectible Trading Card Albums",
+          "node_id": "2522045011",
+          "category_keywords_page": 1,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。具体品牌授权、供货形态和适用年龄待复核。P1、评分、趋势及新品销售占比未执行。",
+      "row": 801,
+      "serial": 795,
+      "values": [
+        795,
+        "football cards | 橄榄球收藏卡",
+        "football cards",
+        "橄榄球收藏卡",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 184481；前三页近3个月新品数占比 18%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。具体品牌授权、供货形态和适用年龄待复核。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Collectible Trading Card Albums；node_id=2522045011；category_keywords page=1。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        21
+      ],
+      "representative_candidate_id": 21,
+      "direction_key": "hamster ball | 仓鼠运动球",
+      "keyword": "hamster ball",
+      "chinese": "仓鼠运动球",
+      "aliases": [
+        "hamster ball"
+      ],
+      "metrics": [
+        {
+          "keyword": "hamster ball",
+          "monthly_search_volume": "35891",
+          "search_result_top3_pages_new_product_3m_count_share": "18",
+          "source_category": "Small Animal Exercise Wheels",
+          "node_id": "2975523011",
+          "category_keywords_page": 1,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。尺寸、通风结构和宠物适用性待复核。P1、评分、趋势及新品销售占比未执行。",
+      "row": 802,
+      "serial": 796,
+      "values": [
+        796,
+        "hamster ball | 仓鼠运动球",
+        "hamster ball",
+        "仓鼠运动球",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 35891；前三页近3个月新品数占比 18%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。尺寸、通风结构和宠物适用性待复核。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Small Animal Exercise Wheels；node_id=2975523011；category_keywords page=1。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        22
+      ],
+      "representative_candidate_id": 22,
+      "direction_key": "giant hamster ball for cats | 猫用大型运动球",
+      "keyword": "giant hamster ball for cats",
+      "chinese": "猫用大型运动球",
+      "aliases": [
+        "giant hamster ball for cats"
+      ],
+      "metrics": [
+        {
+          "keyword": "giant hamster ball for cats",
+          "monthly_search_volume": "18810",
+          "search_result_top3_pages_new_product_3m_count_share": "19",
+          "source_category": "Small Animal Exercise Wheels",
+          "node_id": "2975523011",
+          "category_keywords_page": 1,
+          "metric_scope": "same_keyword_search_result_top3_pages_within_3_months",
+          "marketplace": "US",
+          "call_date": "2026-10-26",
+          "per_call_timestamp": null
+        }
+      ],
+      "database_status": "待复核",
+      "conclusion": "两项数值条件达标，方向待复核。猫用大型形态，尺寸、通风结构和宠物适用性待复核。P1、评分、趋势及新品销售占比未执行。",
+      "row": 803,
+      "serial": 797,
+      "values": [
+        797,
+        "giant hamster ball for cats | 猫用大型运动球",
+        "giant hamster ball for cats",
+        "猫用大型运动球",
+        "2026-10-26 00:00:00",
+        "2026-10-26 00:00:00",
+        "方向选品 V5.0 / Sorftime category_keywords",
+        "月搜索量 18810；前三页近3个月新品数占比 19%。",
+        "待复核",
+        "两项数值条件达标，方向待复核。猫用大型形态，尺寸、通风结构和宠物适用性待复核。P1、评分、趋势及新品销售占比未执行。",
+        "Sorftime US；Small Animal Exercise Wheels；node_id=2975523011；category_keywords page=1。实际调用日2026-10-26，逐条时分秒未记录；09:49:18为批次汇总时刻。"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "candidate_id": 1,
+      "keyword": "flower arranging grid",
+      "action": "已存在",
+      "existing_row": 553,
+      "existing_key": "flower arranging grid",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 2,
+      "keyword": "eyebrow stencils",
+      "action": "已存在",
+      "existing_row": 742,
+      "existing_key": "eyebrow stencil",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 5,
+      "keyword": "loom for chunky blanket",
+      "action": "已存在",
+      "existing_row": 473,
+      "existing_key": "chunky blanket loom",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 6,
+      "keyword": "kinusaiga patterns",
+      "action": "已存在",
+      "existing_row": 491,
+      "existing_key": "kinusaiga patterns",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 9,
+      "keyword": "jack nut kit",
+      "action": "已存在",
+      "existing_row": 592,
+      "existing_key": "jack nut kit",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 10,
+      "keyword": "bolt size finder",
+      "action": "已存在",
+      "existing_row": 594,
+      "existing_key": "bolt size finder",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 11,
+      "keyword": "screw covers",
+      "action": "已存在",
+      "existing_row": 495,
+      "existing_key": "screw covers",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 12,
+      "keyword": "microwave splatter cover",
+      "action": "已存在",
+      "existing_row": 494,
+      "existing_key": "microwave cover",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 13,
+      "keyword": "glass microwave splatter cover",
+      "action": "已存在",
+      "existing_row": 494,
+      "existing_key": "microwave cover",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录"
+    },
+    {
+      "candidate_id": 14,
+      "keyword": "stretch food covers",
+      "action": "已存在",
+      "existing_row": 483,
+      "existing_key": "stretch bowl covers",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录；产品库141行对应一次性弹力碗罩，未支持可重复使用等独立形态"
+    },
+    {
+      "candidate_id": 15,
+      "keyword": "disposable stretch food covers",
+      "action": "已存在",
+      "existing_row": 483,
+      "existing_key": "stretch bowl covers",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录；产品库141行对应一次性弹力碗罩，未支持可重复使用等独立形态"
+    },
+    {
+      "candidate_id": 16,
+      "keyword": "disposable food covers",
+      "action": "已存在",
+      "existing_row": 483,
+      "existing_key": "stretch bowl covers",
+      "reason": "当前工作库已有相同或明显同义方向；不更新历史记录；产品库141行对应一次性弹力碗罩，未支持可重复使用等独立形态"
+    }
+  ],
+  "gate_results": {
+    "monthly_search_volume": "pass",
+    "search_result_top3_pages_new_product_3m_count_share": "pass",
+    "new_product_sales_share": "not_run",
+    "p1_price": "not_run",
+    "p1_same_form": "not_run",
+    "competition": "not_run",
+    "trend": "not_run"
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "found": 0,
+  "pending_verification": 0,
+  "failed": 10,
+  "groups": [
+    {
+      "keyword": "conchos",
+      "monthly_search_volume": "3689",
+      "search_result_top3_pages_new_product_3m_count_share": "4.21",
+      "node_id": "8090872011",
+      "page": 2,
+      "category_name": "Leathercraft Rivets",
+      "query_date": "2026-10-28T08:07:47.736Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "8090872011",
+          "page": 2,
+          "query_date": "2026-10-28T08:07:47.736Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "conchos | decorative leathercraft conchos",
+      "chinese": "皮具装饰金属圆扣",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "conchos",
+        "conchos for leather"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "conchos",
+          "monthly_search_volume": "3689",
+          "search_result_top3_pages_new_product_3m_count_share": "4.21",
+          "node_id": "8090872011",
+          "page": 2,
+          "query_date": "2026-10-28T08:07:47.736Z"
+        },
+        {
+          "keyword": "conchos for leather",
+          "monthly_search_volume": "559",
+          "search_result_top3_pages_new_product_3m_count_share": "1.92",
+          "node_id": "8090872011",
+          "page": 3,
+          "query_date": "2026-10-28T08:07:47.736Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "purse feet",
+      "monthly_search_volume": "1277",
+      "search_result_top3_pages_new_product_3m_count_share": "7.46",
+      "node_id": "8090872011",
+      "page": 2,
+      "category_name": "Leathercraft Rivets",
+      "query_date": "2026-10-28T08:07:47.736Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "8090872011",
+          "page": 2,
+          "query_date": "2026-10-28T08:07:47.736Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "purse feet | metal feet for handbags",
+      "chinese": "手袋金属包底脚钉",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "purse feet",
+        "purse feet for handbags"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "purse feet",
+          "monthly_search_volume": "1277",
+          "search_result_top3_pages_new_product_3m_count_share": "7.46",
+          "node_id": "8090872011",
+          "page": 2,
+          "query_date": "2026-10-28T08:07:47.736Z"
+        },
+        {
+          "keyword": "purse feet for handbags",
+          "monthly_search_volume": "656",
+          "search_result_top3_pages_new_product_3m_count_share": "2.94",
+          "node_id": "8090872011",
+          "page": 3,
+          "query_date": "2026-10-28T08:07:47.736Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "dapping block",
+      "monthly_search_volume": "141",
+      "search_result_top3_pages_new_product_3m_count_share": "2.27",
+      "node_id": "8090814011",
+      "page": 3,
+      "category_name": "leaf",
+      "query_date": "2026-10-28T08:14:32.069Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "8090814011",
+          "page": 3,
+          "query_date": "2026-10-28T08:14:32.069Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "dapping block | jewelry dapping forming block",
+      "chinese": "首饰金属敲凹成型块",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "月搜索量未严格大于1000；前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "fail",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "dapping block"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "dapping block",
+          "monthly_search_volume": "141",
+          "search_result_top3_pages_new_product_3m_count_share": "2.27",
+          "node_id": "8090814011",
+          "page": 3,
+          "query_date": "2026-10-28T08:14:32.069Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "swage block",
+      "monthly_search_volume": "249",
+      "search_result_top3_pages_new_product_3m_count_share": "0.00",
+      "node_id": "8090814011",
+      "page": 3,
+      "category_name": "leaf",
+      "query_date": "2026-10-28T08:14:32.069Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "8090814011",
+          "page": 3,
+          "query_date": "2026-10-28T08:14:32.069Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "swage block | metal forming swage block",
+      "chinese": "金属槽孔成型砧块",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "月搜索量未严格大于1000；前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "fail",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "swage block"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "swage block",
+          "monthly_search_volume": "249",
+          "search_result_top3_pages_new_product_3m_count_share": "0.00",
+          "node_id": "8090814011",
+          "page": 3,
+          "query_date": "2026-10-28T08:14:32.069Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "cardboard easel backs",
+      "monthly_search_volume": "110",
+      "search_result_top3_pages_new_product_3m_count_share": "0.00",
+      "node_id": "12896941",
+      "page": 1,
+      "category_name": "Frame Sections & Parts",
+      "query_date": "2026-10-28T08:11:49.978Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "12896941",
+          "page": 1,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "cardboard easel backs | easel backing for picture frames",
+      "chinese": "相框背板支架",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "月搜索量未严格大于1000；前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "fail",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "cardboard easel backs",
+        "easel backs",
+        "picture frame back stand",
+        "easel back for picture frame"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "cardboard easel backs",
+          "monthly_search_volume": "110",
+          "search_result_top3_pages_new_product_3m_count_share": "0.00",
+          "node_id": "12896941",
+          "page": 1,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        },
+        {
+          "keyword": "easel backs",
+          "monthly_search_volume": "87",
+          "search_result_top3_pages_new_product_3m_count_share": "4.21",
+          "node_id": "12896941",
+          "page": 1,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        },
+        {
+          "keyword": "picture frame back stand",
+          "monthly_search_volume": "115",
+          "search_result_top3_pages_new_product_3m_count_share": "4.04",
+          "node_id": "12896941",
+          "page": 1,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        },
+        {
+          "keyword": "easel back for picture frame",
+          "monthly_search_volume": "99",
+          "search_result_top3_pages_new_product_3m_count_share": "6.59",
+          "node_id": "12896941",
+          "page": 1,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "french cleat",
+      "monthly_search_volume": "35290",
+      "search_result_top3_pages_new_product_3m_count_share": "0.00",
+      "node_id": "511352",
+      "page": 2,
+      "category_name": "Picture Hanging Hardware",
+      "query_date": "2026-10-28T08:14:32.068Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "511352",
+          "page": 2,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "french cleat | interlocking french cleat hanger",
+      "chinese": "法式咬合挂条",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "french cleat",
+        "french cleat hanger",
+        "z bar"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "french cleat",
+          "monthly_search_volume": "35290",
+          "search_result_top3_pages_new_product_3m_count_share": "0.00",
+          "node_id": "511352",
+          "page": 2,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "french cleat hanger",
+          "monthly_search_volume": "27404",
+          "search_result_top3_pages_new_product_3m_count_share": "0.00",
+          "node_id": "511352",
+          "page": 3,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "z bar",
+          "monthly_search_volume": "36935",
+          "search_result_top3_pages_new_product_3m_count_share": "1.00",
+          "node_id": "511352",
+          "page": 2,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "glazing points",
+      "monthly_search_volume": "870",
+      "search_result_top3_pages_new_product_3m_count_share": "7.41",
+      "node_id": "12896951",
+      "page": 2,
+      "category_name": "Framing Tools",
+      "query_date": "2026-10-28T08:11:49.978Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "12896951",
+          "page": 2,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "glazing points | metal glazing points for frame backing",
+      "chinese": "相框玻璃背板固定片",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "月搜索量未严格大于1000；前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "fail",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "glazing points",
+        "glazier points"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "glazing points",
+          "monthly_search_volume": "870",
+          "search_result_top3_pages_new_product_3m_count_share": "7.41",
+          "node_id": "12896951",
+          "page": 2,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        },
+        {
+          "keyword": "glazier points",
+          "monthly_search_volume": "74",
+          "search_result_top3_pages_new_product_3m_count_share": "3.80",
+          "node_id": "12896951",
+          "page": 3,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "point drivers for picture framing",
+      "monthly_search_volume": "140",
+      "search_result_top3_pages_new_product_3m_count_share": "4.05",
+      "node_id": "12896951",
+      "page": 2,
+      "category_name": "Framing Tools",
+      "query_date": "2026-10-28T08:11:49.978Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "12896951",
+          "page": 2,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "point drivers for picture framing | picture frame point driver",
+      "chinese": "相框背板固定片打入器",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "月搜索量未严格大于1000；前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "fail",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "point drivers for picture framing",
+        "point driver",
+        "frame point driver",
+        "picture frame stapler"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "point drivers for picture framing",
+          "monthly_search_volume": "140",
+          "search_result_top3_pages_new_product_3m_count_share": "4.05",
+          "node_id": "12896951",
+          "page": 2,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        },
+        {
+          "keyword": "point driver",
+          "monthly_search_volume": "158",
+          "search_result_top3_pages_new_product_3m_count_share": "1.18",
+          "node_id": "12896951",
+          "page": 3,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        },
+        {
+          "keyword": "frame point driver",
+          "monthly_search_volume": "98",
+          "search_result_top3_pages_new_product_3m_count_share": "6.15",
+          "node_id": "12896951",
+          "page": 3,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        },
+        {
+          "keyword": "picture frame stapler",
+          "monthly_search_volume": "96",
+          "search_result_top3_pages_new_product_3m_count_share": "2.00",
+          "node_id": "12896951",
+          "page": 3,
+          "query_date": "2026-10-28T08:11:49.978Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "cold chisel",
+      "monthly_search_volume": "5370",
+      "search_result_top3_pages_new_product_3m_count_share": "1.00",
+      "node_id": "553148",
+      "page": 1,
+      "category_name": "Wood Chisels",
+      "query_date": "2026-10-28T08:09:40.999Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "553148",
+          "page": 1,
+          "query_date": "2026-10-28T08:09:40.999Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "cold chisel | hand cold chisel for metal",
+      "chinese": "手动金属冷錾",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "cold chisel",
+        "cold chisel set"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "cold chisel",
+          "monthly_search_volume": "5370",
+          "search_result_top3_pages_new_product_3m_count_share": "1.00",
+          "node_id": "553148",
+          "page": 1,
+          "query_date": "2026-10-28T08:09:40.999Z"
+        },
+        {
+          "keyword": "cold chisel set",
+          "monthly_search_volume": "214",
+          "search_result_top3_pages_new_product_3m_count_share": "1.00",
+          "node_id": "553148",
+          "page": 2,
+          "query_date": "2026-10-28T08:09:40.999Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    },
+    {
+      "keyword": "mirror tiles",
+      "monthly_search_volume": "48902",
+      "search_result_top3_pages_new_product_3m_count_share": "2.00",
+      "node_id": "23542711011",
+      "page": 1,
+      "category_name": "Mosaic Tiles",
+      "query_date": "2026-10-28T08:14:32.068Z",
+      "source": "Sorftime category_keywords US",
+      "source_occurrences": [
+        {
+          "node_id": "23542711011",
+          "page": 1,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        }
+      ],
+      "rules_version": "5.0",
+      "direction_key": "mirror tiles | small mirror tiles for crafts",
+      "chinese": "手工用小镜面拼片",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "admission_status": "NOT_QUALIFIED",
+      "reason": "前三页近3个月新品数占比未严格大于15%",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "fail",
+        "new_product_sales_share": "not_run",
+        "p1_prices": "not_run",
+        "p1_same_form_count": "not_run",
+        "rating_competition": "not_run",
+        "keyword_trends": "not_run"
+      },
+      "semantic_review_complete": true,
+      "aliases": [
+        "mirror tiles",
+        "mini mirrors",
+        "small mirrors for crafts",
+        "mirror squares",
+        "small round mirror",
+        "tiny mirror",
+        "craft mirrors",
+        "small circle mirror"
+      ],
+      "alias_metrics": [
+        {
+          "keyword": "mirror tiles",
+          "monthly_search_volume": "48902",
+          "search_result_top3_pages_new_product_3m_count_share": "2.00",
+          "node_id": "23542711011",
+          "page": 1,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "mini mirrors",
+          "monthly_search_volume": "10486",
+          "search_result_top3_pages_new_product_3m_count_share": "3.00",
+          "node_id": "23542711011",
+          "page": 1,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "small mirrors for crafts",
+          "monthly_search_volume": "5679",
+          "search_result_top3_pages_new_product_3m_count_share": "2.00",
+          "node_id": "23542711011",
+          "page": 2,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "mirror squares",
+          "monthly_search_volume": "2996",
+          "search_result_top3_pages_new_product_3m_count_share": "4.00",
+          "node_id": "23542711011",
+          "page": 2,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "small round mirror",
+          "monthly_search_volume": "2606",
+          "search_result_top3_pages_new_product_3m_count_share": "1.00",
+          "node_id": "23542711011",
+          "page": 2,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "tiny mirror",
+          "monthly_search_volume": "948",
+          "search_result_top3_pages_new_product_3m_count_share": "2.00",
+          "node_id": "23542711011",
+          "page": 2,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "craft mirrors",
+          "monthly_search_volume": "598",
+          "search_result_top3_pages_new_product_3m_count_share": "3.00",
+          "node_id": "23542711011",
+          "page": 3,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        },
+        {
+          "keyword": "small circle mirror",
+          "monthly_search_volume": "665",
+          "search_result_top3_pages_new_product_3m_count_share": "3.00",
+          "node_id": "23542711011",
+          "page": 3,
+          "query_date": "2026-10-28T08:14:32.068Z"
+        }
+      ],
+      "metric_scope_note": "两项指标仅属于代表核心词；别名的原指标独立留存在alias_metrics及craft-records.json，不重标为整个产品组指标",
+      "history_check": "已比较完整22190历史规范词；未命中精确/明显同义。相关大类词不自动视为全部零件形态已研究。"
+    }
+  ],
+  "remaining_keyword_observations_note": "1349唯一关键词级审计保留于craft-records.json；历史同义、品牌、宽词、季节/定制排除不制造新方向"
+}

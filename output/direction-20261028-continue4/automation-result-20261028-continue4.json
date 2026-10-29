@@ -1,0 +1,37 @@
+{
+  "run": "direction-20261028-continue4",
+  "run_time": "2026-10-28T11:55:11+08:00",
+  "rules_version": "5.0",
+  "site": "US",
+  "category_keywords_calls": 852,
+  "category_tree_calls": 31,
+  "found_numeric_pass": 2,
+  "pending_verification": 10,
+  "failed_or_excluded": 0,
+  "history_or_database_skipped": null,
+  "new_candidates": 12,
+  "imported": 12,
+  "database_status": "待复核",
+  "written_rows": [
+    1002,
+    1013
+  ],
+  "written_serials": [
+    996,
+    1007
+  ],
+  "database_sha256_after": "79593e3879814d860920530e87674697097bf4dac28dbe01936151da2644bb92",
+  "hard_gates": {
+    "monthly_search_volume": ">1000",
+    "top3_pages_new_product_3m_count_share": ">15%"
+  },
+  "not_run": [
+    "new_product_sales_share",
+    "P1_price",
+    "P1_same_form_count",
+    "rating_competition",
+    "search_trend"
+  ],
+  "notes": "所有记录均来自本轮Sorftime US category_keywords真实结果；query_time为本轮结果整理时间，node_id/page保留来源。",
+  "excluded_summary": "查询结果中另有历史/明显同义、季节节日、品牌词及形态不明项，均未进入本轮12条导入清单；未单独统计每类数量。"
+}

@@ -1,0 +1,13 @@
+{
+  "window_note": "本轮2026-10-25断点记录，文件时间约00:29-01:26（北京时间），按关键词去重",
+  "unique_keywords": 5172,
+  "new_count_pass": 159,
+  "new_count_fail": 5013,
+  "overall_counts": {
+    "不通过": 5151,
+    "待验证": 20,
+    "未终态": 1
+  },
+  "overall_pass_keywords": [],
+  "file": "E:\\10.5-脚本\\output\\direction-v5-20261025\\last-10h-keywords-by-new-share.csv"
+}

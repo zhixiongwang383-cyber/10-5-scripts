@@ -12,7 +12,7 @@ Review real, recently called Amazon US direction records and selectively write t
 - Work only with Amazon US direction records and their concrete ASIN product candidates.
 - Read [database schema](references/database-schema.md) and [import protocol](references/import-protocol.md) before processing. Read [product schema](references/product-schema.md) when working with ASINs or the product sheet.
 - Treat “最近一天” as the rolling 24 hours ending at execution time, using `Asia/Shanghai` unless the user gives another time zone. Show the exact cutoff in the preview.
-- Read the user's current working database if supplied. Otherwise start from `assets/shared-direction-database-us.xlsx` as a new working copy for record imports; do not modify the bundled template during a normal import.
+- The current working database is `E:\10.5-脚本\shared-direction-database-us-working.xlsx`. Use it for direction and ASIN imports unless the user explicitly supplies another workbook. Read its existing `共享查重数据库` and `产品库_ASIN模板` sheets before previewing or mapping fields; actual headers and formulas take precedence over the bundled template. If this file cannot be read, report the problem instead of silently creating or selecting another database. `assets/shared-direction-database-us.xlsx` remains a schema template only.
 - Accept only records backed by an actual MCP call/result with an attributable timestamp. Allowed sources are the current conversation's actual tool results, a supplied `调用与缓存` export, or a supplied recent-call record. Do not infer a call from a claim, summary, or guessed data.
 - If recent records from another chat or system are unavailable, say exactly that and ask for the call-log export or the records to be provided. Do not claim cross-chat access.
 

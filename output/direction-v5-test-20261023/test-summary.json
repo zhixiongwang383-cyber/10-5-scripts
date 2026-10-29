@@ -1,0 +1,50 @@
+{
+  "rules_version": "5.0",
+  "marketplace": "US",
+  "execution_status": "ended_early_by_user",
+  "query_date": "2026-10-23",
+  "target": 3,
+  "qualified_count": 0,
+  "remaining": 3,
+  "target_reached": false,
+  "saved_call_count": 524,
+  "saved_direction_records": 4196,
+  "unique_keywords_in_saved_records": 3940,
+  "not_written_to_database": true,
+  "history_database": "E:/10.5-脚本/Amazon_US_Selection_Migration_2026-10-05/data/共享查重数据库-美国站_人工待复核补录.xlsx",
+  "scope": "Automotive, Kitchen/Office, Health/Household and Arts/Crafts; bounded Sorftime discovery, not full-market exhaustion",
+  "source_progress_files": [
+    "main-progress.json",
+    "auto-progress.json",
+    "kitchen-office-progress.json",
+    "household-progress.json"
+  ],
+  "representative_findings": [
+    {
+      "keyword": "cherry picker engine hoist",
+      "result": "NOT_QUALIFIED",
+      "reason": "P1平均价96.721美元、中位价83.945美元超过40美元；同形态仅2/20"
+    },
+    {
+      "keyword": "grease fitting unclogger",
+      "result": "REVIEW",
+      "reason": "同形态4/20，未达到14个；未执行趋势"
+    },
+    {
+      "keyword": "lishi lock pick",
+      "result": "REVIEW",
+      "reason": "同形态3/20，未达到14个；未执行趋势"
+    },
+    {
+      "keyword": "poke art kits for adults",
+      "result": "REVIEW",
+      "reason": "P1混杂儿童、节日和其他工艺套装，未确认14个成人戳布画产品；未执行趋势"
+    },
+    {
+      "keyword": "bible study",
+      "result": "REVIEW",
+      "reason": "同形态学习指南/日志仅4/20；未执行趋势"
+    }
+  ],
+  "conclusion": "No direction completed every V5.0 required gate before the user ended the run; partial checks do not count as qualified."
+}

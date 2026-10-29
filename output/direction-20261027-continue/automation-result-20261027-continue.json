@@ -1,0 +1,30 @@
+{
+  "run_time_utc": "2026-10-27 05:59:45 UTC",
+  "run_time_asia_shanghai": "2026-10-27 13:59:45 +08:00",
+  "rules_version": "5.0",
+  "marketplace": "US",
+  "source": "Sorftime MCP",
+  "sorftime_status": "STOP_NO_DATA",
+  "reason": "当前会话未挂载 Sorftime category_tree/category_keywords 工具，无法按要求查询；禁止用网页、MJJL或历史缓存替代",
+  "target_count": 40,
+  "found": 0,
+  "pending_verification": 0,
+  "failed": 0,
+  "imported": 0,
+  "database_written": false,
+  "database_path": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "database_sheet": "共享查重数据库",
+  "database_rows_before": 836,
+  "queried_keywords": [],
+  "skipped_keywords": [],
+  "gates": {
+    "monthly_search_volume": "not_run",
+    "top3_new_product_3m_count_share": "not_run",
+    "new_product_sales_share": "not_run",
+    "p1_price": "not_run",
+    "p1_same_form": "not_run",
+    "competition": "not_run",
+    "trend": "not_run"
+  },
+  "next_step": "Sorftime MCP 恢复后从未探索类目继续，先读取最新工作库并跳过已有键/近义词"
+}

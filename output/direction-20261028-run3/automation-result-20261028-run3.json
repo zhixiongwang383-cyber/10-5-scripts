@@ -1,0 +1,34 @@
+{
+  "run_time": "2026-10-28T10:16:08+08:00",
+  "timezone": "Asia/Shanghai",
+  "source": "Sorftime US category_tree + category_name_search + category_keywords",
+  "hard_gates": {
+    "monthly_search_volume": ">1000",
+    "search_result_top3_pages_new_product_3m_count_share": ">15%"
+  },
+  "paused_fields": "not_run",
+  "target": 40,
+  "numeric_pass_queried": 31,
+  "found_rule_screened": 2,
+  "pending_verification": 21,
+  "failed_or_excluded": 0,
+  "history_or_database_skipped": 8,
+  "imported": 23,
+  "database_written": true,
+  "written_rows": [
+    959,
+    981
+  ],
+  "fixed_serials": [
+    953,
+    975
+  ],
+  "database_sha256_after": "73da26177af9e678b04972fef5633dc99225649c7c128897847d8a1cf758f970",
+  "output_files": [
+    "automation-candidates-20261028-run3.json",
+    "automation-candidates-20261028-run3.csv",
+    "automation-queried-20261028-run3.txt",
+    "preview.json",
+    "result.json"
+  ]
+}

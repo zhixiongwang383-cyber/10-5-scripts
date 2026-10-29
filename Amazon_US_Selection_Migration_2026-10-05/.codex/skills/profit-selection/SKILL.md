@@ -9,6 +9,7 @@ Find concrete Amazon US products worth manual sourcing review within a supplied 
 
 ## Setup and routing
 
+- Use `E:\10.5-脚本\shared-direction-database-us-working.xlsx` as the current shared database for history lookup and authorized database handoff, unless the user explicitly supplies another workbook. Read direction history from `共享查重数据库` and existing ASIN records from `产品库_ASIN模板`; inspect actual headers before mapping fields. Report an unreadable database instead of silently using the bundled template or another workbook.
 - Read [V4.1 rules](references/v4.1-selection-rules.md) for gates, formulas, evidence, budgets, and states. Read [product exclusions](references/exclusion-screen.md) before screening and [product output](references/shared-output-schema.md) before reporting.
 - Default to **MJJL**. Accept explicit `接口=MJJL` or `接口=Sorftime`, including equivalent natural language. Keep the selected provider throughout the run; report unavailability rather than silently switching. Read [MJJL mode](references/mjjl-mode.md) only for that provider.
 - Apply the user's explicit task thresholds, budgets, and parameter overrides before defaults, and disclose them. Work on Amazon US only. If neither a keyword nor an established direction is available, request it.

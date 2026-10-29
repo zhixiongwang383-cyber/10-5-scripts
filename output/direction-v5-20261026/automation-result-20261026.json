@@ -1,0 +1,24 @@
+{
+  "automation_id": "5-20",
+  "run_date": "2026-10-26 Asia/Shanghai",
+  "target": 40,
+  "found": 40,
+  "imported": 40,
+  "pending_verification": 0,
+  "failed": 0,
+  "database_status": "待复核",
+  "worksheet": "共享查重数据库",
+  "written_rows": {
+    "start": 506,
+    "end": 545
+  },
+  "preview_file": "E:\\10.5-脚本\\output\\direction-v5-20261026\\automation-preview-20261026.json",
+  "csv_file": "E:\\10.5-脚本\\output\\direction-v5-20261026\\automation-40-directions-20261026.csv",
+  "rules_version": "5.0",
+  "hard_rules": {
+    "monthly_search_volume": ">1000",
+    "search_result_top3_pages_new_product_3m_count_share": ">15%"
+  },
+  "paused_fields": "not_run: new_product_sales_share, P1, same_form, competition, trend",
+  "note": "只保存标准化方向、指标、结论和来源；未保存原始响应或ASIN缓存"
+}

@@ -1,0 +1,453 @@
+{
+  "source": "E:\\10.5-脚本\\output\\direction-v5-20261025\\automation-first-40-directions.csv",
+  "source_sha256": "ceaa423091ee62705e5810c6f298a305e52a5f18ee6d0e108eefff9657593522",
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "database_sha256_before": "f7f63171943e33a78634dd7cb21e2811737176a07a233c1fa2ad6da605ccaa7a",
+  "preview_time": "2026-10-26T11:17:23.217668+08:00",
+  "source_rows": 40,
+  "new_direction_count": 9,
+  "merged_alias_count": 17,
+  "existing_synonym_source_rows": 12,
+  "brand_only_source_rows": 2,
+  "updated": 0,
+  "worksheet": "共享查重数据库",
+  "rules": "用户明确授权作为历史待复核记录收录；未重新调用Sorftime，不认定市场筛选通过。",
+  "records": [
+    {
+      "candidate_ids": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "keyword": "titanium pans for cooking",
+      "chinese": "钛制烹饪锅",
+      "direction_key": "titanium pans for cooking | 钛制烹饪锅",
+      "aliases": [
+        "titanium pans for cooking",
+        "plateful titanium pro pan",
+        "titanium cooking pans",
+        "platefull titanium pan",
+        "pure titanium pans for cooking",
+        "plateful titanium frying pan"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "27",
+        "新品销售占比（记录）": "8.73",
+        "月搜索量（记录）": "160869"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 786,
+      "values": [
+        780,
+        "titanium pans for cooking | 钛制烹饪锅",
+        "titanium pans for cooking",
+        "钛制烹饪锅",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比27%；新品销售占比8.73%；月搜索量160869。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。材质、涂层和品牌边界待核实。",
+        "原清单归档日期2026-10-25；CSV序号2,3,4,5,6,7合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "keyword": "car wheel dolly set of 4",
+      "chinese": "汽车车轮移动车四件套",
+      "direction_key": "car wheel dolly set of 4 | 汽车车轮移动车四件套",
+      "aliases": [
+        "car wheel dolly set of 4"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "22.22",
+        "新品销售占比（记录）": "8.50",
+        "月搜索量（记录）": "596"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 787,
+      "values": [
+        781,
+        "car wheel dolly set of 4 | 汽车车轮移动车四件套",
+        "car wheel dolly set of 4",
+        "汽车车轮移动车四件套",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比22.22%；新品销售占比8.50%；月搜索量596。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。承重、尺寸和运输规格待核实。",
+        "原清单归档日期2026-10-25；CSV序号8合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        12,
+        13
+      ],
+      "keyword": "electric cardboard cutter",
+      "chinese": "电动纸板切割器",
+      "direction_key": "electric cardboard cutter | 电动纸板切割器",
+      "aliases": [
+        "electric cardboard cutter",
+        "electric box cutter for cardboard"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "22",
+        "新品销售占比（记录）": "16.10",
+        "月搜索量（记录）": "28981"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 788,
+      "values": [
+        782,
+        "electric cardboard cutter | 电动纸板切割器",
+        "electric cardboard cutter",
+        "电动纸板切割器",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比22%；新品销售占比16.10%；月搜索量28981。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。动力方式、电池及合规文件待核实。",
+        "原清单归档日期2026-10-25；CSV序号12,13合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        15
+      ],
+      "keyword": "egg cooker",
+      "chinese": "煮蛋器",
+      "direction_key": "egg cooker | 煮蛋器",
+      "aliases": [
+        "egg cooker"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "26",
+        "新品销售占比（记录）": "3.42",
+        "月搜索量（记录）": "362830"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 789,
+      "values": [
+        783,
+        "egg cooker | 煮蛋器",
+        "egg cooker",
+        "煮蛋器",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比26%；新品销售占比3.42%；月搜索量362830。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。关键词较宽，电动、微波或其他结构待核实；暂不视为独立已验证市场。",
+        "原清单归档日期2026-10-25；CSV序号15合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        16,
+        20
+      ],
+      "keyword": "egg poacher",
+      "chinese": "水波蛋器",
+      "direction_key": "egg poacher | 水波蛋器",
+      "aliases": [
+        "egg poacher",
+        "poached egg cooker"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "35",
+        "新品销售占比（记录）": "8.50",
+        "月搜索量（记录）": "108275"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 790,
+      "values": [
+        784,
+        "egg poacher | 水波蛋器",
+        "egg poacher",
+        "水波蛋器",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比35%；新品销售占比8.50%；月搜索量108275。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。关键词较宽，具体结构及与微波水波蛋器的重叠待核实。",
+        "原清单归档日期2026-10-25；CSV序号16,20合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        27
+      ],
+      "keyword": "dog grooming table",
+      "chinese": "宠物美容桌",
+      "direction_key": "dog grooming table | 宠物美容桌",
+      "aliases": [
+        "dog grooming table"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "29",
+        "新品销售占比（记录）": "9.93",
+        "月搜索量（记录）": "91229"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 791,
+      "values": [
+        785,
+        "dog grooming table | 宠物美容桌",
+        "dog grooming table",
+        "宠物美容桌",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比29%；新品销售占比9.93%；月搜索量91229。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。承重、尺寸和适用动物待核实。",
+        "原清单归档日期2026-10-25；CSV序号27合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        28
+      ],
+      "keyword": "dog washing station",
+      "chinese": "宠物洗浴站",
+      "direction_key": "dog washing station | 宠物洗浴站",
+      "aliases": [
+        "dog washing station"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "28",
+        "新品销售占比（记录）": "3.64",
+        "月搜索量（记录）": "67470"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 792,
+      "values": [
+        786,
+        "dog washing station | 宠物洗浴站",
+        "dog washing station",
+        "宠物洗浴站",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比28%；新品销售占比3.64%；月搜索量67470。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。设备结构、给排水要求及运输规格待核实。",
+        "原清单归档日期2026-10-25；CSV序号28合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        29
+      ],
+      "keyword": "red thriller jacket",
+      "chinese": "红色Thriller夹克",
+      "direction_key": "red thriller jacket | 红色Thriller夹克",
+      "aliases": [
+        "red thriller jacket"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "27.37",
+        "新品销售占比（记录）": "11.93",
+        "月搜索量（记录）": "973"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 793,
+      "values": [
+        787,
+        "red thriller jacket | 红色Thriller夹克",
+        "red thriller jacket",
+        "红色Thriller夹克",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比27.37%；新品销售占比11.93%；月搜索量973。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。角色造型、知识产权、季节用途及服装形态待核实。",
+        "原清单归档日期2026-10-25；CSV序号29合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "keyword": "sweatsuits for men",
+      "chinese": "男士运动套装",
+      "direction_key": "sweatsuits for men | 男士运动套装",
+      "aliases": [
+        "sweatsuits for men",
+        "mens sweatsuit",
+        "sweat suits men",
+        "sweatsuit",
+        "men sweatsuits sets",
+        "mens sweatsuits 2 piece set",
+        "mens track suits 2 piece set",
+        "sweat sets",
+        "men jogging suits sets",
+        "mens jogging suits 2 piece set",
+        "mens track suit"
+      ],
+      "source_metrics": {
+        "前两页新品数占比": "23",
+        "新品销售占比（记录）": "4.52",
+        "月搜索量（记录）": "57282"
+      },
+      "source_archive_date": "2026-10-25",
+      "actual_query_time": null,
+      "source_category": null,
+      "node_id": null,
+      "admission_status": "REVIEW",
+      "database_status": "待复核",
+      "eligible_for_count": false,
+      "row": 794,
+      "values": [
+        788,
+        "sweatsuits for men | 男士运动套装",
+        "sweatsuits for men",
+        "男士运动套装",
+        null,
+        null,
+        "方向选品自动化5-20，历史清单手工收录",
+        "历史清单原记：新品数占比23%；新品销售占比4.52%；月搜索量57282。统计范围及接口来源未核实，前两页门槛未证实。",
+        "待复核",
+        "历史候选待复核，不认定筛选达标。通用服装，差异化、尺码和季节用途待核实；CSV38–40无配套候选JSON。",
+        "原清单归档日期2026-10-25；CSV序号30,31,32,33,34,35,36,37,38,39,40合并收录。实际MCP调用日期、类目和节点未获取，E/F留空；原“前两页”列误标/统计范围待核实。导入日期2026-10-26。"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "candidate_ids": [
+        9,
+        10,
+        11
+      ],
+      "reason": "库内已有明显同义方向，不更新历史行",
+      "existing_keyword": "car dent puller",
+      "existing_row": 583
+    },
+    {
+      "candidate_ids": [
+        17,
+        18,
+        19,
+        21
+      ],
+      "reason": "库内已有明显同义方向，不更新历史行",
+      "existing_keyword": "microwave egg poacher",
+      "existing_row": 195
+    },
+    {
+      "candidate_ids": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "reason": "库内已有明显同义方向，不更新历史行",
+      "existing_keyword": "wood expansion screws for door hinges",
+      "existing_row": 590
+    },
+    {
+      "candidate_ids": [
+        1,
+        14
+      ],
+      "reason": "纯品牌词，具体产品形态未知，不作为方向写入"
+    }
+  ],
+  "status": "IMPORTED_HISTORICAL_REVIEW",
+  "imported": 9,
+  "written_rows": [
+    786,
+    794
+  ],
+  "fixed_serials": [
+    780,
+    788
+  ],
+  "database_sha256_after": "167bd7c95048a53e2b5ea1e6ff48f9631ac905541a342ed74fb23ba3cbef8c9d",
+  "backup": "E:\\10.5-脚本\\output\\import-historical40-20261026\\database-before-import.xlsx",
+  "unchanged_package_parts": 55,
+  "product_and_supply_sheets_unchanged": true,
+  "actual_query_dates_left_blank": true,
+  "database_written": true,
+  "completed_at": "2026-10-26T11:17:27.919161+08:00",
+  "visual_verification": {
+    "status": "passed",
+    "ranges": [
+      "A786:D794",
+      "H786:K794"
+    ],
+    "tool": "Artifact Tool imported saved workbook; rendered PNGs reviewed",
+    "verified_at": "2026-10-26T11:18:58.029806+08:00"
+  },
+  "independent_verification": "passed: rows, keys, blank dates, original 785 rows and 55 unchanged package parts"
+}

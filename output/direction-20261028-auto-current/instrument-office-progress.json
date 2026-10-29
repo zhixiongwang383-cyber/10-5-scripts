@@ -1,0 +1,22 @@
+{
+  "status": "STOP_NO_DATA",
+  "query_time": "2026-10-28T16:02:36.223925+08:00",
+  "scope": "Musical Instruments and Office Products",
+  "attempted_tree_nodes": [
+    "11965871",
+    "11970241",
+    "405758011",
+    "11971241",
+    "1069242",
+    "1069254",
+    "12899801"
+  ],
+  "successful_tree_count": 0,
+  "successful_keyword_pages": 0,
+  "found": 0,
+  "pending_verification": 0,
+  "failed_numeric": 0,
+  "queried_keywords": [],
+  "reason": "Sorftime calls require approval while approval policy is never; all seven category tree requests unavailable. No market records obtained.",
+  "resume_from": "Query assigned category tree nodes after tool approval becomes available. No keyword pages have been explored."
+}

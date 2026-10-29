@@ -1,0 +1,21 @@
+﻿candidate_no,导入动作,标准方向键,方向原词,中文翻译,月搜索量,前三页近3月新品数占比,node_id,page,准入状态,风险/下一步,重复检查
+1,新增,wire straightener | automotive wire straightening tool,wire straightener,汽车线材校直工具,13515,17.0,15707531,2,EXCELLENT_CASE,产品用途需确认是手动汽车线材校直工具；其余暂停项未执行,新增
+2,新增,epb emergency release tool | manual electronic parking brake emergency release tool,epb emergency release tool,电子驻车制动紧急释放工具,2088,28.0,15707531,3,REVIEW,车辆安全维修工具，需核实适配车型、责任与合规文件,新增
+3,新增,pull behind aerator | tow-behind lawn aerator,pull behind aerator,牵引式草坪通气器,6873,20.0,553928,2,EXCELLENT_CASE,园艺牵引工具，需核实尺寸、季节性和运输体积,新增
+4,新增,race ramps | automotive race ramp,race ramps,汽车赛车坡道,17529,19.72,256393011,2,EXCELLENT_CASE,车辆承重安全与尺寸需人工复核,新增
+5,新增,shed ramp kit | shed access ramp kit,shed ramp kit,棚屋坡道套件,5743,22.03,256393011,3,EXCELLENT_CASE,承重、安装结构和大件运输需人工复核,新增
+6,新增,car ramps for low cars | low-profile vehicle ramp,car ramps for low cars,低底盘汽车坡道,3291,15.09,256393011,3,EXCELLENT_CASE,承重、车型适配和安全声明需人工复核,新增
+7,新增,ratchet pliers | ratcheting self-locking pliers,ratchet pliers,棘轮自锁钳,8126,19.0,553316,2,EXCELLENT_CASE,手工具规格、材质和目标用途需人工复核,新增
+8,新增,floor suction cup tool for gaps | floor gap suction cup tool,floor suction cup tool for gaps,地板缝隙吸盘工具,2192,16.0,553208,2,EXCELLENT_CASE,需核实适用地板类型及是否与历史地板修复方向重复,新增
+9,新增,glasses repair kit | eyeglass repair kit,glasses repair kit,眼镜维修工具套装,97714,19.0,553336,1,EXCELLENT_CASE,手动维修套装，需人工核实配件范围和侵权风险,新增
+10,新增,crockpot lid holder | slow cooker lid holder,crockpot lid holder,慢炖锅锅盖收纳架,25129,17.0,289823,2,EXCELLENT_CASE,厨房收纳形态需核实承重和适配尺寸,新增
+11,新增,crank auto tool magnetic pad | automotive magnetic tool pad,crank auto tool magnetic pad,汽车工具磁性垫,5609,26.0,15709191,3,REVIEW,Sorftime关键词产品形态不清，需确认是否为可售工具垫及具体用途,新增
+12,新增,foam cutter | foam cutting tool,foam cutter,泡沫切割工具,93559,19.0,553186,1,REVIEW,可能为电热/带电切割工具，需核实供电、发热和安全合规,新增
+13,新增,ash vacuum | ash vacuum cleaner,ash vacuum,灰尘吸尘器,34620,16.87,553022,1,REVIEW,电器及粉尘/高温使用场景，需核实电气、阻燃和安全要求,新增
+14,新增,extractor vacuum | wet extractor vacuum,extractor vacuum,抽取式吸尘器,23763,17.24,553022,2,REVIEW,电器、湿式清洁和液体接触属性待核实,新增
+15,新增,glass slow cooker | glass slow cooker appliance,glass slow cooker,玻璃慢炖锅,23934,16.0,678541011,1,REVIEW,带电厨房器具，需核实电气、食品接触和耐热合规,新增
+16,新增,electric steamer | electric food steamer,electric steamer,电蒸锅,17922,22.0,678541011,1,REVIEW,带电厨房器具，需核实电气和食品接触合规,新增
+17,新增,chocolate melting mug | heated chocolate melting mug,chocolate melting mug,巧克力融化杯,40150,23.0,3737031,2,REVIEW,加热器具及食品接触属性待核实,新增
+18,新增,self heating mug | self-heating mug,self heating mug,自加热杯,21081,18.0,3737031,2,REVIEW,带电/加热产品，需核实供电、食品接触和安全合规,新增
+19,新增,heated coffee mug rechargeable | rechargeable heated coffee mug,heated coffee mug rechargeable,可充电加热咖啡杯,11939,17.0,3737031,3,REVIEW,电池/充电/加热及食品接触合规待核实,新增
+20,新增,electric knitting machine | electric knitting machine,electric knitting machine,电动编织机,5155,16.0,262623011,3,REVIEW,带电设备，需核实电气、机械安全和认证文件,新增

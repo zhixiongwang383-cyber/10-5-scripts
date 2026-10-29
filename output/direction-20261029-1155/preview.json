@@ -1,0 +1,2391 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "input": "E:\\10.5-脚本\\output\\direction-20261029-1155\\final-records.json",
+  "input_sha256": "fd446159d729f004f70fa5c22b78aaf7b1c932617bcc994f833cd4a81336c3a1",
+  "source_call_requirement": "actual Sorftime US result with attributable time; supplied final records reviewed by parent",
+  "preview_time": "2026-10-29T12:47:09.829484+08:00",
+  "rolling_cutoff": "2026-10-28T12:47:09.829484+08:00",
+  "database_sha256_before": "5786c2128286fed2b3f1b035f286d14797df88525cf736047fd187da06720ca4",
+  "source_rows": 64,
+  "preview": [
+    {
+      "候选编号": [
+        1
+      ],
+      "导入动作": "新增",
+      "标准方向键": "mini camera | action camera",
+      "方向原词": "mini camera",
+      "中文翻译": "运动相机",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "带电运动/小型相机，电池/无线及运输文件未确认，按复杂形态默认排除",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        2
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bino harness | binocular case and harness",
+      "方向原词": "bino harness",
+      "中文翻译": "望远镜收纳包及背带",
+      "调用时间": "2026-10-29T12:01:27+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        3
+      ],
+      "导入动作": "新增",
+      "标准方向键": "box spring cover | box spring cover",
+      "方向原词": "box spring cover",
+      "中文翻译": "床箱罩",
+      "调用时间": "2026-10-29T11:58:04+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        4
+      ],
+      "导入动作": "新增",
+      "标准方向键": "briefcase | briefcase",
+      "方向原词": "briefcase",
+      "中文翻译": "公文包",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "新增",
+      "标准方向键": "camera bag | camera case",
+      "方向原词": "camera bag",
+      "中文翻译": "相机收纳包箱",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        6
+      ],
+      "导入动作": "新增",
+      "标准方向键": "camera holster | camera cube and wrap",
+      "方向原词": "camera holster",
+      "中文翻译": "相机内胆包及包布",
+      "调用时间": "2026-10-29T12:12:33+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.41，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        7
+      ],
+      "导入动作": "新增",
+      "标准方向键": "canon g7x mark iii | camera equipment",
+      "方向原词": "canon g7x mark iii",
+      "中文翻译": "相机设备（具体型号待核实）",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.64，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dji osmo pocket 3 | camera gimbal",
+      "方向原词": "dji osmo pocket 3",
+      "中文翻译": "手持云台相机",
+      "调用时间": "2026-10-29T12:03:30+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "一体式带电相机，电池/无线及运输文件未确认，按复杂形态默认排除",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        9
+      ],
+      "导入动作": "新增",
+      "标准方向键": "lens case | camera lens case",
+      "方向原词": "lens case",
+      "中文翻译": "相机镜头收纳包",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.25，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "新增",
+      "标准方向键": "canon g7x mark iii case | camera mixed accessories",
+      "方向原词": "canon g7x mark iii case",
+      "中文翻译": "相机混合配件（具体形态待核实）",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.82，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "新增",
+      "标准方向键": "binocular tripod adapter | camera mounting accessories",
+      "方向原词": "binocular tripod adapter",
+      "中文翻译": "相机安装附件",
+      "调用时间": "2026-10-29T12:01:27+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.43，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cold shoe mount | camera shoe cover and mount",
+      "方向原词": "cold shoe mount",
+      "中文翻译": "相机热靴盖及安装座",
+      "调用时间": "2026-10-29T12:01:27+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=2.20，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        13
+      ],
+      "导入动作": "新增",
+      "标准方向键": "camera strap | camera strap",
+      "方向原词": "camera strap",
+      "中文翻译": "相机背带",
+      "调用时间": "2026-10-29T12:03:30+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.19，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "新增",
+      "标准方向键": "360 car camera | car camera",
+      "方向原词": "360 car camera",
+      "中文翻译": "车载相机",
+      "调用时间": "2026-10-29T12:07:55+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "车载相机的用途、供电及无线属性未明确，安装安全及所需产品文件未确认",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "新增",
+      "标准方向键": "car window projector | car window projector",
+      "方向原词": "car window projector",
+      "中文翻译": "车窗投影设备",
+      "调用时间": "2026-10-29T12:01:27+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "车窗投影设备的供电、无线属性和实际全年用途未确认",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "新增",
+      "标准方向键": "chaise | chaise",
+      "方向原词": "chaise",
+      "中文翻译": "躺椅",
+      "调用时间": "2026-10-29T12:30:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        17
+      ],
+      "导入动作": "新增",
+      "标准方向键": "collapsible stool with cushion | collapsible stool with cushion",
+      "方向原词": "collapsible stool with cushion",
+      "中文翻译": "带坐垫折叠凳",
+      "调用时间": "2026-10-29T12:30:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        18
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dining chairs | dining chair",
+      "方向原词": "dining chairs",
+      "中文翻译": "餐椅",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        19
+      ],
+      "导入动作": "新增",
+      "标准方向键": "makeup chair | director chair",
+      "方向原词": "makeup chair",
+      "中文翻译": "导演椅",
+      "调用时间": "2026-10-29T12:27:32+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        20
+      ],
+      "导入动作": "新增",
+      "标准方向键": "brottar display cabinet with glass doors, 4-tier curio cabinet | display cabinet",
+      "方向原词": "brottar display cabinet with glass doors, 4-tier curio cabinet",
+      "中文翻译": "玻璃展示柜",
+      "调用时间": "2026-10-29T12:30:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "数值通过词含brottar名称和具体商品描述，品牌/型号或通用形态尚未确认；该词指标不得改称整个展示柜市场指标",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        21
+      ],
+      "导入动作": "新增",
+      "标准方向键": "ebikes | electric bicycle",
+      "方向原词": "ebikes",
+      "中文翻译": "电动自行车",
+      "调用时间": "2026-10-29T12:16:31+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "电动自行车的电池、运输和安全文件未确认，按复杂形态默认排除",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        22
+      ],
+      "导入动作": "新增",
+      "标准方向键": "e bike conversion kit | electric bike conversion kit",
+      "方向原词": "e bike conversion kit",
+      "中文翻译": "电动自行车改装套件",
+      "调用时间": "2026-10-29T12:16:31+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "电动自行车改装组件的电池、运输及安全文件未确认，按复杂形态默认排除",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        23
+      ],
+      "导入动作": "新增",
+      "标准方向键": "electric golf cart | electric golf cart",
+      "方向原词": "electric golf cart",
+      "中文翻译": "电动高尔夫球车",
+      "调用时间": "2026-10-29T12:30:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "电动车辆的电池、运输和安全文件未确认，按复杂形态默认排除",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        24
+      ],
+      "导入动作": "新增",
+      "标准方向键": "expandable dining table | expandable dining table",
+      "方向原词": "expandable dining table",
+      "中文翻译": "可扩展餐桌",
+      "调用时间": "2026-10-29T12:30:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        25
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fanny packs for women | fanny pack",
+      "方向原词": "fanny packs for women",
+      "中文翻译": "腰包",
+      "调用时间": "2026-10-29T12:21:50+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        26
+      ],
+      "导入动作": "新增",
+      "标准方向键": "folding chair | folding chair",
+      "方向原词": "folding chair",
+      "中文翻译": "折叠椅",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        27
+      ],
+      "导入动作": "新增",
+      "标准方向键": "garment bags for travel | garment bag",
+      "方向原词": "garment bags for travel",
+      "中文翻译": "衣物旅行防尘袋",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        28
+      ],
+      "导入动作": "新增",
+      "标准方向键": "clear bag | general bag",
+      "方向原词": "clear bag",
+      "中文翻译": "包袋（子形态待核实）",
+      "调用时间": "2026-10-29T12:01:27+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        29
+      ],
+      "导入动作": "新增",
+      "标准方向键": "glasses case | general case and pouch",
+      "方向原词": "glasses case",
+      "中文翻译": "收纳盒包（子形态待核实）",
+      "调用时间": "2026-10-29T12:21:50+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        30
+      ],
+      "导入动作": "新增",
+      "标准方向键": "chair | general chair",
+      "方向原词": "chair",
+      "中文翻译": "椅子（子形态待核实）",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        31
+      ],
+      "导入动作": "新增",
+      "标准方向键": "stool | general stool",
+      "方向原词": "stool",
+      "中文翻译": "凳子（子形态待核实）",
+      "调用时间": "2026-10-29T12:21:50+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        32
+      ],
+      "导入动作": "新增",
+      "标准方向键": "shelves | general storage shelf",
+      "方向原词": "shelves",
+      "中文翻译": "储物置物架（子形态待核实）",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        33
+      ],
+      "导入动作": "新增",
+      "标准方向键": "wrist straps | general strap",
+      "方向原词": "wrist straps",
+      "中文翻译": "带条（用途待核实）",
+      "调用时间": "2026-10-29T12:03:30+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        34
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bar table | general table",
+      "方向原词": "bar table",
+      "中文翻译": "桌子（子形态待核实）",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        35
+      ],
+      "导入动作": "新增",
+      "标准方向键": "watch | general watch and timer",
+      "方向原词": "watch",
+      "中文翻译": "手表及计时器（子形态待核实）",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=9.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        36
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gopro accessories | gopro camera accessories",
+      "方向原词": "gopro accessories",
+      "中文翻译": "GoPro相机配件",
+      "调用时间": "2026-10-29T12:01:27+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        37
+      ],
+      "导入动作": "新增",
+      "标准方向键": "handball | handball",
+      "方向原词": "handball",
+      "中文翻译": "手球",
+      "调用时间": "2026-10-29T12:16:31+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=2.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        38
+      ],
+      "导入动作": "新增",
+      "标准方向键": "heart rate monitor | heart rate monitor",
+      "方向原词": "heart rate monitor",
+      "中文翻译": "心率监测设备",
+      "调用时间": "2026-10-29T12:16:31+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "未明确运动记录或医疗监测用途，带电属性及适用文件未确认",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        39
+      ],
+      "导入动作": "新增",
+      "标准方向键": "water bladder | hydration bladder",
+      "方向原词": "water bladder",
+      "中文翻译": "饮水背包水袋",
+      "调用时间": "2026-10-29T12:16:31+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        40
+      ],
+      "导入动作": "新增",
+      "标准方向键": "inflatable couch | inflatable couch",
+      "方向原词": "inflatable couch",
+      "中文翻译": "充气沙发",
+      "调用时间": "2026-10-29T12:30:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        41
+      ],
+      "导入动作": "新增",
+      "标准方向键": "blanket ladder | ladder shelf",
+      "方向原词": "blanket ladder",
+      "中文翻译": "梯形置物架",
+      "调用时间": "2026-10-29T12:19:07+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=2.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        42
+      ],
+      "导入动作": "新增",
+      "标准方向键": "laptop bag for men | laptop bag",
+      "方向原词": "laptop bag for men",
+      "中文翻译": "笔记本电脑包",
+      "调用时间": "2026-10-29T12:05:38+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.76，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        43
+      ],
+      "导入动作": "新增",
+      "标准方向键": "magnetic bottle bag | magnetic gym bottle bag",
+      "方向原词": "magnetic bottle bag",
+      "中文翻译": "磁吸健身水瓶包",
+      "调用时间": "2026-10-29T12:12:33+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "monthly_search_volume=94，不严格大于1000",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        44
+      ],
+      "导入动作": "新增",
+      "标准方向键": "kardiamobile ekg monitor | medical monitor",
+      "方向原词": "kardiamobile ekg monitor",
+      "中文翻译": "医疗监测设备",
+      "调用时间": "2026-10-29T12:16:31+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "医疗监测设备及相关分类/文件未确认，按复杂形态默认排除",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        45
+      ],
+      "导入动作": "新增",
+      "标准方向键": "office chair | office and gaming chair",
+      "方向原词": "office chair",
+      "中文翻译": "办公及游戏椅",
+      "调用时间": "2026-10-29T12:21:50+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        46
+      ],
+      "导入动作": "新增",
+      "标准方向键": "custom pillow | personalized products",
+      "方向原词": "custom pillow",
+      "中文翻译": "私人定制产品",
+      "调用时间": "2026-10-29T12:12:33+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "私人定制产品硬性禁用",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        47
+      ],
+      "导入动作": "新增",
+      "标准方向键": "ollin phone scope adapter | phone accessories",
+      "方向原词": "ollin phone scope adapter",
+      "中文翻译": "手机及手机配件",
+      "调用时间": "2026-10-29T12:01:27+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "手机及全部相关配件硬性禁用",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        48
+      ],
+      "导入动作": "新增",
+      "标准方向键": "portable tv | portable tv",
+      "方向原词": "portable tv",
+      "中文翻译": "便携式电视",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "便携电视的电池、无线属性及所需运输/产品文件未确认",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        49
+      ],
+      "导入动作": "新增",
+      "标准方向键": "pregnancy seat belt | pregnancy seat belt",
+      "方向原词": "pregnancy seat belt",
+      "中文翻译": "孕期汽车安全带调整装置",
+      "调用时间": "2026-10-29T12:30:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "孕期乘员约束装置用途，未确认实际结构、适配及安全测试文件",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        50
+      ],
+      "导入动作": "新增",
+      "标准方向键": "reflective stickers | reflective accessory",
+      "方向原词": "reflective stickers",
+      "中文翻译": "反光配件",
+      "调用时间": "2026-10-29T12:27:32+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        51
+      ],
+      "导入动作": "新增",
+      "标准方向键": "rower | rower",
+      "方向原词": "rower",
+      "中文翻译": "划船训练器",
+      "调用时间": "2026-10-29T12:19:07+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "同词来源为Rowing & Crew Equipment，未确认指室内训练器还是水上划船设备；结构及带电属性不明",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        52
+      ],
+      "导入动作": "新增",
+      "标准方向键": "boat paddle | rowing oars",
+      "方向原词": "boat paddle",
+      "中文翻译": "船桨",
+      "调用时间": "2026-10-29T12:19:07+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        53
+      ],
+      "导入动作": "新增",
+      "标准方向键": "running belt | running belt",
+      "方向原词": "running belt",
+      "中文翻译": "跑步腰包",
+      "调用时间": "2026-10-29T12:21:50+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        54
+      ],
+      "导入动作": "新增",
+      "标准方向键": "headlamp | running light and headlamp",
+      "方向原词": "headlamp",
+      "中文翻译": "跑步灯及头灯",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        55
+      ],
+      "导入动作": "新增",
+      "标准方向键": "saucer chair | saucer chair",
+      "方向原词": "saucer chair",
+      "中文翻译": "碟形椅",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        56
+      ],
+      "导入动作": "新增",
+      "标准方向键": "golf cart heater | seasonal products",
+      "方向原词": "golf cart heater",
+      "中文翻译": "季节节日年份产品",
+      "调用时间": "2026-10-29T12:19:07+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "明显季节/节日/年份方向排除",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        57
+      ],
+      "导入动作": "新增",
+      "标准方向键": "seat belt extender | seat belt extender",
+      "方向原词": "seat belt extender",
+      "中文翻译": "汽车安全带延长器",
+      "调用时间": "2026-10-29T12:19:07+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "车辆乘员约束系统用途，未确认适配结构、测试和安全文件",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        58
+      ],
+      "导入动作": "新增",
+      "标准方向键": "slumberpod | sleep and privacy tent",
+      "方向原词": "slumberpod",
+      "中文翻译": "睡眠隐私帐篷（用途待核实）",
+      "调用时间": "2026-10-29T12:03:30+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=7.95，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        59
+      ],
+      "导入动作": "新增",
+      "标准方向键": "smart watch | smartwatch",
+      "方向原词": "smart watch",
+      "中文翻译": "智能手表及配件",
+      "调用时间": "2026-10-29T12:24:46+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "智能手表及配件硬性禁用",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        60
+      ],
+      "导入动作": "新增",
+      "标准方向键": "garmin bike computer | sports electronics",
+      "方向原词": "garmin bike computer",
+      "中文翻译": "运动电子部件（形态待核实）",
+      "调用时间": "2026-10-29T12:16:31+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=9.59，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        61
+      ],
+      "导入动作": "新增",
+      "标准方向键": "step stool | step stool",
+      "方向原词": "step stool",
+      "中文翻译": "脚踏梯凳",
+      "调用时间": "2026-10-29T12:21:50+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        62
+      ],
+      "导入动作": "新增",
+      "标准方向键": "stopwatch | stopwatch",
+      "方向原词": "stopwatch",
+      "中文翻译": "秒表",
+      "调用时间": "2026-10-29T12:21:50+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.56，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        63
+      ],
+      "导入动作": "新增",
+      "标准方向键": "telescope eyepiece | telescope accessories",
+      "方向原词": "telescope eyepiece",
+      "中文翻译": "望远镜配件",
+      "调用时间": "2026-10-29T12:03:30+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        64
+      ],
+      "导入动作": "新增",
+      "标准方向键": "tripod bag | tripod case",
+      "方向原词": "tripod bag",
+      "中文翻译": "三脚架收纳包",
+      "调用时间": "2026-10-29T12:03:30+08:00",
+      "来源技能/脚本": "direction-selection V5.0 / automation 5-20",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.85，不严格大于15%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "new_direction_count": 64,
+  "updated": 0,
+  "skipped_count": 0,
+  "non_importable_count": 0,
+  "skipped": [],
+  "non_importable": [],
+  "records": [
+    {
+      "candidate_ids": [
+        1
+      ],
+      "row": 1253,
+      "serial": 1247,
+      "keyword": "mini camera",
+      "direction_key": "mini camera | action camera",
+      "values": [
+        1247,
+        "mini camera | action camera",
+        "mini camera",
+        "运动相机",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"118633\"; search_result_top3_pages_new_product_3m_count_share=\"17.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "带电运动/小型相机，电池/无线及运输文件未确认，按复杂形态默认排除；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Camera Cases；node_id=3345931；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：insta 360 x6 / dji action 6 / insta360 x6；另1个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        2
+      ],
+      "row": 1254,
+      "serial": 1248,
+      "keyword": "bino harness",
+      "direction_key": "bino harness | binocular case and harness",
+      "values": [
+        1248,
+        "bino harness | binocular case and harness",
+        "bino harness",
+        "望远镜收纳包及背带",
+        "2026-10-29 12:01:27",
+        "2026-10-29 12:01:27",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"78208\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:01:27+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Binocular Cases；node_id=499142；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:01:27+08:00；合并同义词：binocular harness chest pack / hunting chest pack / binocular harness；另36个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        3
+      ],
+      "row": 1255,
+      "serial": 1249,
+      "keyword": "box spring cover",
+      "direction_key": "box spring cover | box spring cover",
+      "values": [
+        1249,
+        "box spring cover | box spring cover",
+        "box spring cover",
+        "床箱罩",
+        "2026-10-29 11:58:04",
+        "2026-10-29 11:58:04",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"36679\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T11:58:04+08:00；path=Bedding > Bed Skirts；node_id=3732211；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T11:58:04+08:00；合并同义词：box spring cover queen / queen box spring cover / box spring cover king；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "row": 1256,
+      "serial": 1250,
+      "keyword": "briefcase",
+      "direction_key": "briefcase | briefcase",
+      "values": [
+        1250,
+        "briefcase | briefcase",
+        "briefcase",
+        "公文包",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"66651\"; search_result_top3_pages_new_product_3m_count_share=\"5.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Luggage & Travel Gear > Briefcases；node_id=2204831011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：briefcases for men / leather briefcase for men / rolling briefcase for women；另34个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        5
+      ],
+      "row": 1257,
+      "serial": 1251,
+      "keyword": "camera bag",
+      "direction_key": "camera bag | camera case",
+      "values": [
+        1251,
+        "camera bag | camera case",
+        "camera bag",
+        "相机收纳包箱",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"174786\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Camera Cases；node_id=3345931；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：instax mini camera case / camera filter case / sony camera bag；另35个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        6
+      ],
+      "row": 1258,
+      "serial": 1252,
+      "keyword": "camera holster",
+      "direction_key": "camera holster | camera cube and wrap",
+      "values": [
+        1252,
+        "camera holster | camera cube and wrap",
+        "camera holster",
+        "相机内胆包及包布",
+        "2026-10-29 12:12:33",
+        "2026-10-29 12:12:33",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"7722\"; search_result_top3_pages_new_product_3m_count_share=\"5.41\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.41，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:12:33+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Binocular, Camera & Camcorder Straps；node_id=3345831；page=2；pages=[1, 2]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:12:33+08:00；合并同义词：camera insert / camera cube insert / camera organizer；另1个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "row": 1259,
+      "serial": 1253,
+      "keyword": "canon g7x mark iii",
+      "direction_key": "canon g7x mark iii | camera equipment",
+      "values": [
+        1253,
+        "canon g7x mark iii | camera equipment",
+        "canon g7x mark iii",
+        "相机设备（具体型号待核实）",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"209754\"; search_result_top3_pages_new_product_3m_count_share=\"1.64\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.64，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Camera Cases；node_id=3345931；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：instax mini film themed borders / dji osmo action 6 / gopro hero 13；另13个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "row": 1260,
+      "serial": 1254,
+      "keyword": "dji osmo pocket 3",
+      "direction_key": "dji osmo pocket 3 | camera gimbal",
+      "values": [
+        1254,
+        "dji osmo pocket 3 | camera gimbal",
+        "dji osmo pocket 3",
+        "手持云台相机",
+        "2026-10-29 12:03:30",
+        "2026-10-29 12:03:30",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"230408\"; search_result_top3_pages_new_product_3m_count_share=\"17.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "一体式带电相机，电池/无线及运输文件未确认，按复杂形态默认排除；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:03:30+08:00；path=Camera & Photo Accessories > Camera & Photo Filters > Camera Lens Filter Sets；node_id=3109903011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:03:30+08:00；合并同义词：dji osmo pocket 4p / osmo pocket 4p / dji osmo pocket 4 pro；另8个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        9
+      ],
+      "row": 1261,
+      "serial": 1255,
+      "keyword": "lens case",
+      "direction_key": "lens case | camera lens case",
+      "values": [
+        1255,
+        "lens case | camera lens case",
+        "lens case",
+        "相机镜头收纳包",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"2444\"; search_result_top3_pages_new_product_3m_count_share=\"6.25\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.25，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Camera Lens Bags & Cases；node_id=3346101；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：lens filter case / filter case / lens filter pouch；另3个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        10
+      ],
+      "row": 1262,
+      "serial": 1256,
+      "keyword": "canon g7x mark iii case",
+      "direction_key": "canon g7x mark iii case | camera mixed accessories",
+      "values": [
+        1256,
+        "canon g7x mark iii case | camera mixed accessories",
+        "canon g7x mark iii case",
+        "相机混合配件（具体形态待核实）",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"78432\"; search_result_top3_pages_new_product_3m_count_share=\"6.82\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.82，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Camera Cases；node_id=3345931；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：dji action 4 accessories / dji osmo action 4 accessories / xtra muse camera accessories；另50个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        11
+      ],
+      "row": 1263,
+      "serial": 1257,
+      "keyword": "binocular tripod adapter",
+      "direction_key": "binocular tripod adapter | camera mounting accessories",
+      "values": [
+        1257,
+        "binocular tripod adapter | camera mounting accessories",
+        "binocular tripod adapter",
+        "相机安装附件",
+        "2026-10-29 12:01:27",
+        "2026-10-29 12:01:27",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"9105\"; search_result_top3_pages_new_product_3m_count_share=\"1.43\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.43，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:01:27+08:00；path=Camera & Photo Accessories > Binocular Accessories；node_id=3345801；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:01:27+08:00；合并同义词：canon ad-e1 multi-function shoe adapter / tripod weight / tripod accessories attachments；另6个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        12
+      ],
+      "row": 1264,
+      "serial": 1258,
+      "keyword": "cold shoe mount",
+      "direction_key": "cold shoe mount | camera shoe cover and mount",
+      "values": [
+        1258,
+        "cold shoe mount | camera shoe cover and mount",
+        "cold shoe mount",
+        "相机热靴盖及安装座",
+        "2026-10-29 12:01:27",
+        "2026-10-29 12:01:27",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"14411\"; search_result_top3_pages_new_product_3m_count_share=\"2.20\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=2.20，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:01:27+08:00；path=Camera & Photo Accessories > Camera Flash Accessories > Camera Flash Shoe Mounts；node_id=3346451；page=1；pages=[1, 2]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:01:27+08:00；合并同义词：canon hot shoe cover / hot shoe cover fujifilm / hot shoe cover；另13个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        13
+      ],
+      "row": 1265,
+      "serial": 1259,
+      "keyword": "camera strap",
+      "direction_key": "camera strap | camera strap",
+      "values": [
+        1259,
+        "camera strap | camera strap",
+        "camera strap",
+        "相机背带",
+        "2026-10-29 12:03:30",
+        "2026-10-29 12:03:30",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"116241\"; search_result_top3_pages_new_product_3m_count_share=\"5.19\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.19，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:03:30+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Binocular, Camera & Camcorder Straps；node_id=3345831；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:03:30+08:00；合并同义词：camera wrist strap / peak design camera strap / camera strap neck；另22个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        14
+      ],
+      "row": 1266,
+      "serial": 1260,
+      "keyword": "360 car camera",
+      "direction_key": "360 car camera | car camera",
+      "values": [
+        1260,
+        "360 car camera | car camera",
+        "360 car camera",
+        "车载相机",
+        "2026-10-29 12:07:55",
+        "2026-10-29 12:07:55",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"6742\"; search_result_top3_pages_new_product_3m_count_share=\"17.89\"; 状态=REVIEW",
+        "待复核",
+        "车载相机的用途、供电及无线属性未明确，安装安全及所需产品文件未确认；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:07:55+08:00；path=Camera & Photo Accessories > Action Camera Accessories；node_id=75364150011；page=2；pages=[2]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:07:55+08:00；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        15
+      ],
+      "row": 1267,
+      "serial": 1261,
+      "keyword": "car window projector",
+      "direction_key": "car window projector | car window projector",
+      "values": [
+        1261,
+        "car window projector | car window projector",
+        "car window projector",
+        "车窗投影设备",
+        "2026-10-29 12:01:27",
+        "2026-10-29 12:01:27",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"15345\"; search_result_top3_pages_new_product_3m_count_share=\"29.00\"; 状态=REVIEW",
+        "待复核",
+        "车窗投影设备的供电、无线属性和实际全年用途未确认；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:01:27+08:00；path=Camera & Photo Accessories > Slide Projectors；node_id=525464；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:01:27+08:00；合并同义词：holiday car window projector；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        16
+      ],
+      "row": 1268,
+      "serial": 1262,
+      "keyword": "chaise",
+      "direction_key": "chaise | chaise",
+      "values": [
+        1262,
+        "chaise | chaise",
+        "chaise",
+        "躺椅",
+        "2026-10-29 12:30:46",
+        "2026-10-29 12:30:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"31743\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:30:46+08:00；path=Furniture > Living Room Furniture > Chaise Lounges；node_id=3733601；page=2；pages=[2]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:30:46+08:00；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        17
+      ],
+      "row": 1269,
+      "serial": 1263,
+      "keyword": "collapsible stool with cushion",
+      "direction_key": "collapsible stool with cushion | collapsible stool with cushion",
+      "values": [
+        1263,
+        "collapsible stool with cushion | collapsible stool with cushion",
+        "collapsible stool with cushion",
+        "带坐垫折叠凳",
+        "2026-10-29 12:30:46",
+        "2026-10-29 12:30:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"6312\"; search_result_top3_pages_new_product_3m_count_share=\"17.00\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:30:46+08:00；path=Furniture > Game & Recreation Room Furniture > Folding Stools；node_id=681149011；page=3；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:30:46+08:00；合并同义词：folding step stool / collapsible stool / foldable step stool；另18个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        18
+      ],
+      "row": 1270,
+      "serial": 1264,
+      "keyword": "dining chairs",
+      "direction_key": "dining chairs | dining chair",
+      "values": [
+        1264,
+        "dining chairs | dining chair",
+        "dining chairs",
+        "餐椅",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"211012\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Furniture > Game & Recreation Room Furniture > Folding Chairs；node_id=3734151；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：dining chair / kitchen chairs / upholstered dining chairs；另5个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        19
+      ],
+      "row": 1271,
+      "serial": 1265,
+      "keyword": "makeup chair",
+      "direction_key": "makeup chair | director chair",
+      "values": [
+        1265,
+        "makeup chair | director chair",
+        "makeup chair",
+        "导演椅",
+        "2026-10-29 12:27:32",
+        "2026-10-29 12:27:32",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"36210\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:27:32+08:00；path=Furniture > Accent Furniture > Ottomans；node_id=3254639011；page=3；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:27:32+08:00；合并同义词：directors chair / directors chairs foldable / director chair；另34个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        20
+      ],
+      "row": 1272,
+      "serial": 1266,
+      "keyword": "brottar display cabinet with glass doors, 4-tier curio cabinet",
+      "direction_key": "brottar display cabinet with glass doors, 4-tier curio cabinet | display cabinet",
+      "values": [
+        1266,
+        "brottar display cabinet with glass doors, 4-tier curio cabinet | display cabinet",
+        "brottar display cabinet with glass doors, 4-tier curio cabinet",
+        "玻璃展示柜",
+        "2026-10-29 12:30:46",
+        "2026-10-29 12:30:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"8015\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=REVIEW",
+        "待复核",
+        "数值通过词含brottar名称和具体商品描述，品牌/型号或通用形态尚未确认；该词指标不得改称整个展示柜市场指标；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:30:46+08:00；path=Furniture > Accent Furniture > Glass Display Cabinets；node_id=3733841；page=3；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:30:46+08:00；合并同义词：display cabinet / glass display cabinet / curio cabinet；另8个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        21
+      ],
+      "row": 1273,
+      "serial": 1267,
+      "keyword": "ebikes",
+      "direction_key": "ebikes | electric bicycle",
+      "values": [
+        1267,
+        "ebikes | electric bicycle",
+        "ebikes",
+        "电动自行车",
+        "2026-10-29 12:16:31",
+        "2026-10-29 12:16:31",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"124536\"; search_result_top3_pages_new_product_3m_count_share=\"17.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "电动自行车的电池、运输和安全文件未确认，按复杂形态默认排除；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:16:31+08:00；path=Sports Apparel & Equipment > Cycling Equipment > Cycling Electronics；node_id=5393951011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:16:31+08:00；合并同义词：ebike / adult electric bicycles / ebike conversion kit；另30个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        22
+      ],
+      "row": 1274,
+      "serial": 1268,
+      "keyword": "e bike conversion kit",
+      "direction_key": "e bike conversion kit | electric bike conversion kit",
+      "values": [
+        1268,
+        "e bike conversion kit | electric bike conversion kit",
+        "e bike conversion kit",
+        "电动自行车改装套件",
+        "2026-10-29 12:16:31",
+        "2026-10-29 12:16:31",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"21446\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "电动自行车改装组件的电池、运输及安全文件未确认，按复杂形态默认排除；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:16:31+08:00；path=Sports Apparel & Equipment > Cycling Equipment > Cycling Electronics；node_id=5393951011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:16:31+08:00；合并同义词：conversion kit for bike / bike motor kit / e bike kit；另6个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        23
+      ],
+      "row": 1275,
+      "serial": 1269,
+      "keyword": "electric golf cart",
+      "direction_key": "electric golf cart | electric golf cart",
+      "values": [
+        1269,
+        "electric golf cart | electric golf cart",
+        "electric golf cart",
+        "电动高尔夫球车",
+        "2026-10-29 12:30:46",
+        "2026-10-29 12:30:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"20551\"; search_result_top3_pages_new_product_3m_count_share=\"27.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "电动车辆的电池、运输和安全文件未确认，按复杂形态默认排除；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:30:46+08:00；path=Sports Apparel & Equipment > Golf Equipment > Golf Cart Accessories；node_id=3410871；page=3；pages=[3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:30:46+08:00；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        24
+      ],
+      "row": 1276,
+      "serial": 1270,
+      "keyword": "expandable dining table",
+      "direction_key": "expandable dining table | expandable dining table",
+      "values": [
+        1270,
+        "expandable dining table | expandable dining table",
+        "expandable dining table",
+        "可扩展餐桌",
+        "2026-10-29 12:30:46",
+        "2026-10-29 12:30:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"37400\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:30:46+08:00；path=Furniture > Kitchen Furniture > Kitchen & Dining Room Sets；node_id=8566630011；page=3；pages=[2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:30:46+08:00；合并同义词：extendable dining tables；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        25
+      ],
+      "row": 1277,
+      "serial": 1271,
+      "keyword": "fanny packs for women",
+      "direction_key": "fanny packs for women | fanny pack",
+      "values": [
+        1271,
+        "fanny packs for women | fanny pack",
+        "fanny packs for women",
+        "腰包",
+        "2026-10-29 12:21:50",
+        "2026-10-29 12:21:50",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"200998\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:21:50+08:00；path=Sports Apparel & Equipment > Running Equipment > Running Waist Packs；node_id=672097011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:21:50+08:00；合并同义词：clear fanny pack / clear fanny pack stadium approved / fanny pack；另21个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        26
+      ],
+      "row": 1278,
+      "serial": 1272,
+      "keyword": "folding chair",
+      "direction_key": "folding chair | folding chair",
+      "values": [
+        1272,
+        "folding chair | folding chair",
+        "folding chair",
+        "折叠椅",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"119486\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Furniture > Game & Recreation Room Furniture > Folding Chairs；node_id=3734151；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：tall folding chair / small folding chair / folding chairs；另28个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        27
+      ],
+      "row": 1279,
+      "serial": 1273,
+      "keyword": "garment bags for travel",
+      "direction_key": "garment bags for travel | garment bag",
+      "values": [
+        1273,
+        "garment bags for travel | garment bag",
+        "garment bags for travel",
+        "衣物旅行防尘袋",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"153601\"; search_result_top3_pages_new_product_3m_count_share=\"5.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Luggage & Travel Gear > Luggage > Garment Bags；node_id=15743271；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：garment bag / garment bags for hanging clothes / suit bag；另22个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        28
+      ],
+      "row": 1280,
+      "serial": 1274,
+      "keyword": "clear bag",
+      "direction_key": "clear bag | general bag",
+      "values": [
+        1274,
+        "clear bag | general bag",
+        "clear bag",
+        "包袋（子形态待核实）",
+        "2026-10-29 12:01:27",
+        "2026-10-29 12:01:27",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"200461\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:01:27+08:00；path=Luggage & Travel Gear > Messenger Bags；node_id=15743231；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:01:27+08:00；合并同义词：clear bags for women / leather bag / coraline bag；另101个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        29
+      ],
+      "row": 1281,
+      "serial": 1275,
+      "keyword": "glasses case",
+      "direction_key": "glasses case | general case and pouch",
+      "values": [
+        1275,
+        "glasses case | general case and pouch",
+        "glasses case",
+        "收纳盒包（子形态待核实）",
+        "2026-10-29 12:21:50",
+        "2026-10-29 12:21:50",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"161028\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:21:50+08:00；path=Furniture > Accent Furniture > Glass Display Cabinets；node_id=3733841；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:21:50+08:00；合并同义词：range finder pouch / xtra muse case / hard case with wheels；另40个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        30
+      ],
+      "row": 1282,
+      "serial": 1276,
+      "keyword": "chair",
+      "direction_key": "chair | general chair",
+      "values": [
+        1276,
+        "chair | general chair",
+        "chair",
+        "椅子（子形态待核实）",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"215102\"; search_result_top3_pages_new_product_3m_count_share=\"5.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Furniture > Game & Recreation Room Furniture > Folding Chairs；node_id=3734151；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：massage chair full body / bedroom chair / sillas de comedor；另76个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        31
+      ],
+      "row": 1283,
+      "serial": 1277,
+      "keyword": "stool",
+      "direction_key": "stool | general stool",
+      "values": [
+        1277,
+        "stool | general stool",
+        "stool",
+        "凳子（子形态待核实）",
+        "2026-10-29 12:21:50",
+        "2026-10-29 12:21:50",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"104040\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:21:50+08:00；path=Furniture > Game & Recreation Room Furniture > Folding Stools；node_id=681149011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:21:50+08:00；合并同义词：bathroom stool / portable stool / camping stool；另12个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        32
+      ],
+      "row": 1284,
+      "serial": 1278,
+      "keyword": "shelves",
+      "direction_key": "shelves | general storage shelf",
+      "values": [
+        1278,
+        "shelves | general storage shelf",
+        "shelves",
+        "储物置物架（子形态待核实）",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"422144\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Furniture > Home Office Furniture > Bookcases；node_id=10824421；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：floating shelves bathroom / bathroom wall shelf / floating shelves for bathroom；另65个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        33
+      ],
+      "row": 1285,
+      "serial": 1279,
+      "keyword": "wrist straps",
+      "direction_key": "wrist straps | general strap",
+      "values": [
+        1279,
+        "wrist straps | general strap",
+        "wrist straps",
+        "带条（用途待核实）",
+        "2026-10-29 12:03:30",
+        "2026-10-29 12:03:30",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"36013\"; search_result_top3_pages_new_product_3m_count_share=\"5.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:03:30+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Binocular, Camera & Camcorder Straps；node_id=3345831；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:03:30+08:00；合并同义词：wrist strap / camera charm strap / camera hand strap；另4个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        34
+      ],
+      "row": 1286,
+      "serial": 1280,
+      "keyword": "bar table",
+      "direction_key": "bar table | general table",
+      "values": [
+        1280,
+        "bar table | general table",
+        "bar table",
+        "桌子（子形态待核实）",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"101010\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Furniture > Kitchen Furniture > Kitchen & Dining Room Sets；node_id=8566630011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：table games / the board game touch screen table / kids table；另47个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        35
+      ],
+      "row": 1287,
+      "serial": 1281,
+      "keyword": "watch",
+      "direction_key": "watch | general watch and timer",
+      "values": [
+        1281,
+        "watch | general watch and timer",
+        "watch",
+        "手表及计时器（子形态待核实）",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"290244\"; search_result_top3_pages_new_product_3m_count_share=\"9.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=9.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Sports Apparel & Equipment > Running Equipment > Activity & Fitness Trackers；node_id=5393958011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：coros watch / gym timer / gymboss interval timer；另32个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        36
+      ],
+      "row": 1288,
+      "serial": 1282,
+      "keyword": "gopro accessories",
+      "direction_key": "gopro accessories | gopro camera accessories",
+      "values": [
+        1282,
+        "gopro accessories | gopro camera accessories",
+        "gopro accessories",
+        "GoPro相机配件",
+        "2026-10-29 12:01:27",
+        "2026-10-29 12:01:27",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"28860\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:01:27+08:00；path=Camera & Photo Accessories > Action Camera Accessories；node_id=75364150011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:01:27+08:00；合并同义词：go pro hero 13 accessories / gopro max 2 accessories / gopro 12 accessories；另16个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        37
+      ],
+      "row": 1289,
+      "serial": 1283,
+      "keyword": "handball",
+      "direction_key": "handball | handball",
+      "values": [
+        1283,
+        "handball | handball",
+        "handball",
+        "手球",
+        "2026-10-29 12:16:31",
+        "2026-10-29 12:16:31",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"9991\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=2.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:16:31+08:00；path=Sports Apparel & Equipment > Team Handball Equipment > Team Handball Balls；node_id=105753432011；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:16:31+08:00；合并同义词：handball ball / handballs；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        38
+      ],
+      "row": 1290,
+      "serial": 1284,
+      "keyword": "heart rate monitor",
+      "direction_key": "heart rate monitor | heart rate monitor",
+      "values": [
+        1284,
+        "heart rate monitor | heart rate monitor",
+        "heart rate monitor",
+        "心率监测设备",
+        "2026-10-29 12:16:31",
+        "2026-10-29 12:16:31",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"111827\"; search_result_top3_pages_new_product_3m_count_share=\"16.05\"; 状态=REVIEW",
+        "待复核",
+        "未明确运动记录或医疗监测用途，带电属性及适用文件未确认；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:16:31+08:00；path=Sports Apparel & Equipment > Running Equipment > Heart Rate Monitors；node_id=3407971；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:16:31+08:00；合并同义词：heart rate monitor chest strap / coros heart rate monitor / garmin heart rate monitor；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        39
+      ],
+      "row": 1291,
+      "serial": 1285,
+      "keyword": "water bladder",
+      "direction_key": "water bladder | hydration bladder",
+      "values": [
+        1285,
+        "water bladder | hydration bladder",
+        "water bladder",
+        "饮水背包水袋",
+        "2026-10-29 12:16:31",
+        "2026-10-29 12:16:31",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"72463\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:16:31+08:00；path=Sports Apparel & Equipment > Running Equipment > Hydration Packs；node_id=3400551；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:16:31+08:00；合并同义词：hydration bladder / camelbak water bladder / camelbak bite valve replacement；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        40
+      ],
+      "row": 1292,
+      "serial": 1286,
+      "keyword": "inflatable couch",
+      "direction_key": "inflatable couch | inflatable couch",
+      "values": [
+        1286,
+        "inflatable couch | inflatable couch",
+        "inflatable couch",
+        "充气沙发",
+        "2026-10-29 12:30:46",
+        "2026-10-29 12:30:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"108461\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "规则筛选达标，待复核；月搜索量>1000且同一关键词前三页近3个月新品数占比>15%；指标只属于所列原关键词；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:30:46+08:00；path=Furniture > Living Room Furniture > Sofas & Couches；node_id=3733551；page=2；pages=[2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:30:46+08:00；合并同义词：blow up couch；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        41
+      ],
+      "row": 1293,
+      "serial": 1287,
+      "keyword": "blanket ladder",
+      "direction_key": "blanket ladder | ladder shelf",
+      "values": [
+        1287,
+        "blanket ladder | ladder shelf",
+        "blanket ladder",
+        "梯形置物架",
+        "2026-10-29 12:19:07",
+        "2026-10-29 12:19:07",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"171666\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=2.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:19:07+08:00；path=Furniture > Accent Furniture > Ladder Shelves；node_id=3733741；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:19:07+08:00；合并同义词：ladder shelf / ladder bookshelf / blanket ladders for the living room；另25个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        42
+      ],
+      "row": 1294,
+      "serial": 1288,
+      "keyword": "laptop bag for men",
+      "direction_key": "laptop bag for men | laptop bag",
+      "values": [
+        1288,
+        "laptop bag for men | laptop bag",
+        "laptop bag for men",
+        "笔记本电脑包",
+        "2026-10-29 12:05:38",
+        "2026-10-29 12:05:38",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"43582\"; search_result_top3_pages_new_product_3m_count_share=\"4.76\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.76，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:05:38+08:00；path=Luggage & Travel Gear > Briefcases；node_id=2204831011；page=1；pages=[1, 2]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:05:38+08:00；合并同义词：rolling laptop bag / leather laptop bag / rolling laptop bag women；另1个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        43
+      ],
+      "row": 1295,
+      "serial": 1289,
+      "keyword": "magnetic bottle bag",
+      "direction_key": "magnetic bottle bag | magnetic gym bottle bag",
+      "values": [
+        1289,
+        "magnetic bottle bag | magnetic gym bottle bag",
+        "magnetic bottle bag",
+        "磁吸健身水瓶包",
+        "2026-10-29 12:12:33",
+        "2026-10-29 12:12:33",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"94\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=94，不严格大于1000；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:12:33+08:00；path=Luggage & Travel Gear > Gym Bags > Gym Tote Bags；node_id=2404176011；page=3；pages=[3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:12:33+08:00；合并同义词：magnetic bottle bag for gym / magrack magnetic gym gear bag；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        44
+      ],
+      "row": 1296,
+      "serial": 1290,
+      "keyword": "kardiamobile ekg monitor",
+      "direction_key": "kardiamobile ekg monitor | medical monitor",
+      "values": [
+        1290,
+        "kardiamobile ekg monitor | medical monitor",
+        "kardiamobile ekg monitor",
+        "医疗监测设备",
+        "2026-10-29 12:16:31",
+        "2026-10-29 12:16:31",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"109704\"; search_result_top3_pages_new_product_3m_count_share=\"1.14\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "医疗监测设备及相关分类/文件未确认，按复杂形态默认排除；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:16:31+08:00；path=Sports Apparel & Equipment > Running Equipment > Heart Rate Monitors；node_id=3407971；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:16:31+08:00；合并同义词：kardia / kardia mobile heart monitor / heart monitor；另3个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        45
+      ],
+      "row": 1297,
+      "serial": 1291,
+      "keyword": "office chair",
+      "direction_key": "office chair | office and gaming chair",
+      "values": [
+        1291,
+        "office chair | office and gaming chair",
+        "office chair",
+        "办公及游戏椅",
+        "2026-10-29 12:21:50",
+        "2026-10-29 12:21:50",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"1234216\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:21:50+08:00；path=Furniture > Game & Recreation Room Furniture > Video Game Chairs；node_id=668180011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:21:50+08:00；合并同义词：gaming chair / computer chair / ergonomic office chair；另24个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        46
+      ],
+      "row": 1298,
+      "serial": 1292,
+      "keyword": "custom pillow",
+      "direction_key": "custom pillow | personalized products",
+      "values": [
+        1292,
+        "custom pillow | personalized products",
+        "custom pillow",
+        "私人定制产品",
+        "2026-10-29 12:12:33",
+        "2026-10-29 12:12:33",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"60403\"; search_result_top3_pages_new_product_3m_count_share=\"19.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "私人定制产品硬性禁用；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:12:33+08:00；path=Bedding > Decorative Pillows, Inserts & Covers > Throw Pillows；node_id=3732321；page=2；pages=[2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:12:33+08:00；合并同义词：custom body pillow；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        47
+      ],
+      "row": 1299,
+      "serial": 1293,
+      "keyword": "ollin phone scope adapter",
+      "direction_key": "ollin phone scope adapter | phone accessories",
+      "values": [
+        1293,
+        "ollin phone scope adapter | phone accessories",
+        "ollin phone scope adapter",
+        "手机及手机配件",
+        "2026-10-29 12:01:27",
+        "2026-10-29 12:01:27",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"10752\"; search_result_top3_pages_new_product_3m_count_share=\"17.78\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "手机及全部相关配件硬性禁用；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:01:27+08:00；path=Camera & Photo Accessories > Binocular Accessories；node_id=3345801；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:01:27+08:00；合并同义词：phone mount for tripod / camera phone mount / 1/4 20 phone mount；另11个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        48
+      ],
+      "row": 1300,
+      "serial": 1294,
+      "keyword": "portable tv",
+      "direction_key": "portable tv | portable tv",
+      "values": [
+        1294,
+        "portable tv | portable tv",
+        "portable tv",
+        "便携式电视",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"158987\"; search_result_top3_pages_new_product_3m_count_share=\"17.00\"; 状态=REVIEW",
+        "待复核",
+        "便携电视的电池、无线属性及所需运输/产品文件未确认；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Furniture > Game & Recreation Room Furniture > TV Trays；node_id=8516652011；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        49
+      ],
+      "row": 1301,
+      "serial": 1295,
+      "keyword": "pregnancy seat belt",
+      "direction_key": "pregnancy seat belt | pregnancy seat belt",
+      "values": [
+        1295,
+        "pregnancy seat belt | pregnancy seat belt",
+        "pregnancy seat belt",
+        "孕期汽车安全带调整装置",
+        "2026-10-29 12:30:46",
+        "2026-10-29 12:30:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"25746\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=REVIEW",
+        "待复核",
+        "孕期乘员约束装置用途，未确认实际结构、适配及安全测试文件；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:30:46+08:00；path=Sports Apparel & Equipment > Golf Equipment > Golf Cart Accessories；node_id=3410871；page=2；pages=[2]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:30:46+08:00；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        50
+      ],
+      "row": 1302,
+      "serial": 1296,
+      "keyword": "reflective stickers",
+      "direction_key": "reflective stickers | reflective accessory",
+      "values": [
+        1296,
+        "reflective stickers | reflective accessory",
+        "reflective stickers",
+        "反光配件",
+        "2026-10-29 12:27:32",
+        "2026-10-29 12:27:32",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"28309\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:27:32+08:00；path=Sports Apparel & Equipment > Running Equipment > Reflective Gear；node_id=3395071；page=2；pages=[2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:27:32+08:00；合并同义词：bike reflectors / reflectors；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        51
+      ],
+      "row": 1303,
+      "serial": 1297,
+      "keyword": "rower",
+      "direction_key": "rower | rower",
+      "values": [
+        1297,
+        "rower | rower",
+        "rower",
+        "划船训练器",
+        "2026-10-29 12:19:07",
+        "2026-10-29 12:19:07",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"17659\"; search_result_top3_pages_new_product_3m_count_share=\"20.75\"; 状态=REVIEW",
+        "待复核",
+        "同词来源为Rowing & Crew Equipment，未确认指室内训练器还是水上划船设备；结构及带电属性不明；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:19:07+08:00；path=Sports Apparel & Equipment > Boating & Sailing > Rowing & Crew Equipment；node_id=2342466011；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:19:07+08:00；合并同义词：concept 2 rower accessories；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        52
+      ],
+      "row": 1304,
+      "serial": 1298,
+      "keyword": "boat paddle",
+      "direction_key": "boat paddle | rowing oars",
+      "values": [
+        1298,
+        "boat paddle | rowing oars",
+        "boat paddle",
+        "船桨",
+        "2026-10-29 12:19:07",
+        "2026-10-29 12:19:07",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"3681\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:19:07+08:00；path=Sports Apparel & Equipment > Boating & Sailing > Rowing & Crew Equipment；node_id=2342466011；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:19:07+08:00；合并同义词：boat oars / oar locks / oars；另7个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        53
+      ],
+      "row": 1305,
+      "serial": 1299,
+      "keyword": "running belt",
+      "direction_key": "running belt | running belt",
+      "values": [
+        1299,
+        "running belt | running belt",
+        "running belt",
+        "跑步腰包",
+        "2026-10-29 12:21:50",
+        "2026-10-29 12:21:50",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"206226\"; search_result_top3_pages_new_product_3m_count_share=\"5.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:21:50+08:00；path=Sports Apparel & Equipment > Running Equipment > Running Waist Packs；node_id=672097011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:21:50+08:00；合并同义词：running belts for women / hydration belt / bib belt；另6个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        54
+      ],
+      "row": 1306,
+      "serial": 1300,
+      "keyword": "headlamp",
+      "direction_key": "headlamp | running light and headlamp",
+      "values": [
+        1300,
+        "headlamp | running light and headlamp",
+        "headlamp",
+        "跑步灯及头灯",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"333128\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Sports Apparel & Equipment > Running Equipment > Camping Headlamps；node_id=3401361；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：running lights for runners / running light / head lamp；另24个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        55
+      ],
+      "row": 1307,
+      "serial": 1301,
+      "keyword": "saucer chair",
+      "direction_key": "saucer chair | saucer chair",
+      "values": [
+        1301,
+        "saucer chair | saucer chair",
+        "saucer chair",
+        "碟形椅",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"37415\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Furniture > Game & Recreation Room Furniture > Folding Chairs；node_id=3734151；page=1；pages=[1, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：saucer chairs for adults；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        56
+      ],
+      "row": 1308,
+      "serial": 1302,
+      "keyword": "golf cart heater",
+      "direction_key": "golf cart heater | seasonal products",
+      "values": [
+        1302,
+        "golf cart heater | seasonal products",
+        "golf cart heater",
+        "季节节日年份产品",
+        "2026-10-29 12:19:07",
+        "2026-10-29 12:19:07",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"56561\"; search_result_top3_pages_new_product_3m_count_share=\"29.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "明显季节/节日/年份方向排除；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:19:07+08:00；path=Sports Apparel & Equipment > Golf Equipment > Golf Cart Accessories；node_id=3410871；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:19:07+08:00；合并同义词：halloween plush / halloween plushies / christmas throw pillows；另22个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        57
+      ],
+      "row": 1309,
+      "serial": 1303,
+      "keyword": "seat belt extender",
+      "direction_key": "seat belt extender | seat belt extender",
+      "values": [
+        1303,
+        "seat belt extender | seat belt extender",
+        "seat belt extender",
+        "汽车安全带延长器",
+        "2026-10-29 12:19:07",
+        "2026-10-29 12:19:07",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"97626\"; search_result_top3_pages_new_product_3m_count_share=\"21.00\"; 状态=REVIEW",
+        "待复核",
+        "车辆乘员约束系统用途，未确认适配结构、测试和安全文件；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:19:07+08:00；path=Sports Apparel & Equipment > Golf Equipment > Golf Cart Accessories；node_id=3410871；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:19:07+08:00；合并同义词：seatbelt extender / seat belt extenders for cars；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        58
+      ],
+      "row": 1310,
+      "serial": 1304,
+      "keyword": "slumberpod",
+      "direction_key": "slumberpod | sleep and privacy tent",
+      "values": [
+        1304,
+        "slumberpod | sleep and privacy tent",
+        "slumberpod",
+        "睡眠隐私帐篷（用途待核实）",
+        "2026-10-29 12:03:30",
+        "2026-10-29 12:03:30",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"77992\"; search_result_top3_pages_new_product_3m_count_share=\"7.95\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=7.95，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:03:30+08:00；path=Bedding > Bed Canopies & Drapes；node_id=3732201；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:03:30+08:00；合并同义词：crib tent / sleep pod / tent for kids indoor；另10个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        59
+      ],
+      "row": 1311,
+      "serial": 1305,
+      "keyword": "smart watch",
+      "direction_key": "smart watch | smartwatch",
+      "values": [
+        1305,
+        "smart watch | smartwatch",
+        "smart watch",
+        "智能手表及配件",
+        "2026-10-29 12:24:46",
+        "2026-10-29 12:24:46",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"576685\"; search_result_top3_pages_new_product_3m_count_share=\"28.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "智能手表及配件硬性禁用；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:24:46+08:00；path=Sports Apparel & Equipment > Running Equipment > Activity & Fitness Trackers；node_id=5393958011；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:24:46+08:00；合并同义词：garmin watch / garmin forerunner / coros pace 4；另8个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        60
+      ],
+      "row": 1312,
+      "serial": 1306,
+      "keyword": "garmin bike computer",
+      "direction_key": "garmin bike computer | sports electronics",
+      "values": [
+        1306,
+        "garmin bike computer | sports electronics",
+        "garmin bike computer",
+        "运动电子部件（形态待核实）",
+        "2026-10-29 12:16:31",
+        "2026-10-29 12:16:31",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"27419\"; search_result_top3_pages_new_product_3m_count_share=\"9.59\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=9.59，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:16:31+08:00；path=Sports Apparel & Equipment > Cycling Equipment > Cycling Electronics；node_id=5393951011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:16:31+08:00；合并同义词：garmin chronograph / cadence sensor / lcd display；另5个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        61
+      ],
+      "row": 1313,
+      "serial": 1307,
+      "keyword": "step stool",
+      "direction_key": "step stool | step stool",
+      "values": [
+        1307,
+        "step stool | step stool",
+        "step stool",
+        "脚踏梯凳",
+        "2026-10-29 12:21:50",
+        "2026-10-29 12:21:50",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"312827\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:21:50+08:00；path=Furniture > Game & Recreation Room Furniture > Folding Stools；node_id=681149011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:21:50+08:00；合并同义词：step stool foldable / step stools for adults / kitchen step stool；另6个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        62
+      ],
+      "row": 1314,
+      "serial": 1308,
+      "keyword": "stopwatch",
+      "direction_key": "stopwatch | stopwatch",
+      "values": [
+        1308,
+        "stopwatch | stopwatch",
+        "stopwatch",
+        "秒表",
+        "2026-10-29 12:21:50",
+        "2026-10-29 12:21:50",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"96105\"; search_result_top3_pages_new_product_3m_count_share=\"1.56\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.56，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:21:50+08:00；path=Sports Apparel & Equipment > Running Equipment > Stopwatches；node_id=698866011；page=1；pages=[1, 2, 3]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:21:50+08:00；合并同义词：shot timer / stop watch / stop watches for sports；另18个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        63
+      ],
+      "row": 1315,
+      "serial": 1309,
+      "keyword": "telescope eyepiece",
+      "direction_key": "telescope eyepiece | telescope accessories",
+      "values": [
+        1309,
+        "telescope eyepiece | telescope accessories",
+        "telescope eyepiece",
+        "望远镜配件",
+        "2026-10-29 12:03:30",
+        "2026-10-29 12:03:30",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"1002\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:03:30+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Telescope Cases；node_id=3346091；page=1；pages=[1]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:03:30+08:00；合并同义词：spotting scope case / case barlow / telescope cover；另4个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        64
+      ],
+      "row": 1316,
+      "serial": 1310,
+      "keyword": "tripod bag",
+      "direction_key": "tripod bag | tripod case",
+      "values": [
+        1310,
+        "tripod bag | tripod case",
+        "tripod bag",
+        "三脚架收纳包",
+        "2026-10-29 12:03:30",
+        "2026-10-29 12:03:30",
+        "direction-selection V5.0 / automation 5-20",
+        "monthly_search_volume=\"8054\"; search_result_top3_pages_new_product_3m_count_share=\"6.85\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.85，不严格大于15%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-29T12:03:30+08:00；path=Camera & Photo Accessories > Camera Bags & Cases > Tripod & Monopod Cases；node_id=3346131；page=1；pages=[1, 2]；source_time_basis=本轮工具时钟记录的请求发起时间；不是Sorftime市场数据统一时点；request_started_at=2026-10-29T12:03:30+08:00；合并同义词：tripod case / tripod carrying case / tripod bags and cases；另1个；完整别名及各词原指标见本轮标准记录；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    }
+  ],
+  "status": "preview_only",
+  "database_written": false,
+  "authorization": "当前自动任务明确授权导入本轮全部实际查询方向；内部预览后执行，不要求再次批准"
+}

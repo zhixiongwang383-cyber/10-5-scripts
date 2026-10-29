@@ -1,0 +1,365 @@
+{
+  "run_time": "2026-10-28T01:59:05+08:00",
+  "timezone": "Asia/Shanghai",
+  "rules_version": "5.0",
+  "source": "Sorftime US category_tree + category_keywords pages 1-3",
+  "hard_gates": {
+    "monthly_search_volume": ">1000",
+    "search_result_top3_pages_new_product_3m_count_share": ">15%"
+  },
+  "paused_fields": "new product sales share, P1, same-form, rating competition, trend = not_run",
+  "target": 40,
+  "found_numeric_pass": 18,
+  "eligible_for_count": 11,
+  "pending_verification": 7,
+  "history_or_exclusion_skipped": 30,
+  "imported_new": 18,
+  "database_written": true,
+  "records": [
+    {
+      "keyword": "poke art kits",
+      "key": "poke art kits | adult fabric poke art kit",
+      "msv": 19598,
+      "newshare": 38.0,
+      "node": "12890801",
+      "page": 1,
+      "eligible": true,
+      "risk": "craft-kit form; P1/price/trend checks not_run",
+      "key_norm": "poke art kits | adult fabric poke art kit",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "kinusaiga foam",
+      "key": "kinusaiga foam | kinusaiga foam craft material",
+      "msv": 20490,
+      "newshare": 19.7,
+      "node": "12896881",
+      "page": 2,
+      "eligible": true,
+      "risk": "distinct material form from historical kinusaiga patterns; relation to be reviewed",
+      "key_norm": "kinusaiga foam | kinusaiga foam craft material",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "headliner fabric",
+      "key": "headliner fabric | automotive headliner fabric",
+      "msv": 63380,
+      "newshare": 15.69,
+      "node": "12899121",
+      "page": 2,
+      "eligible": true,
+      "risk": "automotive upholstery material; fit/material review needed",
+      "key_norm": "headliner fabric | automotive headliner fabric",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "bead roller",
+      "key": "bead roller | automotive bead roller tool",
+      "msv": 12048,
+      "newshare": 18.0,
+      "node": "23696078011",
+      "page": 1,
+      "eligible": true,
+      "risk": "automotive body tool; price/P1 checks not_run",
+      "key_norm": "bead roller | automotive bead roller tool",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "an fitting tool",
+      "key": "an fitting tool | AN fitting tool",
+      "msv": 1400,
+      "newshare": 18.0,
+      "node": "15707681",
+      "page": 1,
+      "eligible": true,
+      "risk": "automotive fitting tool; use/specification review needed",
+      "key_norm": "an fitting tool | an fitting tool",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "grommet tool kit",
+      "key": "grommet tool kit | grommet tool kit for fabric",
+      "msv": 150831,
+      "newshare": 19.0,
+      "node": "16409801",
+      "page": 1,
+      "eligible": true,
+      "risk": "tool kit distinct from historical grommets for fabric; material/size review",
+      "key_norm": "grommet tool kit | grommet tool kit for fabric",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "wall protector behind trash can",
+      "key": "wall protector behind trash can | trash-can wall protector",
+      "msv": 1066,
+      "newshare": 15.56,
+      "node": "979128011",
+      "page": 1,
+      "eligible": true,
+      "risk": "specific home hardware form; construction/adhesive review",
+      "key_norm": "wall protector behind trash can | trash-can wall protector",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "magnetic tool mat for mechanics",
+      "key": "magnetic tool mat for mechanics | magnetic mechanic tool mat",
+      "msv": 2381,
+      "newshare": 22.0,
+      "node": "15707811",
+      "page": 3,
+      "eligible": true,
+      "risk": "automotive tool mat; magnet/material review",
+      "key_norm": "magnetic tool mat for mechanics | magnetic mechanic tool mat",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "catio outdoor cat enclosure",
+      "key": "catio outdoor cat enclosure | outdoor cat enclosure",
+      "msv": 119032,
+      "newshare": 24.0,
+      "node": "17592598011",
+      "page": 1,
+      "eligible": true,
+      "risk": "large pet enclosure; fulfillment and product-form review",
+      "key_norm": "catio outdoor cat enclosure | outdoor cat enclosure",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "cat rolling playpen",
+      "key": "cat rolling playpen | rolling cat playpen",
+      "msv": 11313,
+      "newshare": 30.0,
+      "node": "17592598011",
+      "page": 2,
+      "eligible": true,
+      "risk": "pet enclosure form; fulfillment and safety review",
+      "key_norm": "cat rolling playpen | rolling cat playpen",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "push lawn sweeper",
+      "key": "push lawn sweeper | push lawn sweeper",
+      "msv": 98529,
+      "newshare": 25.0,
+      "node": "510094",
+      "page": 1,
+      "eligible": true,
+      "risk": "large outdoor equipment; peak months returned but no trend call; review seasonality/fulfillment",
+      "key_norm": "push lawn sweeper | push lawn sweeper",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "meatball press",
+      "key": "meatball press | manual meatball press",
+      "msv": 4412,
+      "newshare": 56.0,
+      "node": "5298291011",
+      "page": 1,
+      "eligible": false,
+      "risk": "REVIEW — food-contact material and claims require verification",
+      "key_norm": "meatball press | manual meatball press",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "food saver",
+      "key": "food saver | food vacuum sealer",
+      "msv": 100635,
+      "newshare": 29.0,
+      "node": "18066713011",
+      "page": 1,
+      "eligible": false,
+      "risk": "REVIEW — electric/brand/product classification and food-contact compliance",
+      "key_norm": "food saver | food vacuum sealer",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "beeswax bread bag",
+      "key": "beeswax bread bag | beeswax bread storage bag",
+      "msv": 113511,
+      "newshare": 18.0,
+      "node": "21579239011",
+      "page": 1,
+      "eligible": false,
+      "risk": "REVIEW — food-contact wax/material documentation",
+      "key_norm": "beeswax bread bag | beeswax bread storage bag",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "automatic ball launcher for dogs",
+      "key": "automatic ball launcher for dogs | automatic dog ball launcher",
+      "msv": 34207,
+      "newshare": 18.0,
+      "node": "17440055011",
+      "page": 1,
+      "eligible": false,
+      "risk": "REVIEW — battery/electronic pet product; documentation and safety classification",
+      "key_norm": "automatic ball launcher for dogs | automatic dog ball launcher",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "muzzle for small dog",
+      "key": "muzzle for small dog | small dog muzzle",
+      "msv": 38451,
+      "newshare": 17.0,
+      "node": "2975344011",
+      "page": 1,
+      "eligible": false,
+      "risk": "REVIEW — animal safety product; fit and compliance evidence needed",
+      "key_norm": "muzzle for small dog | small dog muzzle",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "floor scrubber machine",
+      "key": "floor scrubber machine | electric floor scrubber",
+      "msv": 26219,
+      "newshare": 20.0,
+      "node": "510118",
+      "page": 1,
+      "eligible": false,
+      "risk": "REVIEW — powered appliance; electrical/safety documentation",
+      "key_norm": "floor scrubber machine | electric floor scrubber",
+      "duplicate": "新增"
+    },
+    {
+      "keyword": "steam press",
+      "key": "steam press | garment steam press",
+      "msv": 13162,
+      "newshare": 16.0,
+      "node": "3737881",
+      "page": 1,
+      "eligible": false,
+      "risk": "REVIEW — powered heating appliance; electrical/heat safety documentation",
+      "key_norm": "steam press | garment steam press",
+      "duplicate": "新增"
+    }
+  ],
+  "skipped_or_excluded": [
+    [
+      "fabric poke wreath diy kit",
+      "历史/明显同义：库内已有 fabric poke wreath diy kit"
+    ],
+    [
+      "coloring blanket for adults",
+      "历史已存在"
+    ],
+    [
+      "coffee stencils latte art",
+      "历史已存在"
+    ],
+    [
+      "gallery rail",
+      "历史已存在"
+    ],
+    [
+      "air blower",
+      "历史已存在"
+    ],
+    [
+      "grease fitting cleaning tool",
+      "历史已存在"
+    ],
+    [
+      "woodworking filler board installation clamp",
+      "历史已存在"
+    ],
+    [
+      "rivet nut kit",
+      "历史已存在"
+    ],
+    [
+      "screw covers",
+      "历史已存在"
+    ],
+    [
+      "car dent puller",
+      "历史/明显同义"
+    ],
+    [
+      "caydo knitting machine",
+      "品牌词/带电设备，跳过"
+    ],
+    [
+      "yarn holder spinner",
+      "历史 yarn holder/yarn spinner 近义"
+    ],
+    [
+      "cat mesh ball for outside",
+      "宠物玩具形态/同质化，未导入"
+    ],
+    [
+      "herding ball for dogs",
+      "宠物玩具同质化，未导入"
+    ],
+    [
+      "poke wreath",
+      "历史 fabric poke wreath 近义"
+    ],
+    [
+      "fabric wreath kit",
+      "历史 wreath/poke wreath 近义"
+    ],
+    [
+      "crochet advent calendar",
+      "明显节日/季节方向"
+    ],
+    [
+      "christmas craft kits",
+      "明显节日方向"
+    ],
+    [
+      "halloween crochet",
+      "明显节日方向"
+    ],
+    [
+      "christmas embroidery kit",
+      "明显节日方向"
+    ],
+    [
+      "green creepy cloth",
+      "明显节日/万圣节方向"
+    ],
+    [
+      "copper wool for rodent control",
+      "灭鼠/复杂合规方向"
+    ],
+    [
+      "fuel caddy",
+      "燃油容器/危险品与运输合规待核实"
+    ],
+    [
+      "fuelsync gas saver device",
+      "品牌/燃油功效设备，合规与真实性待核实"
+    ],
+    [
+      "lock picks",
+      "安防工具用途与合规待核实"
+    ],
+    [
+      "electric oil extractor pump 12v",
+      "带电/车辆液体设备待核实"
+    ],
+    [
+      "magic creeper",
+      "品牌/产品形态待核实"
+    ],
+    [
+      "aprilaire 213 replacement filter",
+      "品牌型号词，跳过"
+    ],
+    [
+      "kindle accessories",
+      "电子设备配件，跳过"
+    ],
+    [
+      "dog face mask",
+      "动物安全/形态不明，合并到 muzzle 待核实"
+    ]
+  ],
+  "explored_scope": "Amazon US category_tree branches across arts/crafts, automotive tools, industrial hardware, home/kitchen, pet supplies, office/sports; category_keywords pages 1-3 on returned leaf nodes.",
+  "write_rows": [
+    861,
+    878
+  ],
+  "database_total_rows": 878,
+  "sha256": "3eb876452b8dce2611652e0eb15f2d9bcbf2232b6110e8dd3b51c656c92c536c"
+}

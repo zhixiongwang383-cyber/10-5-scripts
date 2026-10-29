@@ -6,7 +6,7 @@ This file is local to `profit-selection`. It does not define or change the direc
 
 State Amazon US, the supplied direction/keyword, provider, effective gates/overrides, requested and verified-pass counts, and actual calls against direction/run limits. State whether coverage is complete or `PARTIAL` and the stop reason. Describe results as pre-procurement screening, with procurement review separate.
 
-Show effective exchange, freight, volumetric divisor, commission, and return-reserve assumptions once; identify product-specific overrides in their rows. Optional advertising/other/profit budgets must be explicit, not hidden defaults.
+Show effective exchange, freight, volumetric divisor, commission, and return-reserve assumptions once; identify product-specific overrides in their rows. The exchange rate must be the real-time USD/CNY rate actually used, with its source and query time; if the user supplied the rate, label it `用户指定汇率`. Optional advertising/other/profit budgets must be explicit, not hidden defaults.
 
 ## 产品结果
 

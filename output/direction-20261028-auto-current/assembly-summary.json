@@ -1,0 +1,28 @@
+{
+  "direction_groups": 224,
+  "found": 2,
+  "pending_verification": 4,
+  "numeric_failed": 192,
+  "excluded": 26,
+  "historical_or_unclear_groups_not_imported": 4,
+  "unresolved_duplicate_groups": 1,
+  "standardized_observations": 5299,
+  "unique_returned_keywords": 5048,
+  "source_files": [
+    "root-standard-records.json",
+    "craft-records.json",
+    "industrial-records.json",
+    "industrial-extra-records.json",
+    "musical-standard-records.json",
+    "office-records.json"
+  ],
+  "group_files": [
+    "root-audited-records.json",
+    "craft-groups.json",
+    "industrial-corrected-import-records.json",
+    "industrial-extra-groups.json",
+    "musical-audited-records.json",
+    "office-groups.json"
+  ],
+  "counts_note": "方向计数按语义归并后的具体方向；返回关键词另作独立清单，不将别名当新增方向。"
+}

@@ -1,0 +1,147 @@
+{
+  "run_time_asia_shanghai": "2026-10-27T06:27:59+08:00",
+  "source": "Sorftime US category_keywords pages 1-3 / direction-selection V5.0",
+  "rules_version": "5.0",
+  "numeric_gate_pass": 20,
+  "eligible_for_count": 9,
+  "pending_verification": 11,
+  "failed_or_excluded": 9,
+  "imported": 20,
+  "skipped_existing": 0,
+  "updated": 0,
+  "database_status": "待复核",
+  "written_rows": [
+    {
+      "row": 817,
+      "serial": 811,
+      "key": "wire straightener | automotive wire straightening tool",
+      "date_type": "datetime"
+    },
+    {
+      "row": 818,
+      "serial": 812,
+      "key": "epb emergency release tool | manual electronic parking brake emergency release tool",
+      "date_type": "datetime"
+    },
+    {
+      "row": 819,
+      "serial": 813,
+      "key": "pull behind aerator | tow-behind lawn aerator",
+      "date_type": "datetime"
+    },
+    {
+      "row": 820,
+      "serial": 814,
+      "key": "race ramps | automotive race ramp",
+      "date_type": "datetime"
+    },
+    {
+      "row": 821,
+      "serial": 815,
+      "key": "shed ramp kit | shed access ramp kit",
+      "date_type": "datetime"
+    },
+    {
+      "row": 822,
+      "serial": 816,
+      "key": "car ramps for low cars | low-profile vehicle ramp",
+      "date_type": "datetime"
+    },
+    {
+      "row": 823,
+      "serial": 817,
+      "key": "ratchet pliers | ratcheting self-locking pliers",
+      "date_type": "datetime"
+    },
+    {
+      "row": 824,
+      "serial": 818,
+      "key": "floor suction cup tool for gaps | floor gap suction cup tool",
+      "date_type": "datetime"
+    },
+    {
+      "row": 825,
+      "serial": 819,
+      "key": "glasses repair kit | eyeglass repair kit",
+      "date_type": "datetime"
+    },
+    {
+      "row": 826,
+      "serial": 820,
+      "key": "crockpot lid holder | slow cooker lid holder",
+      "date_type": "datetime"
+    },
+    {
+      "row": 827,
+      "serial": 821,
+      "key": "crank auto tool magnetic pad | automotive magnetic tool pad",
+      "date_type": "datetime"
+    },
+    {
+      "row": 828,
+      "serial": 822,
+      "key": "foam cutter | foam cutting tool",
+      "date_type": "datetime"
+    },
+    {
+      "row": 829,
+      "serial": 823,
+      "key": "ash vacuum | ash vacuum cleaner",
+      "date_type": "datetime"
+    },
+    {
+      "row": 830,
+      "serial": 824,
+      "key": "extractor vacuum | wet extractor vacuum",
+      "date_type": "datetime"
+    },
+    {
+      "row": 831,
+      "serial": 825,
+      "key": "glass slow cooker | glass slow cooker appliance",
+      "date_type": "datetime"
+    },
+    {
+      "row": 832,
+      "serial": 826,
+      "key": "electric steamer | electric food steamer",
+      "date_type": "datetime"
+    },
+    {
+      "row": 833,
+      "serial": 827,
+      "key": "chocolate melting mug | heated chocolate melting mug",
+      "date_type": "datetime"
+    },
+    {
+      "row": 834,
+      "serial": 828,
+      "key": "self heating mug | self-heating mug",
+      "date_type": "datetime"
+    },
+    {
+      "row": 835,
+      "serial": 829,
+      "key": "heated coffee mug rechargeable | rechargeable heated coffee mug",
+      "date_type": "datetime"
+    },
+    {
+      "row": 836,
+      "serial": 830,
+      "key": "electric knitting machine | electric knitting machine",
+      "date_type": "datetime"
+    }
+  ],
+  "notes": "已修复追加行A列序号类型并核验；其余关键词按历史同义、季节/节日、数值未达标或缺失/不明形态归并；暂停字段未调用。",
+  "history_or_database_skipped": 18,
+  "failed_or_excluded_reasons": [
+    "christmas crafts for adults / christmas craft kits / diy christmas wreath kit：圣诞节日方向",
+    "halloween crochet / halloween suncatcher / halloween stained glass：万圣节方向",
+    "boo baskets for women：万圣节礼物篮方向",
+    "plastic pumpkin bucket：万圣节南瓜桶方向",
+    "garage door banner：节日/季节装饰方向"
+  ],
+  "history_skip_note": "18 canonical families/aliases matched the current database or obvious synonym groups; see automation-queried-20261027.txt.",
+  "numeric_fail_note": "Other queried keywords either had monthly search volume <=1000, new-product share <=15%, missing required field, or returned no relevant data; raw responses were not persisted.",
+  "workbook_sha256": "75E96F62E4220D7A9B06DB9B2230BBB3AE82BECE59E6EE7E8F11F595FE30DDDA"
+}

@@ -1,0 +1,643 @@
+{
+  "calls": 106,
+  "pages": [
+    {
+      "category": "Felt Applique Kits",
+      "node_id": "7756220011",
+      "page": 1,
+      "query_time": "2026-10-27T09:21:43.935Z"
+    },
+    {
+      "category": "Punch Needle & Rug Punch",
+      "node_id": "8090714011",
+      "page": 1,
+      "query_time": "2026-10-27T09:21:39.176Z"
+    },
+    {
+      "category": "Tatting & Lacemaking Supplies",
+      "node_id": "8090934011",
+      "page": 1,
+      "query_time": "2026-10-27T09:21:47.791Z"
+    },
+    {
+      "category": "Tatting & Lacemaking Supplies",
+      "node_id": "8090934011",
+      "page": 2,
+      "query_time": "2026-10-27T09:21:57.933Z"
+    },
+    {
+      "category": "Felt Applique Kits",
+      "node_id": "7756220011",
+      "page": 2,
+      "query_time": "2026-10-27T09:21:54.450Z"
+    },
+    {
+      "category": "Felt Applique Kits",
+      "node_id": "7756220011",
+      "page": 3,
+      "query_time": "2026-10-27T09:22:03.174Z"
+    },
+    {
+      "category": "Printmaking Paper",
+      "node_id": "12898251",
+      "page": 1,
+      "query_time": "2026-10-27T09:22:07.497Z"
+    },
+    {
+      "category": "Printmaking Paper",
+      "node_id": "12898251",
+      "page": 2,
+      "query_time": "2026-10-27T09:22:12.026Z"
+    },
+    {
+      "category": "Letter Openers",
+      "node_id": "1069366",
+      "page": 1,
+      "query_time": "2026-10-27T09:22:12.490Z"
+    },
+    {
+      "category": "Mail Bags & Transit Sacks",
+      "node_id": "490796011",
+      "page": 1,
+      "query_time": "2026-10-27T09:22:15.615Z"
+    },
+    {
+      "category": "Letter Openers",
+      "node_id": "1069366",
+      "page": 2,
+      "query_time": "2026-10-27T09:22:16.497Z"
+    },
+    {
+      "category": "Letter Openers",
+      "node_id": "1069366",
+      "page": 3,
+      "query_time": "2026-10-27T09:22:20.796Z"
+    },
+    {
+      "category": "Business Sign Holders",
+      "node_id": "2896435011",
+      "page": 1,
+      "query_time": "2026-10-27T09:23:59.384Z"
+    },
+    {
+      "category": "Embroidery Kits",
+      "node_id": "262622011",
+      "page": 1,
+      "query_time": "2026-10-27T09:23:42.601Z"
+    },
+    {
+      "category": "Suncatcher Supplies",
+      "node_id": "262609011",
+      "page": 1,
+      "query_time": "2026-10-27T09:23:54.691Z"
+    },
+    {
+      "category": "Bookmarks",
+      "node_id": "16282131",
+      "page": 1,
+      "query_time": "2026-10-27T09:23:47.012Z"
+    },
+    {
+      "category": "Basket Making Supplies",
+      "node_id": "12890801",
+      "page": 1,
+      "query_time": "2026-10-27T09:23:50.694Z"
+    },
+    {
+      "category": "Scratchboards & Foil Engraving",
+      "node_id": "8090713011",
+      "page": 1,
+      "query_time": "2026-10-27T09:24:02.779Z"
+    },
+    {
+      "category": "Embroidery Kits",
+      "node_id": "262622011",
+      "page": 2,
+      "query_time": "2026-10-27T09:24:11.339Z"
+    },
+    {
+      "category": "Embroidery Kits",
+      "node_id": "262622011",
+      "page": 3,
+      "query_time": "2026-10-27T09:24:16.126Z"
+    },
+    {
+      "category": "Suncatcher Supplies",
+      "node_id": "262609011",
+      "page": 2,
+      "query_time": "2026-10-27T09:24:15.246Z"
+    },
+    {
+      "category": "Suncatcher Supplies",
+      "node_id": "262609011",
+      "page": 3,
+      "query_time": "2026-10-27T09:24:20.129Z"
+    },
+    {
+      "category": "Bookmarks",
+      "node_id": "16282131",
+      "page": 2,
+      "query_time": "2026-10-27T09:24:19.184Z"
+    },
+    {
+      "category": "Business Sign Holders",
+      "node_id": "2896435011",
+      "page": 2,
+      "query_time": "2026-10-27T09:24:07.538Z"
+    },
+    {
+      "category": "Basket Making Supplies",
+      "node_id": "12890801",
+      "page": 2,
+      "query_time": "2026-10-27T09:24:23.280Z"
+    },
+    {
+      "category": "Bookmarks",
+      "node_id": "16282131",
+      "page": 3,
+      "query_time": "2026-10-27T09:24:24.008Z"
+    },
+    {
+      "category": "Business Sign Holders",
+      "node_id": "2896435011",
+      "page": 3,
+      "query_time": "2026-10-27T09:24:28.080Z"
+    },
+    {
+      "category": "Basket Making Supplies",
+      "node_id": "12890801",
+      "page": 3,
+      "query_time": "2026-10-27T09:24:31.815Z"
+    },
+    {
+      "category": "Fabric Decorating Kits",
+      "node_id": "12896881",
+      "page": 1,
+      "query_time": "2026-10-27T09:25:53.684Z"
+    },
+    {
+      "category": "Office Memo Holders",
+      "node_id": "490598011",
+      "page": 1,
+      "query_time": "2026-10-27T09:26:09.258Z"
+    },
+    {
+      "category": "Office Desk Call Bells",
+      "node_id": "490615011",
+      "page": 1,
+      "query_time": "2026-10-27T09:26:13.161Z"
+    },
+    {
+      "category": "Office Gavels",
+      "node_id": "490617011",
+      "page": 1,
+      "query_time": "2026-10-27T09:26:05.505Z"
+    },
+    {
+      "category": "Sewing Project Kits",
+      "node_id": "12899531",
+      "page": 1,
+      "query_time": "2026-10-27T09:25:58.175Z"
+    },
+    {
+      "category": "Quilling Supplies",
+      "node_id": "7756218011",
+      "page": 1,
+      "query_time": "2026-10-27T09:26:20.103Z"
+    },
+    {
+      "category": "Office Paperweights",
+      "node_id": "11414113011",
+      "page": 1,
+      "query_time": "2026-10-27T09:26:16.947Z"
+    },
+    {
+      "category": "Bookbinding Supplies",
+      "node_id": "12897991",
+      "page": 1,
+      "query_time": "2026-10-27T09:26:01.505Z"
+    },
+    {
+      "category": "Fabric Decorating Kits",
+      "node_id": "12896881",
+      "page": 2,
+      "query_time": "2026-10-27T09:26:23.996Z"
+    },
+    {
+      "category": "Office Memo Holders",
+      "node_id": "490598011",
+      "page": 2,
+      "query_time": "2026-10-27T09:26:27.845Z"
+    },
+    {
+      "category": "Fabric Decorating Kits",
+      "node_id": "12896881",
+      "page": 3,
+      "query_time": "2026-10-27T09:26:29.950Z"
+    },
+    {
+      "category": "Office Desk Call Bells",
+      "node_id": "490615011",
+      "page": 2,
+      "query_time": "2026-10-27T09:26:31.694Z"
+    },
+    {
+      "category": "Office Memo Holders",
+      "node_id": "490598011",
+      "page": 3,
+      "query_time": "2026-10-27T09:26:33.848Z"
+    },
+    {
+      "category": "Office Gavels",
+      "node_id": "490617011",
+      "page": 2,
+      "query_time": "2026-10-27T09:26:34.973Z"
+    },
+    {
+      "category": "Office Desk Call Bells",
+      "node_id": "490615011",
+      "page": 3,
+      "query_time": "2026-10-27T09:26:37.828Z"
+    },
+    {
+      "category": "Office Gavels",
+      "node_id": "490617011",
+      "page": 3,
+      "query_time": "2026-10-27T09:26:41.253Z"
+    },
+    {
+      "category": "Sewing Project Kits",
+      "node_id": "12899531",
+      "page": 2,
+      "query_time": "2026-10-27T09:26:38.953Z"
+    },
+    {
+      "category": "Office Paperweights",
+      "node_id": "11414113011",
+      "page": 2,
+      "query_time": "2026-10-27T09:26:42.768Z"
+    },
+    {
+      "category": "Sewing Project Kits",
+      "node_id": "12899531",
+      "page": 3,
+      "query_time": "2026-10-27T09:26:45.467Z"
+    },
+    {
+      "category": "Office Paperweights",
+      "node_id": "11414113011",
+      "page": 3,
+      "query_time": "2026-10-27T09:26:49.361Z"
+    },
+    {
+      "category": "Sewing Applique Patches",
+      "node_id": "12899371",
+      "page": 1,
+      "query_time": "2026-10-27T09:27:55.802Z"
+    },
+    {
+      "category": "Purse Making Supplies",
+      "node_id": "3097796011",
+      "page": 1,
+      "query_time": "2026-10-27T09:27:49.277Z"
+    },
+    {
+      "category": "Sewing Braids & Cords",
+      "node_id": "12899421",
+      "page": 1,
+      "query_time": "2026-10-27T09:27:58.853Z"
+    },
+    {
+      "category": "Jewelry Making Display",
+      "node_id": "8090796011",
+      "page": 1,
+      "query_time": "2026-10-27T09:28:02.949Z"
+    },
+    {
+      "category": "Sewing Tools",
+      "node_id": "12899471",
+      "page": 1,
+      "query_time": "2026-10-27T09:27:52.395Z"
+    },
+    {
+      "category": "Scrapbooking Kits",
+      "node_id": "262679011",
+      "page": 1,
+      "query_time": "2026-10-27T09:28:07.142Z"
+    },
+    {
+      "category": "Sewing Fringe Trim",
+      "node_id": "262707011",
+      "page": 1,
+      "query_time": "2026-10-27T09:28:10.914Z"
+    },
+    {
+      "category": "Jewelry Making Display",
+      "node_id": "8090796011",
+      "page": 2,
+      "query_time": "2026-10-27T09:28:20.586Z"
+    },
+    {
+      "category": "Scrapbooking Kits",
+      "node_id": "262679011",
+      "page": 2,
+      "query_time": "2026-10-27T09:28:24.548Z"
+    },
+    {
+      "category": "Jewelry Making Display",
+      "node_id": "8090796011",
+      "page": 3,
+      "query_time": "2026-10-27T09:28:24.627Z"
+    },
+    {
+      "category": "Purse Making Supplies",
+      "node_id": "3097796011",
+      "page": 2,
+      "query_time": "2026-10-27T09:28:15.182Z"
+    },
+    {
+      "category": "Sewing Fringe Trim",
+      "node_id": "262707011",
+      "page": 2,
+      "query_time": "2026-10-27T09:28:28.434Z"
+    },
+    {
+      "category": "Scrapbooking Kits",
+      "node_id": "262679011",
+      "page": 3,
+      "query_time": "2026-10-27T09:28:28.487Z"
+    },
+    {
+      "category": "Purse Making Supplies",
+      "node_id": "3097796011",
+      "page": 3,
+      "query_time": "2026-10-27T09:28:32.550Z"
+    },
+    {
+      "category": "Sewing Fringe Trim",
+      "node_id": "262707011",
+      "page": 3,
+      "query_time": "2026-10-27T09:28:36.772Z"
+    },
+    {
+      "category": "Account Books & Journals",
+      "node_id": "1069750",
+      "page": 1,
+      "query_time": "2026-10-27T09:30:03.475Z"
+    },
+    {
+      "category": "Floral Tapes & Wraps",
+      "node_id": "8090856011",
+      "page": 1,
+      "query_time": "2026-10-27T09:29:56.259Z"
+    },
+    {
+      "category": "Clipboards & Forms Holders",
+      "node_id": "490824011",
+      "page": 1,
+      "query_time": "2026-10-27T09:30:06.852Z"
+    },
+    {
+      "category": "Leathercraft Accessories",
+      "node_id": "12897141",
+      "page": 1,
+      "query_time": "2026-10-27T09:29:48.239Z"
+    },
+    {
+      "category": "Guestbooks",
+      "node_id": "16961052011",
+      "page": 1,
+      "query_time": "2026-10-27T09:30:00.229Z"
+    },
+    {
+      "category": "Floral Frogs & Kenzans",
+      "node_id": "8090860011",
+      "page": 1,
+      "query_time": "2026-10-27T09:29:52.016Z"
+    },
+    {
+      "category": "Leather Stamping & Punch Tools",
+      "node_id": "12897161",
+      "page": 1,
+      "query_time": "2026-10-27T09:30:10.063Z"
+    },
+    {
+      "category": "Binder Accessories",
+      "node_id": "1069564",
+      "page": 1,
+      "query_time": "2026-10-27T09:30:13.200Z"
+    },
+    {
+      "category": "Floral Tapes & Wraps",
+      "node_id": "8090856011",
+      "page": 2,
+      "query_time": "2026-10-27T09:30:17.265Z"
+    },
+    {
+      "category": "Leathercraft Accessories",
+      "node_id": "12897141",
+      "page": 2,
+      "query_time": "2026-10-27T09:30:21.284Z"
+    },
+    {
+      "category": "Floral Tapes & Wraps",
+      "node_id": "8090856011",
+      "page": 3,
+      "query_time": "2026-10-27T09:30:22.077Z"
+    },
+    {
+      "category": "Leathercraft Accessories",
+      "node_id": "12897141",
+      "page": 3,
+      "query_time": "2026-10-27T09:30:25.978Z"
+    },
+    {
+      "category": "Guestbooks",
+      "node_id": "16961052011",
+      "page": 2,
+      "query_time": "2026-10-27T09:30:26.258Z"
+    },
+    {
+      "category": "Floral Frogs & Kenzans",
+      "node_id": "8090860011",
+      "page": 2,
+      "query_time": "2026-10-27T09:30:30.095Z"
+    },
+    {
+      "category": "Guestbooks",
+      "node_id": "16961052011",
+      "page": 3,
+      "query_time": "2026-10-27T09:30:30.150Z"
+    },
+    {
+      "category": "Floral Frogs & Kenzans",
+      "node_id": "8090860011",
+      "page": 3,
+      "query_time": "2026-10-27T09:30:33.932Z"
+    },
+    {
+      "category": "Heat Press Machines & Accessories",
+      "node_id": "8090715011",
+      "page": 1,
+      "query_time": "2026-10-27T09:31:45.744Z"
+    },
+    {
+      "category": "Sergers & Overlock Machines",
+      "node_id": "12899441",
+      "page": 1,
+      "query_time": "2026-10-27T09:31:59.496Z"
+    },
+    {
+      "category": "Sewing Machines",
+      "node_id": "12899461",
+      "page": 1,
+      "query_time": "2026-10-27T09:31:54.815Z"
+    },
+    {
+      "category": "Printing Presses & Accessories",
+      "node_id": "12898561",
+      "page": 1,
+      "query_time": "2026-10-27T09:31:50.523Z"
+    },
+    {
+      "category": "Embroidery Machines",
+      "node_id": "12899111",
+      "page": 1,
+      "query_time": "2026-10-27T09:32:03.356Z"
+    },
+    {
+      "category": "Industrial Sewing Machines",
+      "node_id": "11268062011",
+      "page": 1,
+      "query_time": "2026-10-27T09:32:07.056Z"
+    },
+    {
+      "category": "Sewing Machines",
+      "node_id": "12899461",
+      "page": 2,
+      "query_time": "2026-10-27T09:32:15.094Z"
+    },
+    {
+      "category": "Sewing Machines",
+      "node_id": "12899461",
+      "page": 3,
+      "query_time": "2026-10-27T09:32:22.857Z"
+    },
+    {
+      "category": "Printing Presses & Accessories",
+      "node_id": "12898561",
+      "page": 2,
+      "query_time": "2026-10-27T09:32:18.920Z"
+    },
+    {
+      "category": "Embroidery Machines",
+      "node_id": "12899111",
+      "page": 2,
+      "query_time": "2026-10-27T09:32:24.259Z"
+    },
+    {
+      "category": "Printing Presses & Accessories",
+      "node_id": "12898561",
+      "page": 3,
+      "query_time": "2026-10-27T09:32:26.805Z"
+    },
+    {
+      "category": "Sergers & Overlock Machines",
+      "node_id": "12899441",
+      "page": 2,
+      "query_time": "2026-10-27T09:32:11.075Z"
+    },
+    {
+      "category": "Industrial Sewing Machines",
+      "node_id": "11268062011",
+      "page": 2,
+      "query_time": "2026-10-27T09:32:27.957Z"
+    },
+    {
+      "category": "Embroidery Machines",
+      "node_id": "12899111",
+      "page": 3,
+      "query_time": "2026-10-27T09:32:30.722Z"
+    },
+    {
+      "category": "Sergers & Overlock Machines",
+      "node_id": "12899441",
+      "page": 3,
+      "query_time": "2026-10-27T09:32:33.980Z"
+    },
+    {
+      "category": "Industrial Sewing Machines",
+      "node_id": "11268062011",
+      "page": 3,
+      "query_time": "2026-10-27T09:32:37.438Z"
+    },
+    {
+      "category": "Paper Folding Machines",
+      "node_id": "12900731",
+      "page": 1,
+      "query_time": "2026-10-27T09:33:32.002Z"
+    },
+    {
+      "category": "Wood Burning Tools",
+      "node_id": "262717011",
+      "page": 1,
+      "query_time": "2026-10-27T09:33:27.678Z"
+    },
+    {
+      "category": "Paper Roll Cutters",
+      "node_id": "490583011",
+      "page": 1,
+      "query_time": "2026-10-27T09:33:40.217Z"
+    },
+    {
+      "category": "Binding Machines",
+      "node_id": "1069562",
+      "page": 1,
+      "query_time": "2026-10-27T09:33:36.239Z"
+    },
+    {
+      "category": "Wood Burning Tools",
+      "node_id": "262717011",
+      "page": 2,
+      "query_time": "2026-10-27T09:33:48.423Z"
+    },
+    {
+      "category": "Paper Folding Machines",
+      "node_id": "12900731",
+      "page": 2,
+      "query_time": "2026-10-27T09:33:44.471Z"
+    },
+    {
+      "category": "Binding Machines",
+      "node_id": "1069562",
+      "page": 2,
+      "query_time": "2026-10-27T09:33:56.474Z"
+    },
+    {
+      "category": "Paper Roll Cutters",
+      "node_id": "490583011",
+      "page": 2,
+      "query_time": "2026-10-27T09:33:52.481Z"
+    },
+    {
+      "category": "Binding Machines",
+      "node_id": "1069562",
+      "page": 3,
+      "query_time": "2026-10-27T09:34:04.584Z"
+    },
+    {
+      "category": "Wood Burning Tools",
+      "node_id": "262717011",
+      "page": 3,
+      "query_time": "2026-10-27T09:34:00.257Z"
+    },
+    {
+      "category": "Paper Roll Cutters",
+      "node_id": "490583011",
+      "page": 3,
+      "query_time": "2026-10-27T09:34:08.473Z"
+    }
+  ],
+  "records": 1702,
+  "candidate_count": 46
+}

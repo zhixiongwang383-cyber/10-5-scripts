@@ -1,0 +1,21 @@
+﻿候选编号,导入动作,标准方向键,英文关键词,中文方向,月搜索量,前三页近3个月新品数占比,来源类目,node_id,page,重复检查,状态,风险/下一步
+1,导入,steam iron | 蒸汽电熨斗,steam iron,蒸汽电熨斗,113485.0,16.09,Garment Steamer Accessories,3737861,1,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+2,导入,clothes steamer handheld | 手持衣物挂烫机,clothes steamer handheld,手持衣物挂烫机,112811.0,23.0,Garment Steamer Accessories,3737861,1,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+3,导入,automatic ironing machine | 自动熨衣机,automatic ironing machine,自动熨衣机,25874.0,14.0,Garment Steamer Accessories,3737861,1,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+4,导入,hat steamer | 帽子蒸汽整形机,hat steamer,帽子蒸汽整形机,11278.0,14.0,Garment Steamer Accessories,3737861,1,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+5,导入,rolling pin guides | 擀面杖厚度导向片,rolling pin guides,擀面杖厚度导向片,5797.0,14.0,Cake & Pastry Rings,17409597011,2,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+6,导入,upright clothes steamer | 立式衣物挂烫机,upright clothes steamer,立式衣物挂烫机,15659.0,26.0,Garment Steamer Accessories,3737861,2,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+7,导入,steam press | 蒸汽压烫机,steam press,蒸汽压烫机,13162.0,16.0,Garment Steamer Accessories,3737861,2,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+8,导入,steamer stand | 挂烫机专用支架,steamer stand,挂烫机专用支架,4625.0,14.0,Garment Steamer Accessories,3737861,2,新增,待复核,两项数值达标，历史无同一具体形态；实际价格/结构/竞争等待人工复核
+9,导入,nissan frontier camper shell | 日产 Frontier 皮卡货斗硬顶罩,nissan frontier camper shell,日产 Frontier 皮卡货斗硬顶罩,1034.0,22.58,Cargo Bed Cover Accessories,381759011,1,新增,待复核,明确车型适配货斗硬顶罩；尺寸、运输体积及是否涉及私人定制待复核；本轮P1与价格暂停。
+10,导入,starlink mini magnetic mount | Starlink Mini 磁吸安装支架,starlink mini magnetic mount,Starlink Mini 磁吸安装支架,17947.0,16.67,Cargo Brackets,361431011,1,新增,待复核,Mini卫星终端无源磁吸适配件，非RF设备本体；安装强度/车型适配/专利待人工复核。
+11,导入,shift boot | 汽车换挡杆防尘套,shift boot,汽车换挡杆防尘套,8109.0,12.22,Shift Knobs,15737011,1,新增,待复核,功能性排挡防尘套；车型/接口/材质适配待人工复核。
+12,导入,sewing machine table | 缝纫机工作台,sewing machine table,缝纫机工作台,35980.0,14.0,Sewing Machines,12899461,2,新增,待复核,两项数值达标，等待语义排除复核
+13,导入,photo magnet maker kit | 照片磁贴制作工具套装,photo magnet maker kit,照片磁贴制作工具套装,12989.0,18.0,Printing Presses & Accessories,12898561,2,新增,待复核,两项数值达标，等待语义排除复核
+14,导入,dtf oven | DTF 转印粉固化烤箱,dtf oven,DTF 转印粉固化烤箱,5989.0,14.0,Printing Presses & Accessories,12898561,2,新增,待复核,两项数值达标，等待语义排除复核
+15,导入,cubicle shade | 办公隔间遮光棚,cubicle shade,办公隔间遮光棚,25826.0,15.0,Lamp Shades,10727221,2,新增,待复核,独立的隔间遮挡顶光用途，非季节性、非手机配件；两项硬条件通过，其余默认暂停
+16,导入,tortilla maker | 玉米饼机,tortilla maker,玉米饼机,31624.0,12.22,Bread Machines,289917,1,新增,待复核,两项数值硬条件通过，暂停字段未执行
+17,导入,induction heater | 电磁加热器,induction heater,电磁加热器,30911.0,15.0,Countertop Burners,13838451,1,新增,待复核,两项数值硬条件通过，暂停字段未执行
+18,导入,electric frying pan with lid | 带盖电煎锅,electric frying pan with lid,带盖电煎锅,33077.0,15.0,Electric Skillets,13838481,1,新增,待复核,两项数值硬条件通过，暂停字段未执行
+19,导入,dehydrators for food and jerky best seller | 食品与肉干脱水机,dehydrators for food and jerky best seller,食品与肉干脱水机,95831.0,17.14,Dehydrators,1090752,1,新增,待复核,两项数值硬条件通过，暂停字段未执行
+20,导入,freeze dryer machine for home | 家用冻干机,freeze dryer machine for home,家用冻干机,58985.0,23.33,Dehydrators,1090752,1,新增,待复核,两项数值硬条件通过，暂停字段未执行

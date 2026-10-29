@@ -1,0 +1,1527 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "input": "E:\\10.5-脚本\\output\\direction-20261028-run2\\final-records.json",
+  "input_sha256": "6763e2bd39fcacea4d88d0901759448136318768c7aebe533d6dcaf9ef290df4",
+  "source_call_requirement": "actual Sorftime US result with attributable time; supplied final records reviewed by parent",
+  "preview_time": "2026-10-28T06:40:26.909319+08:00",
+  "rolling_cutoff": "2026-10-27T06:40:26.909319+08:00",
+  "database_sha256_before": "3eb876452b8dce2611652e0eb15f2d9bcbf2232b6110e8dd3b51c656c92c536c",
+  "source_rows": 40,
+  "preview": [
+    {
+      "候选编号": [
+        1
+      ],
+      "导入动作": "新增",
+      "标准方向键": "hair oil applicator | scalp oil applicator comb",
+      "方向原词": "hair oil applicator",
+      "中文翻译": "头发/头皮油涂抹梳",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 109669；前三页近3个月新品数占比 21%；仅暂停字段 not_run。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        2
+      ],
+      "导入动作": "新增",
+      "标准方向键": "pet hair remover for washer | washing-machine pet-hair remover",
+      "方向原词": "pet hair remover for washer",
+      "中文翻译": "洗衣机宠物毛发去除器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 18532；新品数占比 22%；洗衣机配件形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        3
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dryer balls for pet hair | pet-hair laundry dryer balls",
+      "方向原词": "dryer balls for pet hair",
+      "中文翻译": "去宠物毛烘干球",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 6945；新品数占比 17%；家用洗衣辅助用品。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        4
+      ],
+      "导入动作": "新增",
+      "标准方向键": "lint catcher for washing machine | washing-machine lint trap",
+      "方向原词": "lint catcher for washing machine",
+      "中文翻译": "洗衣机毛絮过滤器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 17320；新品数占比 23%；洗衣机配件形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "新增",
+      "标准方向键": "toothbrush cleaner sanitizer | toothbrush sanitizing cleaner",
+      "方向原词": "toothbrush cleaner sanitizer",
+      "中文翻译": "牙刷清洁消毒器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 6191；新品数占比 17%；可能带电/UV消毒，安全与功效证据待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        6
+      ],
+      "导入动作": "新增",
+      "标准方向键": "toilet auger | manual toilet auger",
+      "方向原词": "toilet auger",
+      "中文翻译": "马桶疏通弹簧钻",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 67583；新品数占比 17%；手工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        7
+      ],
+      "导入动作": "新增",
+      "标准方向键": "sunroof drain cleaning tool | automotive sunroof drain cleaner",
+      "方向原词": "sunroof drain cleaning tool",
+      "中文翻译": "汽车天窗排水孔清洁工具",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 59091；新品数占比 20%；汽车手工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "新增",
+      "标准方向键": "tangle free jewelry travel case | tangle-free jewelry organizer case",
+      "方向原词": "tangle free jewelry travel case",
+      "中文翻译": "防缠绕珠宝旅行收纳盒",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 11676；新品数占比 17%；收纳产品形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        9
+      ],
+      "导入动作": "新增",
+      "标准方向键": "ring protector | ring protection guard",
+      "方向原词": "ring protector",
+      "中文翻译": "戒指保护套",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 7950；新品数占比 21%；珠宝辅助用品。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bedazzling kit | rhinestone bedazzle craft kit",
+      "方向原词": "￼bedazzling kit",
+      "中文翻译": "手工镶钻装饰套件",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 35520；新品数占比 16%；手工套件形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "新增",
+      "标准方向键": "diamond art pen | diamond painting pen",
+      "方向原词": "diamond art pen",
+      "中文翻译": "钻石画点钻笔",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 137205；新品数占比 16%；手工工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "新增",
+      "标准方向键": "diamond art sealer | diamond painting sealer",
+      "方向原词": "diamond art sealer",
+      "中文翻译": "钻石画封层胶",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 71006；新品数占比 39%；胶黏/化学材料与运输要求待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        13
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bead art | bead art craft material",
+      "方向原词": "bead art",
+      "中文翻译": "串珠艺术材料",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 31741；新品数占比 16%；与钻石画工具分开的串珠材料形态。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "新增",
+      "标准方向键": "key covers caps | keyboard key cover caps",
+      "方向原词": "key covers caps",
+      "中文翻译": "键盘按键保护帽",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 15370；新品数占比 16.05%；键盘配件形态与兼容性待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "新增",
+      "标准方向键": "3d pen | handheld 3d printing pen",
+      "方向原词": "3d pen",
+      "中文翻译": "3D打印笔",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 179113；新品数占比 16.16%；带电及儿童使用安全待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "新增",
+      "标准方向键": "window vacuum | electric window vacuum cleaner",
+      "方向原词": "window vacuum",
+      "中文翻译": "电动窗户吸水器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 27092；新品数占比 17%；带电家居设备安全待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        17
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bat boxes for outside | outdoor bat house",
+      "方向原词": "bat boxes for outside",
+      "中文翻译": "户外蝙蝠屋",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 2865；新品数占比 16%；野生动物使用与材料合规待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        18
+      ],
+      "导入动作": "新增",
+      "标准方向键": "ceramic flowers for bees | ceramic bee watering flowers",
+      "方向原词": "ceramic flowers for bees",
+      "中文翻译": "蜜蜂陶瓷花饮水器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 4094；新品数占比 32%；园艺/授粉辅助用品。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        19
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fish tank cleaner vacuum | aquarium cleaning vacuum",
+      "方向原词": "fish tank cleaner vacuum",
+      "中文翻译": "鱼缸清洁吸污器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 13308；新品数占比 17%；水族动物使用安全与电动形态待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        20
+      ],
+      "导入动作": "新增",
+      "标准方向键": "chicken coop | backyard chicken coop",
+      "方向原词": "chicken coop",
+      "中文翻译": "后院鸡舍",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 205471；新品数占比 19%；大型动物设施与运输履约待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        21
+      ],
+      "导入动作": "新增",
+      "标准方向键": "chicken water heater | poultry water heater",
+      "方向原词": "chicken water heater",
+      "中文翻译": "鸡饮水加热器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 31490；新品数占比 18%；带电/加热及动物使用安全待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        22
+      ],
+      "导入动作": "新增",
+      "标准方向键": "automatic chicken coop door | automatic poultry coop door",
+      "方向原词": "automatic chicken coop door",
+      "中文翻译": "自动鸡舍门",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 82250；新品数占比 17%；带电/动物安全与户外耐候待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        23
+      ],
+      "导入动作": "新增",
+      "标准方向键": "lawn edger | manual lawn edging tool",
+      "方向原词": "edger lawn tool",
+      "中文翻译": "草坪修边工具",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 50599；新品数占比 17%；园艺工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        24
+      ],
+      "导入动作": "新增",
+      "标准方向键": "walnut picker upper | rolling walnut picker tool",
+      "方向原词": "walnut picker upper",
+      "中文翻译": "滚筒式核桃拾取器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 17194；新品数占比 17%；园艺手工具。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        25
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gutter cleaning tools from the ground | ground-level gutter cleaning tool",
+      "方向原词": "gutter cleaning tools from the ground",
+      "中文翻译": "地面操作排水槽清洁工具",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 28565；新品数占比 18%；非电动延长工具形态。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        26
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gutter scoop cleaning tool | gutter debris scoop",
+      "方向原词": "gutter scoop cleaning tool",
+      "中文翻译": "排水槽铲式清洁工具",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 1490；新品数占比 16%；手工具形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        27
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gutter brush | rain gutter brush",
+      "方向原词": "gutter brush",
+      "中文翻译": "排水槽刷",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 10838；新品数占比 16%；清洁刷形态清晰。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        28
+      ],
+      "导入动作": "新增",
+      "标准方向键": "windshield chip repair kit | automotive windshield chip repair kit",
+      "方向原词": "windshield chip repair kit",
+      "中文翻译": "汽车挡风玻璃裂纹修复套件",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 160542；新品数占比 45%；化学材料、修复声明与汽车安全责任待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        29
+      ],
+      "导入动作": "新增",
+      "标准方向键": "savings challenge book | savings challenge planner book",
+      "方向原词": "savings challenge book",
+      "中文翻译": "存钱挑战规划本",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 100394；新品数占比 31%；纸质规划用品。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        30
+      ],
+      "导入动作": "新增",
+      "标准方向键": "lockable savings notebook | lockable money-saving notebook",
+      "方向原词": "lockable savings notebook",
+      "中文翻译": "带锁存钱笔记本",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 31441；新品数占比 21%；纸质收纳/规划用品。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        31
+      ],
+      "导入动作": "新增",
+      "标准方向键": "coupon book | coupon organizer book",
+      "方向原词": "coupon book",
+      "中文翻译": "优惠券收纳册",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 2548；新品数占比 17.46%；纸质收纳用品。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        32
+      ],
+      "导入动作": "新增",
+      "标准方向键": "glowscape drawing board for wall | wall-mounted led drawing board",
+      "方向原词": "glowscape drawing board for wall",
+      "中文翻译": "墙面发光绘画板",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 18016；新品数占比 18%；LED/儿童使用安全待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        33
+      ],
+      "导入动作": "新增",
+      "标准方向键": "propane detector | propane gas detector",
+      "方向原词": "propane detector",
+      "中文翻译": "丙烷气体探测器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 15977；新品数占比 21%；安全器材认证与责任要求待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        34
+      ],
+      "导入动作": "新增",
+      "标准方向键": "hvlp paint sprayer | hvlp automotive paint sprayer",
+      "方向原词": "hvlp paint sprayer",
+      "中文翻译": "HVLP喷漆枪",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 23613；新品数占比 18%；带电/喷涂化学品与压力安全待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        35
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cordless staple gun | cordless electric staple gun",
+      "方向原词": "cordless staple gun",
+      "中文翻译": "无线电动订书枪",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 9022；新品数占比 20%；带电工具与电池安全待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        36
+      ],
+      "导入动作": "新增",
+      "标准方向键": "wire stripping machine | electric wire stripping machine",
+      "方向原词": "wire stripping machine",
+      "中文翻译": "电线剥皮机",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 25130；新品数占比 17%；带电/工业机械安全待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        37
+      ],
+      "导入动作": "新增",
+      "标准方向键": "egg peeler tool for hard boiled eggs | manual boiled egg peeler",
+      "方向原词": "hard boiled egg peeler",
+      "中文翻译": "水煮蛋剥壳工具",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 26164；新品数占比 24%；食品接触材料待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        38
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cookie press | manual cookie press",
+      "方向原词": "cookie press",
+      "中文翻译": "手动曲奇挤压器",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 60628；新品数占比 49%；食品接触材料待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        39
+      ],
+      "导入动作": "新增",
+      "标准方向键": "hand pie molds | hand pie press mold",
+      "方向原词": "hand pie molds",
+      "中文翻译": "手工派压模",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 19106；新品数占比 34%；食品接触材料待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        40
+      ],
+      "导入动作": "新增",
+      "标准方向键": "mooncake mold | moon cake press mold",
+      "方向原词": "mooncake mold",
+      "中文翻译": "月饼模具",
+      "调用时间": "2026-10-28T06:35:51+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "MSV 49982；新品数占比 47%；食品接触材料与节令峰值待验证。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "new_direction_count": 40,
+  "updated": 0,
+  "skipped_count": 0,
+  "non_importable_count": 0,
+  "skipped": [],
+  "non_importable": [],
+  "records": [
+    {
+      "candidate_ids": [
+        1
+      ],
+      "row": 879,
+      "serial": 873,
+      "keyword": "hair oil applicator",
+      "direction_key": "hair oil applicator | scalp oil applicator comb",
+      "values": [
+        873,
+        "hair oil applicator | scalp oil applicator comb",
+        "hair oil applicator",
+        "头发/头皮油涂抹梳",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=109669; search_result_top3_pages_new_product_3m_count_share=21; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 109669；前三页近3个月新品数占比 21%；仅暂停字段 not_run。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=16303041；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        2
+      ],
+      "row": 880,
+      "serial": 874,
+      "keyword": "pet hair remover for washer",
+      "direction_key": "pet hair remover for washer | washing-machine pet-hair remover",
+      "values": [
+        874,
+        "pet hair remover for washer | washing-machine pet-hair remover",
+        "pet hair remover for washer",
+        "洗衣机宠物毛发去除器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=18532; search_result_top3_pages_new_product_3m_count_share=22; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 18532；新品数占比 22%；洗衣机配件形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=15342961；page=5；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        3
+      ],
+      "row": 881,
+      "serial": 875,
+      "keyword": "dryer balls for pet hair",
+      "direction_key": "dryer balls for pet hair | pet-hair laundry dryer balls",
+      "values": [
+        875,
+        "dryer balls for pet hair | pet-hair laundry dryer balls",
+        "dryer balls for pet hair",
+        "去宠物毛烘干球",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=6945; search_result_top3_pages_new_product_3m_count_share=17; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 6945；新品数占比 17%；家用洗衣辅助用品。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=21567861011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "row": 882,
+      "serial": 876,
+      "keyword": "lint catcher for washing machine",
+      "direction_key": "lint catcher for washing machine | washing-machine lint trap",
+      "values": [
+        876,
+        "lint catcher for washing machine | washing-machine lint trap",
+        "lint catcher for washing machine",
+        "洗衣机毛絮过滤器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=17320; search_result_top3_pages_new_product_3m_count_share=23; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 17320；新品数占比 23%；洗衣机配件形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=15342961；page=5；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        5
+      ],
+      "row": 883,
+      "serial": 877,
+      "keyword": "toothbrush cleaner sanitizer",
+      "direction_key": "toothbrush cleaner sanitizer | toothbrush sanitizing cleaner",
+      "values": [
+        877,
+        "toothbrush cleaner sanitizer | toothbrush sanitizing cleaner",
+        "toothbrush cleaner sanitizer",
+        "牙刷清洁消毒器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=6191; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 6191；新品数占比 17%；可能带电/UV消毒，安全与功效证据待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=15243733011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        6
+      ],
+      "row": 884,
+      "serial": 878,
+      "keyword": "toilet auger",
+      "direction_key": "toilet auger | manual toilet auger",
+      "values": [
+        878,
+        "toilet auger | manual toilet auger",
+        "toilet auger",
+        "马桶疏通弹簧钻",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=67583; search_result_top3_pages_new_product_3m_count_share=17; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 67583；新品数占比 17%；手工具形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=85976011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "row": 885,
+      "serial": 879,
+      "keyword": "sunroof drain cleaning tool",
+      "direction_key": "sunroof drain cleaning tool | automotive sunroof drain cleaner",
+      "values": [
+        879,
+        "sunroof drain cleaning tool | automotive sunroof drain cleaner",
+        "sunroof drain cleaning tool",
+        "汽车天窗排水孔清洁工具",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=59091; search_result_top3_pages_new_product_3m_count_share=20; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 59091；新品数占比 20%；汽车手工具形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3226846011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "row": 886,
+      "serial": 880,
+      "keyword": "tangle free jewelry travel case",
+      "direction_key": "tangle free jewelry travel case | tangle-free jewelry organizer case",
+      "values": [
+        880,
+        "tangle free jewelry travel case | tangle-free jewelry organizer case",
+        "tangle free jewelry travel case",
+        "防缠绕珠宝旅行收纳盒",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=11676; search_result_top3_pages_new_product_3m_count_share=17; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 11676；新品数占比 17%；收纳产品形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3888531；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        9
+      ],
+      "row": 887,
+      "serial": 881,
+      "keyword": "ring protector",
+      "direction_key": "ring protector | ring protection guard",
+      "values": [
+        881,
+        "ring protector | ring protection guard",
+        "ring protector",
+        "戒指保护套",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=7950; search_result_top3_pages_new_product_3m_count_share=21; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 7950；新品数占比 21%；珠宝辅助用品。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=21572176011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        10
+      ],
+      "row": 888,
+      "serial": 882,
+      "keyword": "￼bedazzling kit",
+      "direction_key": "bedazzling kit | rhinestone bedazzle craft kit",
+      "values": [
+        882,
+        "bedazzling kit | rhinestone bedazzle craft kit",
+        "￼bedazzling kit",
+        "手工镶钻装饰套件",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=35520; search_result_top3_pages_new_product_3m_count_share=16; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 35520；新品数占比 16%；手工套件形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=12899401；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        11
+      ],
+      "row": 889,
+      "serial": 883,
+      "keyword": "diamond art pen",
+      "direction_key": "diamond art pen | diamond painting pen",
+      "values": [
+        883,
+        "diamond art pen | diamond painting pen",
+        "diamond art pen",
+        "钻石画点钻笔",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=137205; search_result_top3_pages_new_product_3m_count_share=16; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 137205；新品数占比 16%；手工工具形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=23542713011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        12
+      ],
+      "row": 890,
+      "serial": 884,
+      "keyword": "diamond art sealer",
+      "direction_key": "diamond art sealer | diamond painting sealer",
+      "values": [
+        884,
+        "diamond art sealer | diamond painting sealer",
+        "diamond art sealer",
+        "钻石画封层胶",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=71006; search_result_top3_pages_new_product_3m_count_share=39; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 71006；新品数占比 39%；胶黏/化学材料与运输要求待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=23542713011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        13
+      ],
+      "row": 891,
+      "serial": 885,
+      "keyword": "bead art",
+      "direction_key": "bead art | bead art craft material",
+      "values": [
+        885,
+        "bead art | bead art craft material",
+        "bead art",
+        "串珠艺术材料",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=31741; search_result_top3_pages_new_product_3m_count_share=16; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 31741；新品数占比 16%；与钻石画工具分开的串珠材料形态。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=23542713011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        14
+      ],
+      "row": 892,
+      "serial": 886,
+      "keyword": "key covers caps",
+      "direction_key": "key covers caps | keyboard key cover caps",
+      "values": [
+        886,
+        "key covers caps | keyboard key cover caps",
+        "key covers caps",
+        "键盘按键保护帽",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=15370; search_result_top3_pages_new_product_3m_count_share=16.05; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 15370；新品数占比 16.05%；键盘配件形态与兼容性待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=36818458011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        15
+      ],
+      "row": 893,
+      "serial": 887,
+      "keyword": "3d pen",
+      "direction_key": "3d pen | handheld 3d printing pen",
+      "values": [
+        887,
+        "3d pen | handheld 3d printing pen",
+        "3d pen",
+        "3D打印笔",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=179113; search_result_top3_pages_new_product_3m_count_share=16.16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 179113；新品数占比 16.16%；带电及儿童使用安全待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=8481419011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        16
+      ],
+      "row": 894,
+      "serial": 888,
+      "keyword": "window vacuum",
+      "direction_key": "window vacuum | electric window vacuum cleaner",
+      "values": [
+        888,
+        "window vacuum | electric window vacuum cleaner",
+        "window vacuum",
+        "电动窗户吸水器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=27092; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 27092；新品数占比 17%；带电家居设备安全待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=2245500011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        17
+      ],
+      "row": 895,
+      "serial": 889,
+      "keyword": "bat boxes for outside",
+      "direction_key": "bat boxes for outside | outdoor bat house",
+      "values": [
+        889,
+        "bat boxes for outside | outdoor bat house",
+        "bat boxes for outside",
+        "户外蝙蝠屋",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=2865; search_result_top3_pages_new_product_3m_count_share=16; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 2865；新品数占比 16%；野生动物使用与材料合规待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3480654011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        18
+      ],
+      "row": 896,
+      "serial": 890,
+      "keyword": "ceramic flowers for bees",
+      "direction_key": "ceramic flowers for bees | ceramic bee watering flowers",
+      "values": [
+        890,
+        "ceramic flowers for bees | ceramic bee watering flowers",
+        "ceramic flowers for bees",
+        "蜜蜂陶瓷花饮水器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=4094; search_result_top3_pages_new_product_3m_count_share=32; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 4094；新品数占比 32%；园艺/授粉辅助用品。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3480656011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        19
+      ],
+      "row": 897,
+      "serial": 891,
+      "keyword": "fish tank cleaner vacuum",
+      "direction_key": "fish tank cleaner vacuum | aquarium cleaning vacuum",
+      "values": [
+        891,
+        "fish tank cleaner vacuum | aquarium cleaning vacuum",
+        "fish tank cleaner vacuum",
+        "鱼缸清洁吸污器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=13308; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 13308；新品数占比 17%；水族动物使用安全与电动形态待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3048855011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        20
+      ],
+      "row": 898,
+      "serial": 892,
+      "keyword": "chicken coop",
+      "direction_key": "chicken coop | backyard chicken coop",
+      "values": [
+        892,
+        "chicken coop | backyard chicken coop",
+        "chicken coop",
+        "后院鸡舍",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=205471; search_result_top3_pages_new_product_3m_count_share=19; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 205471；新品数占比 19%；大型动物设施与运输履约待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=4619365011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        21
+      ],
+      "row": 899,
+      "serial": 893,
+      "keyword": "chicken water heater",
+      "direction_key": "chicken water heater | poultry water heater",
+      "values": [
+        893,
+        "chicken water heater | poultry water heater",
+        "chicken water heater",
+        "鸡饮水加热器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=31490; search_result_top3_pages_new_product_3m_count_share=18; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 31490；新品数占比 18%；带电/加热及动物使用安全待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=4619365011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        22
+      ],
+      "row": 900,
+      "serial": 894,
+      "keyword": "automatic chicken coop door",
+      "direction_key": "automatic chicken coop door | automatic poultry coop door",
+      "values": [
+        894,
+        "automatic chicken coop door | automatic poultry coop door",
+        "automatic chicken coop door",
+        "自动鸡舍门",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=82250; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 82250；新品数占比 17%；带电/动物安全与户外耐候待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=4619367011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        23
+      ],
+      "row": 901,
+      "serial": 895,
+      "keyword": "edger lawn tool",
+      "direction_key": "lawn edger | manual lawn edging tool",
+      "values": [
+        895,
+        "lawn edger | manual lawn edging tool",
+        "edger lawn tool",
+        "草坪修边工具",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=50599; search_result_top3_pages_new_product_3m_count_share=17; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 50599；新品数占比 17%；园艺工具形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=135353011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        24
+      ],
+      "row": 902,
+      "serial": 896,
+      "keyword": "walnut picker upper",
+      "direction_key": "walnut picker upper | rolling walnut picker tool",
+      "values": [
+        896,
+        "walnut picker upper | rolling walnut picker tool",
+        "walnut picker upper",
+        "滚筒式核桃拾取器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=17194; search_result_top3_pages_new_product_3m_count_share=17; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 17194；新品数占比 17%；园艺手工具。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=128068011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        25
+      ],
+      "row": 903,
+      "serial": 897,
+      "keyword": "gutter cleaning tools from the ground",
+      "direction_key": "gutter cleaning tools from the ground | ground-level gutter cleaning tool",
+      "values": [
+        897,
+        "gutter cleaning tools from the ground | ground-level gutter cleaning tool",
+        "gutter cleaning tools from the ground",
+        "地面操作排水槽清洁工具",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=28565; search_result_top3_pages_new_product_3m_count_share=18; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 28565；新品数占比 18%；非电动延长工具形态。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3480705011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        26
+      ],
+      "row": 904,
+      "serial": 898,
+      "keyword": "gutter scoop cleaning tool",
+      "direction_key": "gutter scoop cleaning tool | gutter debris scoop",
+      "values": [
+        898,
+        "gutter scoop cleaning tool | gutter debris scoop",
+        "gutter scoop cleaning tool",
+        "排水槽铲式清洁工具",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=1490; search_result_top3_pages_new_product_3m_count_share=16; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 1490；新品数占比 16%；手工具形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3480705011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        27
+      ],
+      "row": 905,
+      "serial": 899,
+      "keyword": "gutter brush",
+      "direction_key": "gutter brush | rain gutter brush",
+      "values": [
+        899,
+        "gutter brush | rain gutter brush",
+        "gutter brush",
+        "排水槽刷",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=10838; search_result_top3_pages_new_product_3m_count_share=16; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 10838；新品数占比 16%；清洁刷形态清晰。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=3480705011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        28
+      ],
+      "row": 906,
+      "serial": 900,
+      "keyword": "windshield chip repair kit",
+      "direction_key": "windshield chip repair kit | automotive windshield chip repair kit",
+      "values": [
+        900,
+        "windshield chip repair kit | automotive windshield chip repair kit",
+        "windshield chip repair kit",
+        "汽车挡风玻璃裂纹修复套件",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=160542; search_result_top3_pages_new_product_3m_count_share=45; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 160542；新品数占比 45%；化学材料、修复声明与汽车安全责任待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=15707241；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        29
+      ],
+      "row": 907,
+      "serial": 901,
+      "keyword": "savings challenge book",
+      "direction_key": "savings challenge book | savings challenge planner book",
+      "values": [
+        901,
+        "savings challenge book | savings challenge planner book",
+        "savings challenge book",
+        "存钱挑战规划本",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=100394; search_result_top3_pages_new_product_3m_count_share=31; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 100394；新品数占比 31%；纸质规划用品。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=705338011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        30
+      ],
+      "row": 908,
+      "serial": 902,
+      "keyword": "lockable savings notebook",
+      "direction_key": "lockable savings notebook | lockable money-saving notebook",
+      "values": [
+        902,
+        "lockable savings notebook | lockable money-saving notebook",
+        "lockable savings notebook",
+        "带锁存钱笔记本",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=31441; search_result_top3_pages_new_product_3m_count_share=21; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 31441；新品数占比 21%；纸质收纳/规划用品。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=705338011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        31
+      ],
+      "row": 909,
+      "serial": 903,
+      "keyword": "coupon book",
+      "direction_key": "coupon book | coupon organizer book",
+      "values": [
+        903,
+        "coupon book | coupon organizer book",
+        "coupon book",
+        "优惠券收纳册",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=2548; search_result_top3_pages_new_product_3m_count_share=17.46; 状态=规则筛选达标，待复核",
+        "待复核",
+        "MSV 2548；新品数占比 17.46%；纸质收纳用品。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=1069668；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        32
+      ],
+      "row": 910,
+      "serial": 904,
+      "keyword": "glowscape drawing board for wall",
+      "direction_key": "glowscape drawing board for wall | wall-mounted led drawing board",
+      "values": [
+        904,
+        "glowscape drawing board for wall | wall-mounted led drawing board",
+        "glowscape drawing board for wall",
+        "墙面发光绘画板",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=18016; search_result_top3_pages_new_product_3m_count_share=18; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 18016；新品数占比 18%；LED/儿童使用安全待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=1069296；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        33
+      ],
+      "row": 911,
+      "serial": 905,
+      "keyword": "propane detector",
+      "direction_key": "propane detector | propane gas detector",
+      "values": [
+        905,
+        "propane detector | propane gas detector",
+        "propane detector",
+        "丙烷气体探测器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=15977; search_result_top3_pages_new_product_3m_count_share=21; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 15977；新品数占比 21%；安全器材认证与责任要求待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=21580671011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        34
+      ],
+      "row": 912,
+      "serial": 906,
+      "keyword": "hvlp paint sprayer",
+      "direction_key": "hvlp paint sprayer | hvlp automotive paint sprayer",
+      "values": [
+        906,
+        "hvlp paint sprayer | hvlp automotive paint sprayer",
+        "hvlp paint sprayer",
+        "HVLP喷漆枪",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=23613; search_result_top3_pages_new_product_3m_count_share=18; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 23613；新品数占比 18%；带电/喷涂化学品与压力安全待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=15707181；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        35
+      ],
+      "row": 913,
+      "serial": 907,
+      "keyword": "cordless staple gun",
+      "direction_key": "cordless staple gun | cordless electric staple gun",
+      "values": [
+        907,
+        "cordless staple gun | cordless electric staple gun",
+        "cordless staple gun",
+        "无线电动订书枪",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=9022; search_result_top3_pages_new_product_3m_count_share=20; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 9022；新品数占比 20%；带电工具与电池安全待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=553388；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        36
+      ],
+      "row": 914,
+      "serial": 908,
+      "keyword": "wire stripping machine",
+      "direction_key": "wire stripping machine | electric wire stripping machine",
+      "values": [
+        908,
+        "wire stripping machine | electric wire stripping machine",
+        "wire stripping machine",
+        "电线剥皮机",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=25130; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 25130；新品数占比 17%；带电/工业机械安全待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=553398；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        37
+      ],
+      "row": 915,
+      "serial": 909,
+      "keyword": "hard boiled egg peeler",
+      "direction_key": "egg peeler tool for hard boiled eggs | manual boiled egg peeler",
+      "values": [
+        909,
+        "egg peeler tool for hard boiled eggs | manual boiled egg peeler",
+        "hard boiled egg peeler",
+        "水煮蛋剥壳工具",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=26164; search_result_top3_pages_new_product_3m_count_share=24; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 26164；新品数占比 24%；食品接触材料待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=1090754；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        38
+      ],
+      "row": 916,
+      "serial": 910,
+      "keyword": "cookie press",
+      "direction_key": "cookie press | manual cookie press",
+      "values": [
+        910,
+        "cookie press | manual cookie press",
+        "cookie press",
+        "手动曲奇挤压器",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=60628; search_result_top3_pages_new_product_3m_count_share=49; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 60628；新品数占比 49%；食品接触材料待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=678530011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        39
+      ],
+      "row": 917,
+      "serial": 911,
+      "keyword": "hand pie molds",
+      "direction_key": "hand pie molds | hand pie press mold",
+      "values": [
+        911,
+        "hand pie molds | hand pie press mold",
+        "hand pie molds",
+        "手工派压模",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=19106; search_result_top3_pages_new_product_3m_count_share=34; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 19106；新品数占比 34%；食品接触材料待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=678530011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        40
+      ],
+      "row": 918,
+      "serial": 912,
+      "keyword": "mooncake mold",
+      "direction_key": "mooncake mold | moon cake press mold",
+      "values": [
+        912,
+        "mooncake mold | moon cake press mold",
+        "mooncake mold",
+        "月饼模具",
+        "2026-10-28 06:35:51",
+        "2026-10-28 06:35:51",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=49982; search_result_top3_pages_new_product_3m_count_share=47; 状态=数值通过但待验证",
+        "待复核",
+        "MSV 49982；新品数占比 47%；食品接触材料与节令峰值待验证。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T06:35:51+08:00；node_id=678530011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    }
+  ],
+  "status": "imported",
+  "database_written": true,
+  "authorization": "当前自动任务明确授权导入本轮全部实际查询方向；内部预览后执行，不要求再次批准",
+  "unchanged_package_parts": 12,
+  "old_xml_rows_unchanged": 878,
+  "old_serials_unchanged": true,
+  "all_keys_unique": true,
+  "typed_dates_verified": true,
+  "product_and_supply_sheets_unchanged": true,
+  "database_sha256_after": "34ca215ef9b4d3306a3256127c906d845df4f0fac134e48306cb18f7ce77d7d7",
+  "imported": 40,
+  "written_rows": [
+    879,
+    918
+  ],
+  "fixed_serials": [
+    873,
+    912
+  ],
+  "backup": "E:\\10.5-脚本\\output\\direction-20261028-run2\\database-before-import.xlsx",
+  "completed_at": "2026-10-28T06:40:27.603015+08:00",
+  "post_import_correction": {
+    "direction_key": "mooncake mold | moon cake press mold",
+    "status": "避雷",
+    "reason": "明显节令/季节方向，按排除规则剔除",
+    "database_sha256_after_correction": "799a5a0a4cb3f8de4b38b2b73bc26a24c0200813040518545a4565f8629c7f7b"
+  }
+}

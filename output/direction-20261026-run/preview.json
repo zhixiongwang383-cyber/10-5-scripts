@@ -1,0 +1,560 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "input": "E:\\10.5-脚本\\output\\direction-20261026-run\\final-records.json",
+  "input_sha256": "af28f9d3f6a3bbc901858474617a97bd444c3c9f6f93003aedcf967972a18ed7",
+  "source_call_requirement": "actual Sorftime US result with attributable time; supplied final records reviewed by parent",
+  "preview_time": "2026-10-27T01:32:54.224524+08:00",
+  "rolling_cutoff": "2026-10-26T01:32:54.224524+08:00",
+  "database_sha256_before": "6c860d9e2dba9e42f910de2be4fd01de29f4e8aa9105c39a66413f0e1f52dbbd",
+  "source_rows": 16,
+  "preview": [
+    {
+      "候选编号": [
+        1
+      ],
+      "导入动作": "新增",
+      "标准方向键": "sea glass | decorative sea glass vase filler / craft material",
+      "方向原词": "sea glass",
+      "中文翻译": "装饰海玻璃（花瓶填充/手工材料）",
+      "调用时间": "2026-10-27T01:16:47+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "Sorftime 同一关键词前三页近3个月新品数占比17.00%，月搜索量38913；未命中历史精确词或明显禁用形态。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        2
+      ],
+      "导入动作": "新增",
+      "标准方向键": "skeleton fish | aquarium skeleton fish ornament",
+      "方向原词": "skeleton fish",
+      "中文翻译": "水族箱骷髅鱼装饰",
+      "调用时间": "2026-10-26T13:47:17+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "Sorftime 同一关键词前三页近3个月新品数占比18.00%，月搜索量22784；关键词未明确节日或年份限定，仍需复核装饰用途及知识产权。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        3
+      ],
+      "导入动作": "新增",
+      "标准方向键": "can opener smooth edge | manual smooth-edge can opener",
+      "方向原词": "can opener smooth edge",
+      "中文翻译": "手动平滑边缘开罐器",
+      "调用时间": "2026-10-26T13:42:55+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "Sorftime 同一关键词前三页近3个月新品数占比16.00%，月搜索量31887；具体形态为手动平滑边缘开罐器，未使用电池/无线产品例外。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        4
+      ],
+      "导入动作": "新增",
+      "标准方向键": "electric can opener | electric or battery can opener",
+      "方向原词": "electric can opener",
+      "中文翻译": "电动/电池开罐器",
+      "调用时间": "2026-10-26T13:42:55+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但产品为电池/电动形态；当前未核实电池、运输和电子合规文件，不计入达标数。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "新增",
+      "标准方向键": "squishy filling | squishy filler material",
+      "方向原词": "squishy filling",
+      "中文翻译": "解压玩具填充材料",
+      "调用时间": "2026-10-27T01:17:57+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但原关键词用途不明确，可能对应儿童/玩具填充物；未核实真实产品形态和CPSC要求，不计入达标数。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        6
+      ],
+      "导入动作": "新增",
+      "标准方向键": "hump | unspecified industrial product form",
+      "方向原词": "hump",
+      "中文翻译": "hump（产品形态不明）",
+      "调用时间": "2026-10-26T13:43:49+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但关键词无法从Sorftime返回内容确定具体产品形态、用途或合规边界，保留缺口不猜算。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        7
+      ],
+      "导入动作": "新增",
+      "标准方向键": "shrink wrap for boats | boat shrink wrap",
+      "方向原词": "shrink wrap for boats",
+      "中文翻译": "船只收缩膜",
+      "调用时间": "2026-10-26T13:43:49+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但船只收缩膜主要对应季节性越冬/封存用途，命中明显季节性排除。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "halloween wine glass | halloween wine glass marker/charm",
+      "方向原词": "halloween wine glass",
+      "中文翻译": "万圣节酒杯标记/挂饰",
+      "调用时间": "2026-10-26T13:42:55+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但关键词明确为Halloween节日用途，跳过后续准入。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：halloween wine glass",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        9
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dancing skeleton aquarium bubbler | halloween skeleton aquarium bubbler",
+      "方向原词": "dancing skeleton aquarium bubbler",
+      "中文翻译": "骷髅舞动水族箱气泡装饰",
+      "调用时间": "2026-10-26T13:47:17+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但dancing skeleton主题为明显Halloween/节日装饰意图，跳过后续准入。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "furniture lifting straps | furniture moving lifting straps",
+      "方向原词": "furniture lifting straps",
+      "中文翻译": "家具搬运抬升带",
+      "调用时间": "2026-10-26T13:43:49+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中已有moving straps/搬运带历史方向，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史 moving straps / 搬运带方向明显同义",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "kumihimo disk | kumihimo disk",
+      "方向原词": "kumihimo disk",
+      "中文翻译": "Kumihimo编绳盘",
+      "调用时间": "2026-10-27T01:08:11+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但标准词命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史kumihimo方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "flower arranging grid | flower arranging grid",
+      "方向原词": "flower arranging grid",
+      "中文翻译": "插花固定网格",
+      "调用时间": "2026-10-27T01:17:57+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第553行：flower arranging grid；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        13
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "magnetic glass cleaner | aquarium magnetic glass cleaner",
+      "方向原词": "magnetic glass cleaner",
+      "中文翻译": "水族箱磁力玻璃清洁器",
+      "调用时间": "2026-10-26T13:47:17+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史magnetic glass cleaner/水族箱玻璃清洁器方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "fish tank cleaner vacuum | aquarium gravel cleaner vacuum",
+      "方向原词": "fish tank cleaner vacuum",
+      "中文翻译": "鱼缸清洁吸尘器",
+      "调用时间": "2026-10-26T13:47:17+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史fish tank cleaner vacuum/aquarium gravel cleaner方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "3d fabric poke art kit for adults | 3d fabric poke art kit for adults",
+      "方向原词": "3d fabric poke art kit for adults",
+      "中文翻译": "成人3D布艺戳刺艺术套件",
+      "调用时间": "2026-10-26T13:41:38+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史3d fabric poke art kit方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "glowscape drawing board for wall | wall drawing board",
+      "方向原词": "glowscape drawing board for wall",
+      "中文翻译": "墙面发光绘画板",
+      "调用时间": "2026-10-26T13:41:38+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史glowscape/wall drawing board方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "new_direction_count": 8,
+  "updated": 0,
+  "skipped_count": 8,
+  "non_importable_count": 0,
+  "skipped": [
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "halloween wine glass | halloween wine glass marker/charm",
+      "方向原词": "halloween wine glass",
+      "中文翻译": "万圣节酒杯标记/挂饰",
+      "调用时间": "2026-10-26T13:42:55+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但关键词明确为Halloween节日用途，跳过后续准入。",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：halloween wine glass",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "furniture lifting straps | furniture moving lifting straps",
+      "方向原词": "furniture lifting straps",
+      "中文翻译": "家具搬运抬升带",
+      "调用时间": "2026-10-26T13:43:49+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中已有moving straps/搬运带历史方向，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史 moving straps / 搬运带方向明显同义",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "kumihimo disk | kumihimo disk",
+      "方向原词": "kumihimo disk",
+      "中文翻译": "Kumihimo编绳盘",
+      "调用时间": "2026-10-27T01:08:11+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但标准词命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史kumihimo方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "flower arranging grid | flower arranging grid",
+      "方向原词": "flower arranging grid",
+      "中文翻译": "插花固定网格",
+      "调用时间": "2026-10-27T01:17:57+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第553行：flower arranging grid；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        13
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "magnetic glass cleaner | aquarium magnetic glass cleaner",
+      "方向原词": "magnetic glass cleaner",
+      "中文翻译": "水族箱磁力玻璃清洁器",
+      "调用时间": "2026-10-26T13:47:17+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史magnetic glass cleaner/水族箱玻璃清洁器方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "fish tank cleaner vacuum | aquarium gravel cleaner vacuum",
+      "方向原词": "fish tank cleaner vacuum",
+      "中文翻译": "鱼缸清洁吸尘器",
+      "调用时间": "2026-10-26T13:47:17+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史fish tank cleaner vacuum/aquarium gravel cleaner方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "3d fabric poke art kit for adults | 3d fabric poke art kit for adults",
+      "方向原词": "3d fabric poke art kit for adults",
+      "中文翻译": "成人3D布艺戳刺艺术套件",
+      "调用时间": "2026-10-26T13:41:38+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史3d fabric poke art kit方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "glowscape drawing board for wall | wall drawing board",
+      "方向原词": "glowscape drawing board for wall",
+      "中文翻译": "墙面发光绘画板",
+      "调用时间": "2026-10-26T13:41:38+08:00",
+      "来源技能/脚本": "direction-selection",
+      "最近结果": "数值条件通过，但命中历史研究词集，跳过不更新。",
+      "复查状态": "待复核",
+      "重复检查": "历史glowscape/wall drawing board方向已存在",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "non_importable": [],
+  "records": [
+    {
+      "candidate_ids": [
+        1
+      ],
+      "row": 804,
+      "serial": 798,
+      "keyword": "sea glass",
+      "direction_key": "sea glass | decorative sea glass vase filler / craft material",
+      "values": [
+        798,
+        "sea glass | decorative sea glass vase filler / craft material",
+        "sea glass",
+        "装饰海玻璃（花瓶填充/手工材料）",
+        "2026-10-27 01:16:47",
+        "2026-10-27 01:16:47",
+        "direction-selection",
+        "monthly_search_volume=\"38913\"; search_result_top3_pages_new_product_3m_count_share=\"17.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "Sorftime 同一关键词前三页近3个月新品数占比17.00%，月搜索量38913；未命中历史精确词或明显禁用形态。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-27T01:16:47+08:00；path=Home & Kitchen > Home Décor Products > Vase Fillers；node_id=8149151011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        2
+      ],
+      "row": 805,
+      "serial": 799,
+      "keyword": "skeleton fish",
+      "direction_key": "skeleton fish | aquarium skeleton fish ornament",
+      "values": [
+        799,
+        "skeleton fish | aquarium skeleton fish ornament",
+        "skeleton fish",
+        "水族箱骷髅鱼装饰",
+        "2026-10-26 13:47:17",
+        "2026-10-26 13:47:17",
+        "direction-selection",
+        "monthly_search_volume=\"22784\"; search_result_top3_pages_new_product_3m_count_share=\"18.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "Sorftime 同一关键词前三页近3个月新品数占比18.00%，月搜索量22784；关键词未明确节日或年份限定，仍需复核装饰用途及知识产权。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-26T13:47:17+08:00；path=Pet Supplies > Fish & Aquatic Pets > Aquarium Accessories > Aquarium Décor > Aquarium Décor Thematic Ornaments；node_id=2975452011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        3
+      ],
+      "row": 806,
+      "serial": 800,
+      "keyword": "can opener smooth edge",
+      "direction_key": "can opener smooth edge | manual smooth-edge can opener",
+      "values": [
+        800,
+        "can opener smooth edge | manual smooth-edge can opener",
+        "can opener smooth edge",
+        "手动平滑边缘开罐器",
+        "2026-10-26 13:42:55",
+        "2026-10-26 13:42:55",
+        "direction-selection",
+        "monthly_search_volume=\"31887\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "Sorftime 同一关键词前三页近3个月新品数占比16.00%，月搜索量31887；具体形态为手动平滑边缘开罐器，未使用电池/无线产品例外。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-26T13:42:55+08:00；path=Kitchen & Dining > Kitchen Utensils & Gadgets > Can Openers > Manual Can Openers；node_id=289757；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "row": 807,
+      "serial": 801,
+      "keyword": "electric can opener",
+      "direction_key": "electric can opener | electric or battery can opener",
+      "values": [
+        801,
+        "electric can opener | electric or battery can opener",
+        "electric can opener",
+        "电动/电池开罐器",
+        "2026-10-26 13:42:55",
+        "2026-10-26 13:42:55",
+        "direction-selection",
+        "monthly_search_volume=\"237359\"; search_result_top3_pages_new_product_3m_count_share=\"20.00\"; 状态=REVIEW — 合规/电池与无线分类待核实",
+        "待复核",
+        "数值条件通过，但产品为电池/电动形态；当前未核实电池、运输和电子合规文件，不计入达标数。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-26T13:42:55+08:00；path=Kitchen & Dining > Kitchen Utensils & Gadgets > Can Openers > Manual Can Openers；node_id=289757；page=1；合并同义词：can opener electric / electric can openers / countertop electric can opener / battery operated can opener / smooth edge electric can opener / electric can openers for kitchen / abridor de latas electrico；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        5
+      ],
+      "row": 808,
+      "serial": 802,
+      "keyword": "squishy filling",
+      "direction_key": "squishy filling | squishy filler material",
+      "values": [
+        802,
+        "squishy filling | squishy filler material",
+        "squishy filling",
+        "解压玩具填充材料",
+        "2026-10-27 01:17:57",
+        "2026-10-27 01:17:57",
+        "direction-selection",
+        "monthly_search_volume=\"25401\"; search_result_top3_pages_new_product_3m_count_share=\"18.00\"; 状态=REVIEW — 具体产品形态与儿童合规待核实",
+        "待复核",
+        "数值条件通过，但原关键词用途不明确，可能对应儿童/玩具填充物；未核实真实产品形态和CPSC要求，不计入达标数。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-27T01:17:57+08:00；path=Home & Kitchen > Home Décor Products > Vase Fillers；node_id=8149151011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        6
+      ],
+      "row": 809,
+      "serial": 803,
+      "keyword": "hump",
+      "direction_key": "hump | unspecified industrial product form",
+      "values": [
+        803,
+        "hump | unspecified industrial product form",
+        "hump",
+        "hump（产品形态不明）",
+        "2026-10-26 13:43:49",
+        "2026-10-26 13:43:49",
+        "direction-selection",
+        "monthly_search_volume=\"1083\"; search_result_top3_pages_new_product_3m_count_share=\"15.79\"; 状态=REVIEW — 关键词产品形态不明",
+        "待复核",
+        "数值条件通过，但关键词无法从Sorftime返回内容确定具体产品形态、用途或合规边界，保留缺口不猜算。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-26T13:43:49+08:00；path=Industrial & Scientific > Material Handling Products；node_id=256400011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "row": 810,
+      "serial": 804,
+      "keyword": "shrink wrap for boats",
+      "direction_key": "shrink wrap for boats | boat shrink wrap",
+      "values": [
+        804,
+        "shrink wrap for boats | boat shrink wrap",
+        "shrink wrap for boats",
+        "船只收缩膜",
+        "2026-10-26 13:43:49",
+        "2026-10-26 13:43:49",
+        "direction-selection",
+        "monthly_search_volume=\"13353\"; search_result_top3_pages_new_product_3m_count_share=\"15.79\"; 状态=NOT_ELIGIBLE — 明显季节性/船只越冬用途",
+        "待复核",
+        "数值条件通过，但船只收缩膜主要对应季节性越冬/封存用途，命中明显季节性排除。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-26T13:43:49+08:00；path=Industrial & Scientific > Packaging & Shipping Supplies > Industrial Shrink Wrap Supplies；node_id=256400011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        9
+      ],
+      "row": 811,
+      "serial": 805,
+      "keyword": "dancing skeleton aquarium bubbler",
+      "direction_key": "dancing skeleton aquarium bubbler | halloween skeleton aquarium bubbler",
+      "values": [
+        805,
+        "dancing skeleton aquarium bubbler | halloween skeleton aquarium bubbler",
+        "dancing skeleton aquarium bubbler",
+        "骷髅舞动水族箱气泡装饰",
+        "2026-10-26 13:47:17",
+        "2026-10-26 13:47:17",
+        "direction-selection",
+        "monthly_search_volume=\"7285\"; search_result_top3_pages_new_product_3m_count_share=\"25.00\"; 状态=NOT_ELIGIBLE — 明显节日/万圣节主题",
+        "待复核",
+        "数值条件通过，但dancing skeleton主题为明显Halloween/节日装饰意图，跳过后续准入。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-26T13:47:17+08:00；path=Pet Supplies > Fish & Aquatic Pets > Aquarium Accessories > Aquarium Décor > Aquarium Décor Thematic Ornaments；node_id=2975452011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    }
+  ],
+  "status": "preview_only",
+  "database_written": false,
+  "authorization": "当前自动任务明确授权导入本轮全部实际查询方向；内部预览后执行，不要求再次批准"
+}

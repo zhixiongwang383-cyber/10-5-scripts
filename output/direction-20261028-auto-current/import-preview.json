@@ -1,0 +1,14 @@
+{
+  "automation_id": "5-20",
+  "source_window_end_utc": "2026-10-28T07:50:59.382546+00:00",
+  "window_hours": 24,
+  "source_records": "仅当前轮真实市场调用结果；不重导历史批次",
+  "candidates": [],
+  "new": 0,
+  "updated": 0,
+  "skipped": 0,
+  "non_importable": 0,
+  "database_written": false,
+  "reason": "Sorftime请求被审批策略拒绝，无本轮方向记录",
+  "source_window_start_utc": "2026-10-27T07:50:59.382546+00:00"
+}

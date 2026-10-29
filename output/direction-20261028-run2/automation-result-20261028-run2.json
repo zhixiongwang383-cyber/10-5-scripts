@@ -1,0 +1,31 @@
+{
+  "run_time": "2026-10-28T06:35:51+08:00",
+  "timezone": "Asia/Shanghai",
+  "source": "Sorftime US category_tree + category_keywords pages 1-3",
+  "rules_version": "5.0",
+  "target": 40,
+  "numeric_pass": 40,
+  "found": 20,
+  "pending_verification": 19,
+  "failed_or_excluded": 1,
+  "imported_new": 40,
+  "database_written": true,
+  "hard_gates": {
+    "monthly_search_volume": ">1000",
+    "new_product_count_share": ">15%"
+  },
+  "paused_fields": "not_run",
+  "database_result": {
+    "rows": [
+      879,
+      918
+    ],
+    "serials": [
+      873,
+      912
+    ],
+    "sha256_after": "799a5a0a4cb3f8de4b38b2b73bc26a24c0200813040518545a4565f8629c7f7b"
+  },
+  "notes": "20条形态清晰列规则筛选达标待复核；19条数值通过但涉及带电、食品接触、动物安全、化学材料或安全器材列待验证；1条月饼模具因明显节令/季节属性已标记避雷并不计入方向。 另有47个代表性历史/明显同义/季节/品牌/禁用词在查重与排除阶段跳过。",
+  "history_or_exclusion_skipped": 47
+}

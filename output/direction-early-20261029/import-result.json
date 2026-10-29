@@ -1,0 +1,121 @@
+{
+  "run_date": "2026-10-29",
+  "source": "Sorftime US category_keywords",
+  "rules_version": "5.0",
+  "target": 40,
+  "found": 15,
+  "imported": 15,
+  "remaining": 25,
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "worksheet": "共享查重数据库",
+  "status": "待复核",
+  "pending_verification_from_selected": 0,
+  "failed_total": "not fully reconstructed from transient responses",
+  "rows": [
+    {
+      "serial": 1232,
+      "direction_key": "portable steam cleaner | portable steam cleaner",
+      "keyword": "portable steam cleaner",
+      "chinese": "便携式蒸汽清洁机",
+      "status": "待复核"
+    },
+    {
+      "serial": 1233,
+      "direction_key": "upholstery cleaner machine | upholstery cleaner machine",
+      "keyword": "upholstery cleaner machine",
+      "chinese": "软装布艺清洗机",
+      "status": "待复核"
+    },
+    {
+      "serial": 1234,
+      "direction_key": "carpet shampooer machine | carpet shampooer machine",
+      "keyword": "carpet shampooer machine",
+      "chinese": "地毯清洗机",
+      "status": "待复核"
+    },
+    {
+      "serial": 1235,
+      "direction_key": "clear tarps with grommets | clear tarps with grommets",
+      "keyword": "clear tarps with grommets",
+      "chinese": "带扣眼透明篷布",
+      "status": "待复核"
+    },
+    {
+      "serial": 1236,
+      "direction_key": "diamond art trays | diamond art trays",
+      "keyword": "diamond art trays",
+      "chinese": "钻石画分钻托盘",
+      "status": "待复核"
+    },
+    {
+      "serial": 1237,
+      "direction_key": "nh35 movement | nh35 movement",
+      "keyword": "nh35 movement",
+      "chinese": "NH35机械表机芯",
+      "status": "待复核"
+    },
+    {
+      "serial": 1238,
+      "direction_key": "hinge repair screw & expansion anchor | hinge repair screw & expansion anchor",
+      "keyword": "hinge repair screw & expansion anchor",
+      "chinese": "铰链修复螺丝与膨胀锚栓",
+      "status": "待复核"
+    },
+    {
+      "serial": 1239,
+      "direction_key": "side mirror rain guard | side mirror rain guard",
+      "keyword": "side mirror rain guard",
+      "chinese": "汽车侧后视镜挡雨片",
+      "status": "待复核"
+    },
+    {
+      "serial": 1240,
+      "direction_key": "soda can lids | soda can lids",
+      "keyword": "soda can lids",
+      "chinese": "汽水罐盖",
+      "status": "待复核"
+    },
+    {
+      "serial": 1241,
+      "direction_key": "butter churner hand crank mason jar | butter churner hand crank mason jar",
+      "keyword": "butter churner hand crank mason jar",
+      "chinese": "梅森罐手摇黄油搅拌器",
+      "status": "待复核"
+    },
+    {
+      "serial": 1242,
+      "direction_key": "magic creeper rolling mat | magic creeper rolling mat",
+      "keyword": "magic creeper rolling mat",
+      "chinese": "汽车维修滚动躺垫",
+      "status": "待复核"
+    },
+    {
+      "serial": 1243,
+      "direction_key": "refrigerator handle covers | refrigerator handle covers",
+      "keyword": "refrigerator handle covers",
+      "chinese": "冰箱把手保护套",
+      "status": "待复核"
+    },
+    {
+      "serial": 1244,
+      "direction_key": "package drop box | package drop box",
+      "keyword": "package drop box",
+      "chinese": "包裹投递箱",
+      "status": "待复核"
+    },
+    {
+      "serial": 1245,
+      "direction_key": "mailbox mounting bracket | mailbox mounting bracket",
+      "keyword": "mailbox mounting bracket",
+      "chinese": "信箱安装支架",
+      "status": "待复核"
+    },
+    {
+      "serial": 1246,
+      "direction_key": "car inside windshield cleaner tool | car inside windshield cleaner tool",
+      "keyword": "car inside windshield cleaner tool",
+      "chinese": "汽车内侧挡风玻璃清洁工具",
+      "status": "待复核"
+    }
+  ]
+}

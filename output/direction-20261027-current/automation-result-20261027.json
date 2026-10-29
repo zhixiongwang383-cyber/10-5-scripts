@@ -1,0 +1,52 @@
+{
+  "query_date": "2026-10-27",
+  "found_numeric_pass": 6,
+  "imported": 5,
+  "skipped_existing": 1,
+  "pending_verification": 5,
+  "failed": 0,
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "worksheet": "共享查重数据库",
+  "written": [
+    {
+      "row": 812,
+      "serial": 806,
+      "direction_key": "dumpling box | 饺子收纳盒",
+      "date_type": "datetime"
+    },
+    {
+      "row": 813,
+      "serial": 807,
+      "direction_key": "steam juice extractor | 蒸汽榨汁器",
+      "date_type": "datetime"
+    },
+    {
+      "row": 814,
+      "serial": 808,
+      "direction_key": "kintsugi fabric art kit | 金缮布艺艺术套装",
+      "date_type": "datetime"
+    },
+    {
+      "row": 815,
+      "serial": 809,
+      "direction_key": "mosaic kits for adults | 成人马赛克套装",
+      "date_type": "datetime"
+    },
+    {
+      "row": 816,
+      "serial": 810,
+      "direction_key": "coloring blanket for adults | 成人涂色毯",
+      "date_type": "datetime"
+    }
+  ],
+  "skipped_keys": [
+    "sea glass | 海玻璃工艺材料（与库内 sea glass | decorative sea glass vase filler / craft material 语义重复）"
+  ],
+  "not_run": [
+    "new_product_sales_share",
+    "P1 price/form/competition",
+    "trend"
+  ],
+  "dedupe_correction": "删除刚追加的 sea glass 同义重复行，保留库内既有记录。",
+  "serial_correction": "删除语义重复的sea glass后，将本轮5条新增序号整理为806–810；历史序号未改。"
+}

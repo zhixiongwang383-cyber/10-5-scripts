@@ -1,0 +1,485 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "input": "E:\\10.5-脚本\\output\\direction-20261028-continue4\\final-records.json",
+  "input_sha256": "d55304563f38d40041529a460ece3b081168b980fda1c4327556957f9f7712c4",
+  "source_call_requirement": "actual Sorftime US result with attributable time; supplied final records reviewed by parent",
+  "preview_time": "2026-10-28T11:57:57.439268+08:00",
+  "rolling_cutoff": "2026-10-27T11:57:57.439268+08:00",
+  "database_sha256_before": "4345e2dcd180fc24dc2ec0542a0d4c57275074745123ea4cadb3cbe33ccff1da",
+  "source_rows": 12,
+  "preview": [
+    {
+      "候选编号": [
+        1
+      ],
+      "导入动作": "新增",
+      "标准方向键": "furniture lifting straps | furniture moving lifting straps",
+      "方向原词": "furniture lifting straps",
+      "中文翻译": "家具搬运提升带",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量1239；前三页近3个月新品数占比17.65%；手动搬运带形态清晰，承重与安全标识待复核。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        2
+      ],
+      "导入动作": "新增",
+      "标准方向键": "plastic pallets | reusable plastic pallets",
+      "方向原词": "plastic pallets",
+      "中文翻译": "塑料托盘",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量24041；前三页近3个月新品数占比17.39%；大型承重、材质与运输履约待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        3
+      ],
+      "导入动作": "新增",
+      "标准方向键": "digital picture frames | digital photo frame",
+      "方向原词": "digital picture frames",
+      "中文翻译": "数字相框",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量31107；前三页近3个月新品数占比16.84%；带电、屏幕与软件/隐私功能待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        4
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gas cooktop | gas stove top",
+      "方向原词": "gas cooktop",
+      "中文翻译": "燃气灶台",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量5642；前三页近3个月新品数占比19.57%；燃气器具安全、安装与认证待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "新增",
+      "标准方向键": "ice ball maker | ice ball mold",
+      "方向原词": "ice ball maker",
+      "中文翻译": "冰球模具",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量36506；前三页近3个月新品数占比16%；冰球模具形态清晰，食品接触材质待复核。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        6
+      ],
+      "导入动作": "新增",
+      "标准方向键": "clear ice cube maker | clear ice cube mold",
+      "方向原词": "clear ice cube maker",
+      "中文翻译": "透明冰块模具",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量25367；前三页近3个月新品数占比17%；关键词可能混合模具与制冰机，产品形态待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        7
+      ],
+      "导入动作": "新增",
+      "标准方向键": "portable ice maker | portable ice making machine",
+      "方向原词": "portable ice maker",
+      "中文翻译": "便携式制冰机",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量35461；前三页近3个月新品数占比30.53%；带电、制冷、食品接触与重货履约待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "新增",
+      "标准方向键": "commercial ice maker | commercial ice making machine",
+      "方向原词": "commercial ice maker",
+      "中文翻译": "商用制冰机",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量33196；前三页近3个月新品数占比20%；商用电器、安装与食品接触合规待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        9
+      ],
+      "导入动作": "新增",
+      "标准方向键": "crushed ice maker | crushed ice machine",
+      "方向原词": "crushed ice maker",
+      "中文翻译": "碎冰机",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量48366；前三页近3个月新品数占比26.44%；带电、刀具/制冷结构及食品接触待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "新增",
+      "标准方向键": "self-cleaning countertop ice maker | self-cleaning countertop ice making machine",
+      "方向原词": "self-cleaning countertop ice makers",
+      "中文翻译": "自清洁台式制冰机",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量24788；前三页近3个月新品数占比30%；带电、制冷与清洁功能宣称待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "新增",
+      "标准方向键": "portable range hood | portable kitchen range hood",
+      "方向原词": "portable range hood",
+      "中文翻译": "便携式厨房抽油烟机",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量30005；前三页近3个月新品数占比18.82%；带电、排风性能与厨房安全认证待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "新增",
+      "标准方向键": "portable kitchen exhaust fan | portable exhaust fan for kitchen",
+      "方向原词": "portable exhaust fan for kitchen",
+      "中文翻译": "便携式厨房排风扇",
+      "调用时间": "2026-10-28T11:55:11+08:00",
+      "来源技能/脚本": "direction-selection V5.0 (Sorftime US category_keywords)",
+      "最近结果": "月搜索量4972；前三页近3个月新品数占比16.67%；带电、排风性能与厨房使用安全待核实。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "new_direction_count": 12,
+  "updated": 0,
+  "skipped_count": 0,
+  "non_importable_count": 0,
+  "skipped": [],
+  "non_importable": [],
+  "records": [
+    {
+      "candidate_ids": [
+        1
+      ],
+      "row": 1002,
+      "serial": 996,
+      "keyword": "furniture lifting straps",
+      "direction_key": "furniture lifting straps | furniture moving lifting straps",
+      "values": [
+        996,
+        "furniture lifting straps | furniture moving lifting straps",
+        "furniture lifting straps",
+        "家具搬运提升带",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=1239; search_result_top3_pages_new_product_3m_count_share=17.65; 状态=规则筛选达标，待复核",
+        "待复核",
+        "月搜索量1239；前三页近3个月新品数占比17.65%；手动搬运带形态清晰，承重与安全标识待复核。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=256400011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        2
+      ],
+      "row": 1003,
+      "serial": 997,
+      "keyword": "plastic pallets",
+      "direction_key": "plastic pallets | reusable plastic pallets",
+      "values": [
+        997,
+        "plastic pallets | reusable plastic pallets",
+        "plastic pallets",
+        "塑料托盘",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=24041; search_result_top3_pages_new_product_3m_count_share=17.39; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量24041；前三页近3个月新品数占比17.39%；大型承重、材质与运输履约待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=256384011；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        3
+      ],
+      "row": 1004,
+      "serial": 998,
+      "keyword": "digital picture frames",
+      "direction_key": "digital picture frames | digital photo frame",
+      "values": [
+        998,
+        "digital picture frames | digital photo frame",
+        "digital picture frames",
+        "数字相框",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=31107; search_result_top3_pages_new_product_3m_count_share=16.84; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量31107；前三页近3个月新品数占比16.84%；带电、屏幕与软件/隐私功能待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=525460；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "row": 1005,
+      "serial": 999,
+      "keyword": "gas cooktop",
+      "direction_key": "gas cooktop | gas stove top",
+      "values": [
+        999,
+        "gas cooktop | gas stove top",
+        "gas cooktop",
+        "燃气灶台",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=5642; search_result_top3_pages_new_product_3m_count_share=19.57; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量5642；前三页近3个月新品数占比19.57%；燃气器具安全、安装与认证待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=3741261；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        5
+      ],
+      "row": 1006,
+      "serial": 1000,
+      "keyword": "ice ball maker",
+      "direction_key": "ice ball maker | ice ball mold",
+      "values": [
+        1000,
+        "ice ball maker | ice ball mold",
+        "ice ball maker",
+        "冰球模具",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=36506; search_result_top3_pages_new_product_3m_count_share=16; 状态=规则筛选达标，待复核",
+        "待复核",
+        "月搜索量36506；前三页近3个月新品数占比16%；冰球模具形态清晰，食品接触材质待复核。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=2399939011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        6
+      ],
+      "row": 1007,
+      "serial": 1001,
+      "keyword": "clear ice cube maker",
+      "direction_key": "clear ice cube maker | clear ice cube mold",
+      "values": [
+        1001,
+        "clear ice cube maker | clear ice cube mold",
+        "clear ice cube maker",
+        "透明冰块模具",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=25367; search_result_top3_pages_new_product_3m_count_share=17; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量25367；前三页近3个月新品数占比17%；关键词可能混合模具与制冰机，产品形态待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=2399939011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "row": 1008,
+      "serial": 1002,
+      "keyword": "portable ice maker",
+      "direction_key": "portable ice maker | portable ice making machine",
+      "values": [
+        1002,
+        "portable ice maker | portable ice making machine",
+        "portable ice maker",
+        "便携式制冰机",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=35461; search_result_top3_pages_new_product_3m_count_share=30.53; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量35461；前三页近3个月新品数占比30.53%；带电、制冷、食品接触与重货履约待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=2399939011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "row": 1009,
+      "serial": 1003,
+      "keyword": "commercial ice maker",
+      "direction_key": "commercial ice maker | commercial ice making machine",
+      "values": [
+        1003,
+        "commercial ice maker | commercial ice making machine",
+        "commercial ice maker",
+        "商用制冰机",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=33196; search_result_top3_pages_new_product_3m_count_share=20; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量33196；前三页近3个月新品数占比20%；商用电器、安装与食品接触合规待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=2399939011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        9
+      ],
+      "row": 1010,
+      "serial": 1004,
+      "keyword": "crushed ice maker",
+      "direction_key": "crushed ice maker | crushed ice machine",
+      "values": [
+        1004,
+        "crushed ice maker | crushed ice machine",
+        "crushed ice maker",
+        "碎冰机",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=48366; search_result_top3_pages_new_product_3m_count_share=26.44; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量48366；前三页近3个月新品数占比26.44%；带电、刀具/制冷结构及食品接触待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=2399939011；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        10
+      ],
+      "row": 1011,
+      "serial": 1005,
+      "keyword": "self-cleaning countertop ice makers",
+      "direction_key": "self-cleaning countertop ice maker | self-cleaning countertop ice making machine",
+      "values": [
+        1005,
+        "self-cleaning countertop ice maker | self-cleaning countertop ice making machine",
+        "self-cleaning countertop ice makers",
+        "自清洁台式制冰机",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=24788; search_result_top3_pages_new_product_3m_count_share=30; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量24788；前三页近3个月新品数占比30%；带电、制冷与清洁功能宣称待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=2399939011；page=3；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        11
+      ],
+      "row": 1012,
+      "serial": 1006,
+      "keyword": "portable range hood",
+      "direction_key": "portable range hood | portable kitchen range hood",
+      "values": [
+        1006,
+        "portable range hood | portable kitchen range hood",
+        "portable range hood",
+        "便携式厨房抽油烟机",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=30005; search_result_top3_pages_new_product_3m_count_share=18.82; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量30005；前三页近3个月新品数占比18.82%；带电、排风性能与厨房安全认证待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=3741441；page=1；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        12
+      ],
+      "row": 1013,
+      "serial": 1007,
+      "keyword": "portable exhaust fan for kitchen",
+      "direction_key": "portable kitchen exhaust fan | portable exhaust fan for kitchen",
+      "values": [
+        1007,
+        "portable kitchen exhaust fan | portable exhaust fan for kitchen",
+        "portable exhaust fan for kitchen",
+        "便携式厨房排风扇",
+        "2026-10-28 11:55:11",
+        "2026-10-28 11:55:11",
+        "direction-selection V5.0 (Sorftime US category_keywords)",
+        "monthly_search_volume=4972; search_result_top3_pages_new_product_3m_count_share=16.67; 状态=数值通过但待验证",
+        "待复核",
+        "月搜索量4972；前三页近3个月新品数占比16.67%；带电、排风性能与厨房使用安全待核实。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US；2026-10-28T11:55:11+08:00；node_id=3741441；page=2；本轮仅执行月搜索量>1000及前三页近3个月新品数占比>15%的数值条件"
+      ]
+    }
+  ],
+  "status": "imported",
+  "database_written": true,
+  "authorization": "当前自动任务明确授权导入本轮全部实际查询方向；内部预览后执行，不要求再次批准",
+  "unchanged_package_parts": 12,
+  "old_xml_rows_unchanged": 1001,
+  "old_serials_unchanged": true,
+  "all_keys_unique": true,
+  "typed_dates_verified": true,
+  "product_and_supply_sheets_unchanged": true,
+  "database_sha256_after": "79593e3879814d860920530e87674697097bf4dac28dbe01936151da2644bb92",
+  "imported": 12,
+  "written_rows": [
+    1002,
+    1013
+  ],
+  "fixed_serials": [
+    996,
+    1007
+  ],
+  "backup": "E:\\10.5-脚本\\output\\direction-20261028-continue4\\database-before-import.xlsx",
+  "completed_at": "2026-10-28T11:57:58.221312+08:00"
+}

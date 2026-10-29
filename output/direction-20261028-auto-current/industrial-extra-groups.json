@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "keyword": "v shaped double sided hanger",
+      "monthly_search_volume": "2434",
+      "search_result_top3_pages_new_product_3m_count_share": "50.00",
+      "node_id": "8615562011",
+      "page": 1,
+      "path": "Clothing, Shoes & Jewelry > Retail Clothing & Garment Racks",
+      "query_date": "2026-10-28T08:34:27.365Z",
+      "request_started_at": "2026-10-28T08:34:23.512Z",
+      "direction_key": "v shaped double sided hanger | v shaped double sided garment hanger",
+      "chinese": "V形双面衣架",
+      "admission_status": "EXCELLENT_CASE",
+      "eligible_for_count": true,
+      "database_status": "待复核",
+      "reason": "月搜索量严格大于1000；Sorftime同一关键词前三页近3个月新品数占比严格大于15%；V形双面结构明确，未命中历史同义。",
+      "gate_results": {"monthly_search_volume":"pass","new_product_count":"pass","new_product_sales_share":"not_run","p1_prices":"not_run","p1_same_form_count":"not_run","rating_competition":"not_run","keyword_trends":"not_run"}
+    },
+    {
+      "keyword": "foldable shopping bag with wheels",
+      "monthly_search_volume": "5472",
+      "search_result_top3_pages_new_product_3m_count_share": "25.00",
+      "node_id": "8615585011",
+      "page": 2,
+      "path": "Industrial & Scientific > Retail Shopping Carts",
+      "query_date": "2026-10-28T08:37:05.634Z",
+      "request_started_at": "2026-10-28T08:36:46.821Z",
+      "direction_key": "foldable shopping bag with wheels | foldable rolling grocery bag",
+      "chinese": "折叠带轮购物袋",
+      "admission_status": "EXCELLENT_CASE",
+      "eligible_for_count": true,
+      "database_status": "待复核",
+      "reason": "月搜索量严格大于1000；Sorftime同一关键词前三页近3个月新品数占比严格大于15%；折叠与带轮结构明确，未命中历史同义。相关词rolling grocery bag与expandable grocery trolley未合并，原指标另存。",
+      "related_terms": ["rolling grocery bag","expandable grocery trolley","expandable grocery trolley with wheels"],
+      "gate_results": {"monthly_search_volume":"pass","new_product_count":"pass","new_product_sales_share":"not_run","p1_prices":"not_run","p1_same_form_count":"not_run","rating_competition":"not_run","keyword_trends":"not_run"}
+    }
+  ]
+}

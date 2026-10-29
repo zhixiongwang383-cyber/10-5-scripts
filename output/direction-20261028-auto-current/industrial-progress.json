@@ -1,0 +1,212 @@
+{
+  "keyword_page_requests": 166,
+  "unique_node_pages": 163,
+  "category_tree_requests": 17,
+  "returned_keyword_records": 796,
+  "unique_keywords": 781,
+  "qualified": 0,
+  "pending_direction_groups": 3,
+  "screening_counts": {
+    "NOT_QUALIFIED": 560,
+    "SKIP_HISTORY": 168,
+    "REVIEW": 4,
+    "NOT_ELIGIBLE": 49
+  },
+  "seed": 2173816160,
+  "scope": "已完成本次选定节点分页；还有未选叶节点及其他分支，非全类目耗尽",
+  "remaining_random_leaf_nodes": [
+    {
+      "category_name": "Wing Knobs",
+      "node_id": "979125011"
+    },
+    {
+      "category_name": "Four Arm Knobs",
+      "node_id": "16412831"
+    },
+    {
+      "category_name": "Retail Shoe Displays & Racks",
+      "node_id": "8615567011"
+    },
+    {
+      "category_name": "Thread Locking Inserts",
+      "node_id": "17290529011"
+    },
+    {
+      "category_name": "Industrial Labels",
+      "node_id": "10332522011"
+    },
+    {
+      "category_name": "Slotted Washers",
+      "node_id": "16410931"
+    },
+    {
+      "category_name": "Retaining Washers",
+      "node_id": "323586011"
+    },
+    {
+      "category_name": "Trigon & Three Arm Knobs",
+      "node_id": "16412901"
+    },
+    {
+      "category_name": "Tapping Inserts",
+      "node_id": "17290528011"
+    },
+    {
+      "category_name": "Flat Washers",
+      "node_id": "16410891"
+    },
+    {
+      "category_name": "Ball Knobs",
+      "node_id": "16412801"
+    },
+    {
+      "category_name": "Tag Attacher Guns",
+      "node_id": "490652011"
+    },
+    {
+      "category_name": "Rivet Nuts",
+      "node_id": "16410051"
+    },
+    {
+      "category_name": "Crack Repairing Inserts",
+      "node_id": "17290524011"
+    },
+    {
+      "category_name": "Sealing Washers",
+      "node_id": "16410921"
+    },
+    {
+      "category_name": "Spherical Washers",
+      "node_id": "16410941"
+    },
+    {
+      "category_name": "Countersunk Washers",
+      "node_id": "6826022011"
+    },
+    {
+      "category_name": "Square Washers",
+      "node_id": "16410961"
+    },
+    {
+      "category_name": "Knurled Knobs",
+      "node_id": "16412851"
+    },
+    {
+      "category_name": "Belleville Washers",
+      "node_id": "16410831"
+    },
+    {
+      "category_name": "Plate Casters",
+      "node_id": "383663011"
+    },
+    {
+      "category_name": "Hand Wheels",
+      "node_id": "16412841"
+    },
+    {
+      "category_name": "Rivet Washers",
+      "node_id": "16410911"
+    },
+    {
+      "category_name": "Cam Latches",
+      "node_id": "16412921"
+    },
+    {
+      "category_name": "Price Tags & Holders",
+      "node_id": "8615561011"
+    },
+    {
+      "category_name": "Retail Clothing & Garment Racks",
+      "node_id": "8615562011"
+    },
+    {
+      "category_name": "Compression Latches",
+      "node_id": "16412931"
+    },
+    {
+      "category_name": "Label Guns & Applicators",
+      "node_id": "121225757011"
+    },
+    {
+      "category_name": "Hold-Down Latches",
+      "node_id": "16412951"
+    },
+    {
+      "category_name": "T-Nuts",
+      "node_id": "16410131"
+    },
+    {
+      "category_name": "Draw Latches & Tension Latches",
+      "node_id": "16412941"
+    },
+    {
+      "category_name": "Industrial Labeling Tape",
+      "node_id": "10332520011"
+    },
+    {
+      "category_name": "Stem Casters",
+      "node_id": "383662011"
+    },
+    {
+      "category_name": "Tag Fasteners & Bag Seals",
+      "node_id": "490653011"
+    },
+    {
+      "category_name": "Push-Pull Knobs",
+      "node_id": "16412861"
+    },
+    {
+      "category_name": "Retail Dump Bins",
+      "node_id": "8615566011"
+    },
+    {
+      "category_name": "Retail Display Cases",
+      "node_id": "8615563011"
+    },
+    {
+      "category_name": "Hook Latches",
+      "node_id": "16412961"
+    },
+    {
+      "category_name": "Safety Label Makers",
+      "node_id": "3430076011"
+    },
+    {
+      "category_name": "Fluted Knobs",
+      "node_id": "16412821"
+    },
+    {
+      "category_name": "Retail Eyeglass Displays & Racks",
+      "node_id": "21227994011"
+    },
+    {
+      "category_name": "Rotary Latches",
+      "node_id": "16412981"
+    },
+    {
+      "category_name": "Curved Washers",
+      "node_id": "6826023011"
+    },
+    {
+      "category_name": "Wave Washers",
+      "node_id": "16410981"
+    },
+    {
+      "category_name": "Lock Washers",
+      "node_id": "16410901"
+    },
+    {
+      "category_name": "Retail Shopping Carts",
+      "node_id": "8615585011"
+    },
+    {
+      "category_name": "Retail Display Tables",
+      "node_id": "8615565011"
+    },
+    {
+      "category_name": "Cup Washers",
+      "node_id": "323585011"
+    }
+  ],
+  "records_file": "E:\\10.5-脚本\\output\\direction-20261028-auto-current\\industrial-records.json"
+}

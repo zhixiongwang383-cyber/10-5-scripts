@@ -1,0 +1,41 @@
+﻿candidate_id,keyword,direction_key,monthly_search_volume,search_result_top3_pages_new_product_3m_count_share,node_id,page,admission_status,reason
+1,hair oil applicator,hair oil applicator | scalp oil applicator comb,109669,21,16303041,1,规则筛选达标，待复核,MSV 109669；前三页近3个月新品数占比 21%；仅暂停字段 not_run。
+2,pet hair remover for washer,pet hair remover for washer | washing-machine pet-hair remover,18532,22,15342961,5,规则筛选达标，待复核,MSV 18532；新品数占比 22%；洗衣机配件形态清晰。
+3,dryer balls for pet hair,dryer balls for pet hair | pet-hair laundry dryer balls,6945,17,21567861011,3,规则筛选达标，待复核,MSV 6945；新品数占比 17%；家用洗衣辅助用品。
+4,lint catcher for washing machine,lint catcher for washing machine | washing-machine lint trap,17320,23,15342961,5,规则筛选达标，待复核,MSV 17320；新品数占比 23%；洗衣机配件形态清晰。
+5,toothbrush cleaner sanitizer,toothbrush cleaner sanitizer | toothbrush sanitizing cleaner,6191,17,15243733011,3,数值通过但待验证,MSV 6191；新品数占比 17%；可能带电/UV消毒，安全与功效证据待验证。
+6,toilet auger,toilet auger | manual toilet auger,67583,17,85976011,1,规则筛选达标，待复核,MSV 67583；新品数占比 17%；手工具形态清晰。
+7,sunroof drain cleaning tool,sunroof drain cleaning tool | automotive sunroof drain cleaner,59091,20,3226846011,1,规则筛选达标，待复核,MSV 59091；新品数占比 20%；汽车手工具形态清晰。
+8,tangle free jewelry travel case,tangle free jewelry travel case | tangle-free jewelry organizer case,11676,17,3888531,2,规则筛选达标，待复核,MSV 11676；新品数占比 17%；收纳产品形态清晰。
+9,ring protector,ring protector | ring protection guard,7950,21,21572176011,3,规则筛选达标，待复核,MSV 7950；新品数占比 21%；珠宝辅助用品。
+10,￼bedazzling kit,bedazzling kit | rhinestone bedazzle craft kit,35520,16,12899401,3,规则筛选达标，待复核,MSV 35520；新品数占比 16%；手工套件形态清晰。
+11,diamond art pen,diamond art pen | diamond painting pen,137205,16,23542713011,1,规则筛选达标，待复核,MSV 137205；新品数占比 16%；手工工具形态清晰。
+12,diamond art sealer,diamond art sealer | diamond painting sealer,71006,39,23542713011,1,数值通过但待验证,MSV 71006；新品数占比 39%；胶黏/化学材料与运输要求待验证。
+13,bead art,bead art | bead art craft material,31741,16,23542713011,2,规则筛选达标，待复核,MSV 31741；新品数占比 16%；与钻石画工具分开的串珠材料形态。
+14,key covers caps,key covers caps | keyboard key cover caps,15370,16.05,36818458011,2,数值通过但待验证,MSV 15370；新品数占比 16.05%；键盘配件形态与兼容性待验证。
+15,3d pen,3d pen | handheld 3d printing pen,179113,16.16,8481419011,1,数值通过但待验证,MSV 179113；新品数占比 16.16%；带电及儿童使用安全待验证。
+16,window vacuum,window vacuum | electric window vacuum cleaner,27092,17,2245500011,2,数值通过但待验证,MSV 27092；新品数占比 17%；带电家居设备安全待验证。
+17,bat boxes for outside,bat boxes for outside | outdoor bat house,2865,16,3480654011,1,数值通过但待验证,MSV 2865；新品数占比 16%；野生动物使用与材料合规待验证。
+18,ceramic flowers for bees,ceramic flowers for bees | ceramic bee watering flowers,4094,32,3480656011,3,规则筛选达标，待复核,MSV 4094；新品数占比 32%；园艺/授粉辅助用品。
+19,fish tank cleaner vacuum,fish tank cleaner vacuum | aquarium cleaning vacuum,13308,17,3048855011,1,数值通过但待验证,MSV 13308；新品数占比 17%；水族动物使用安全与电动形态待验证。
+20,chicken coop,chicken coop | backyard chicken coop,205471,19,4619365011,1,数值通过但待验证,MSV 205471；新品数占比 19%；大型动物设施与运输履约待验证。
+21,chicken water heater,chicken water heater | poultry water heater,31490,18,4619365011,1,数值通过但待验证,MSV 31490；新品数占比 18%；带电/加热及动物使用安全待验证。
+22,automatic chicken coop door,automatic chicken coop door | automatic poultry coop door,82250,17,4619367011,1,数值通过但待验证,MSV 82250；新品数占比 17%；带电/动物安全与户外耐候待验证。
+23,edger lawn tool,lawn edger | manual lawn edging tool,50599,17,135353011,1,规则筛选达标，待复核,MSV 50599；新品数占比 17%；园艺工具形态清晰。
+24,walnut picker upper,walnut picker upper | rolling walnut picker tool,17194,17,128068011,1,规则筛选达标，待复核,MSV 17194；新品数占比 17%；园艺手工具。
+25,gutter cleaning tools from the ground,gutter cleaning tools from the ground | ground-level gutter cleaning tool,28565,18,3480705011,1,规则筛选达标，待复核,MSV 28565；新品数占比 18%；非电动延长工具形态。
+26,gutter scoop cleaning tool,gutter scoop cleaning tool | gutter debris scoop,1490,16,3480705011,2,规则筛选达标，待复核,MSV 1490；新品数占比 16%；手工具形态清晰。
+27,gutter brush,gutter brush | rain gutter brush,10838,16,3480705011,1,规则筛选达标，待复核,MSV 10838；新品数占比 16%；清洁刷形态清晰。
+28,windshield chip repair kit,windshield chip repair kit | automotive windshield chip repair kit,160542,45,15707241,1,数值通过但待验证,MSV 160542；新品数占比 45%；化学材料、修复声明与汽车安全责任待验证。
+29,savings challenge book,savings challenge book | savings challenge planner book,100394,31,705338011,1,规则筛选达标，待复核,MSV 100394；新品数占比 31%；纸质规划用品。
+30,lockable savings notebook,lockable savings notebook | lockable money-saving notebook,31441,21,705338011,1,规则筛选达标，待复核,MSV 31441；新品数占比 21%；纸质收纳/规划用品。
+31,coupon book,coupon book | coupon organizer book,2548,17.46,1069668,3,规则筛选达标，待复核,MSV 2548；新品数占比 17.46%；纸质收纳用品。
+32,glowscape drawing board for wall,glowscape drawing board for wall | wall-mounted LED drawing board,18016,18,1069296,1,数值通过但待验证,MSV 18016；新品数占比 18%；LED/儿童使用安全待验证。
+33,propane detector,propane detector | propane gas detector,15977,21,21580671011,1,数值通过但待验证,MSV 15977；新品数占比 21%；安全器材认证与责任要求待验证。
+34,hvlp paint sprayer,hvlp paint sprayer | HVLP automotive paint sprayer,23613,18,15707181,1,数值通过但待验证,MSV 23613；新品数占比 18%；带电/喷涂化学品与压力安全待验证。
+35,cordless staple gun,cordless staple gun | cordless electric staple gun,9022,20,553388,2,数值通过但待验证,MSV 9022；新品数占比 20%；带电工具与电池安全待验证。
+36,wire stripping machine,wire stripping machine | electric wire stripping machine,25130,17,553398,2,数值通过但待验证,MSV 25130；新品数占比 17%；带电/工业机械安全待验证。
+37,hard boiled egg peeler,egg peeler tool for hard boiled eggs | manual boiled egg peeler,26164,24,1090754,2,数值通过但待验证,MSV 26164；新品数占比 24%；食品接触材料待验证。
+38,cookie press,cookie press | manual cookie press,60628,49,678530011,1,数值通过但待验证,MSV 60628；新品数占比 49%；食品接触材料待验证。
+39,hand pie molds,hand pie molds | hand pie press mold,19106,34,678530011,1,数值通过但待验证,MSV 19106；新品数占比 34%；食品接触材料待验证。
+40,mooncake mold,mooncake mold | moon cake press mold,49982,47,678530011,1,排除,明显节令/季节方向（月饼模具），按排除规则不计入可做方向；保留原始数值证据。

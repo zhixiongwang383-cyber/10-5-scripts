@@ -1,0 +1,17 @@
+{
+  "observations": 5558,
+  "unique_queried_keywords": 4452,
+  "new_group_records": 64,
+  "found": 3,
+  "pending_verification": 8,
+  "numeric_failed": 43,
+  "excluded": 10,
+  "skipped_groups": 196,
+  "unresolved_family_count": 0,
+  "status_counts": {
+    "NOT_ELIGIBLE": 10,
+    "NOT_QUALIFIED": 43,
+    "REVIEW": 8,
+    "EXCELLENT_CASE": 3
+  }
+}

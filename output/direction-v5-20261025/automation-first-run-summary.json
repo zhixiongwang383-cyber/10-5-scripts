@@ -1,0 +1,12 @@
+{
+  "automation_id": "5-20",
+  "automation_status": "ACTIVE",
+  "schedule": "每5小时",
+  "first_run_date": "2026-10-25",
+  "target": 40,
+  "qualified_count": 40,
+  "rule": "Sorftime前两页新品数占比>20%",
+  "database_status": "待复核",
+  "output_file": "E:/10.5-脚本/output/direction-v5-20261025/automation-first-40-directions.csv",
+  "notes": "历史查重与明显禁用/季节性排除执行；其他数值指标未作为本轮阻断条件"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "keyword": "3d printing screw kit",
+    "direction_key": "3d printing screw kit | 3d printer screw kit",
+    "status": "REVIEW_NO_NEW_ENTRY",
+    "reason": "可能仅为既有M3螺钉分类套装的用途/包装标签；当前没有不同具体形态证据，疑似同义未厘清故不新增；未声称已确认同规格",
+    "history_match": "m3 screw kit",
+    "include_in_database": false,
+    "eligible_for_count": false,
+    "confirmed_historical_synonym": false
+  },
+  {
+    "keyword": "medal hanger display",
+    "direction_key": "medal hanger display | medal display hanger",
+    "status": "SKIP_HISTORY",
+    "reason": "与当前工作库第298行奖牌展示架为明显同义方向",
+    "history_match": "medal display rack",
+    "include_in_database": false,
+    "eligible_for_count": false,
+    "confirmed_historical_synonym": true
+  },
+  {
+    "keyword": "100% human hair mannequin head",
+    "direction_key": "100% human hair mannequin head | hairdressing training mannequin head",
+    "status": "SKIP_HISTORY",
+    "reason": "与既有标准研究human hair mannequin head/mannequin head human hair为明显同义练习头",
+    "history_match": "human hair mannequin head",
+    "include_in_database": false,
+    "eligible_for_count": false,
+    "confirmed_historical_synonym": true
+  },
+  {
+    "keyword": "plastic hands",
+    "direction_key": "plastic hands | plastic display hands",
+    "status": "SKIP_HISTORY",
+    "reason": "与既有标准研究mannequin hand同为陈列假手",
+    "history_match": "mannequin hand",
+    "include_in_database": false,
+    "eligible_for_count": false,
+    "confirmed_historical_synonym": true
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "automation_id": "5-20",
+  "status": "PAUSED_BY_USER",
+  "paused_at": "2026-10-25 23:14:05 Asia/Shanghai",
+  "target": 40,
+  "audited_count": 40,
+  "new_directions_added_this_paused_run": 0,
+  "database_written": false,
+  "hard_rule": "Sorftime category_keywords first two result pages; deduplicated keyword; 3-month new-product count share strictly >20%",
+  "audited_output": "E:\\10.5-脚本\\output\\direction-v5-20261025\\automation-first-40-directions.csv",
+  "current_query_note": "Additional Sorftime category pages were queried, but the user paused before history deduplication and final admission; those incomplete candidates are excluded from the audited count.",
+  "database_status": "待复核"
+}

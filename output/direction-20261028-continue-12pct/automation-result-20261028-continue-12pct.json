@@ -1,0 +1,344 @@
+{
+  "run_time_local": "2026-10-28T17:42:00+08:00",
+  "target_count": 40,
+  "numeric_pass_count": 40,
+  "clear_rule_pass_count": 3,
+  "pending_verification_count": 37,
+  "failed_or_excluded_count": 0,
+  "imported_new": 40,
+  "database_written": true,
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "sheet": "共享查重数据库",
+  "write_rows": [
+    919,
+    958
+  ],
+  "serials": [
+    913,
+    952
+  ],
+  "new_rows": [
+    {
+      "row": 919,
+      "serial": 913,
+      "direction_key": "nissan frontier camper shell | nissan frontier camper shell",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 920,
+      "serial": 914,
+      "direction_key": "shift boot | shift boot",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 921,
+      "serial": 915,
+      "direction_key": "steam iron | steam iron",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 922,
+      "serial": 916,
+      "direction_key": "automatic ironing machine | automatic ironing machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 923,
+      "serial": 917,
+      "direction_key": "hat steamer | hat steamer",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 924,
+      "serial": 918,
+      "direction_key": "upright clothes steamer | upright clothes steamer",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 925,
+      "serial": 919,
+      "direction_key": "steamer stand | steamer stand",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 926,
+      "serial": 920,
+      "direction_key": "tortilla maker | tortilla maker",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 927,
+      "serial": 921,
+      "direction_key": "induction heater | induction heater",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 928,
+      "serial": 922,
+      "direction_key": "electric frying pan with lid | electric frying pan with lid",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 929,
+      "serial": 923,
+      "direction_key": "electric wok | electric wok",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 930,
+      "serial": 924,
+      "direction_key": "dtf oven | dtf oven",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 931,
+      "serial": 925,
+      "direction_key": "engraver pen for metal | engraver pen for metal",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 932,
+      "serial": 926,
+      "direction_key": "engraving machines & tools | engraving machines & tools",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 933,
+      "serial": 927,
+      "direction_key": "leather sewing machine | leather sewing machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 934,
+      "serial": 928,
+      "direction_key": "heavy duty sewing machine | heavy duty sewing machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 935,
+      "serial": 929,
+      "direction_key": "stitch gun | stitch gun",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 936,
+      "serial": 930,
+      "direction_key": "handheld sewing machine | handheld sewing machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 937,
+      "serial": 931,
+      "direction_key": "sewing machine for beginners | sewing machine for beginners",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 938,
+      "serial": 932,
+      "direction_key": "mini sewing machine | mini sewing machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 939,
+      "serial": 933,
+      "direction_key": "portable sewing machine | portable sewing machine",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 940,
+      "serial": 934,
+      "direction_key": "sewing machine table | sewing machine table",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 941,
+      "serial": 935,
+      "direction_key": "photo magnet maker kit | photo magnet maker kit",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 942,
+      "serial": 936,
+      "direction_key": "butterfly pillow | butterfly pillow",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 943,
+      "serial": 937,
+      "direction_key": "anti static mat | anti static mat",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 944,
+      "serial": 938,
+      "direction_key": "tmat | tmat",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 945,
+      "serial": 939,
+      "direction_key": "hot towel warmer | hot towel warmer",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 946,
+      "serial": 940,
+      "direction_key": "speed bumps | speed bumps",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 947,
+      "serial": 941,
+      "direction_key": "backup camera cover | backup camera cover",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 948,
+      "serial": 942,
+      "direction_key": "anti flock camera plate covers | anti flock camera plate covers",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 949,
+      "serial": 943,
+      "direction_key": "lawn roller | lawn roller",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 950,
+      "serial": 944,
+      "direction_key": "shaved ice maker | shaved ice maker",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 951,
+      "serial": 945,
+      "direction_key": "parakeet bath | parakeet bath",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 952,
+      "serial": 946,
+      "direction_key": "fire retardant spray for fabric | fire retardant spray for fabric",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 953,
+      "serial": 947,
+      "direction_key": "cat bathing bag | cat bathing bag",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 954,
+      "serial": 948,
+      "direction_key": "dog nail scratch board | dog nail scratch board",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 955,
+      "serial": 949,
+      "direction_key": "crimp bead covers | crimp bead covers",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 956,
+      "serial": 950,
+      "direction_key": "couch wall spacer | couch wall spacer",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 957,
+      "serial": 951,
+      "direction_key": "burr paw sticker remover | burr paw sticker remover",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    },
+    {
+      "row": 958,
+      "serial": 952,
+      "direction_key": "rolling pin guides | rolling pin guides",
+      "status": "待复核",
+      "first_query_date": "2026-10-28 17:42:00",
+      "last_query_date": "2026-10-28 17:42:00"
+    }
+  ],
+  "unique_direction_keys": true,
+  "paused_fields": "not_run"
+}

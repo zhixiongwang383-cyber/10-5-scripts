@@ -1,0 +1,31 @@
+{
+  "run_id": "direction-20261026-continue-20261027",
+  "rules_version": "5.0",
+  "site": "US",
+  "source": "Sorftime category_tree/category_keywords only",
+  "target": 40,
+  "eligible_found": 3,
+  "pending_verification": 3,
+  "failed_or_excluded": 3,
+  "history_skipped": 7,
+  "queried_candidate_records": 16,
+  "imported_new_rows": 8,
+  "database_rows_after": "804-811",
+  "database_sha256_after": "f1e1297d43dddca95d00a49e4ee834703b57f9be64b9b6e04853a8f1c9e342e4",
+  "paused_rules": {
+    "new_product_sales_share": "not_run",
+    "p1_price": "not_run",
+    "p1_same_form_count": "not_run",
+    "rating_competition": "not_run",
+    "search_trend": "not_run"
+  },
+  "reason_counts": {
+    "numerical_pass_but_history_or_exclusion_or_review": "13",
+    "no_new_direction_to_count_from_sampled_nonpass_terms": "not separately enumerated"
+  },
+  "candidate_file": "E:\\10.5-脚本\\output\\direction-20261026-run\\automation-candidates-20261027.csv",
+  "import_result": "E:\\10.5-脚本\\output\\direction-20261026-run\\result.json",
+  "queried_keyword_note": "The saved candidate list includes every direction retained for final disposition; generic raw keywords that failed the >1000/>15 gates were summarized by category/page and not imported as separate directions.",
+  "history_or_database_skipped": 8,
+  "explicit_history_skip_records": 7
+}

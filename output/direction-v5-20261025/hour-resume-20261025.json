@@ -1,0 +1,13 @@
+{
+  "rules_version": "5.0",
+  "marketplace": "US",
+  "target": 10,
+  "started_at_utc": "2026-10-24 16:56:03 UTC",
+  "execution_status": "STOP_NO_DATA",
+  "qualified_count": 0,
+  "queries_this_session": 0,
+  "reason": "Sorftime MCP未连接到当前会话，且账户 credits.balance=0；无法进行新查询",
+  "previous_checkpoint": "E:/10.5-脚本/output/direction-v5-20261025/main-progress.json",
+  "previous_persisted_records": 5182,
+  "previous_persisted_qualified": 0
+}

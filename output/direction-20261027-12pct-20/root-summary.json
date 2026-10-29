@@ -1,0 +1,484 @@
+{
+  "calls": [
+    {
+      "category": "Small Animal Exercise Wheels",
+      "node_id": "2975523011",
+      "page": 1,
+      "time": "2026-10-27T09:21:53.973Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Small Animal Houses & Habitats",
+      "node_id": "2975535011",
+      "page": 1,
+      "time": "2026-10-27T09:21:57.262Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Ironing Board Covers",
+      "node_id": "3737871",
+      "page": 1,
+      "time": "2026-10-27T09:22:01.659Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cake & Pastry Rings",
+      "node_id": "17409597011",
+      "page": 1,
+      "time": "2026-10-27T09:22:05.467Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cookie Stamps",
+      "node_id": "678531011",
+      "page": 1,
+      "time": "2026-10-27T09:22:09.387Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Garment Steamer Accessories",
+      "node_id": "3737861",
+      "page": 1,
+      "time": "2026-10-27T09:22:13.516Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Small Animal Exercise Wheels",
+      "node_id": "2975523011",
+      "page": 2,
+      "time": "2026-10-27T09:23:02.973Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Small Animal Exercise Wheels",
+      "node_id": "2975523011",
+      "page": 3,
+      "time": "2026-10-27T09:23:07.523Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Ironing Board Covers",
+      "node_id": "3737871",
+      "page": 2,
+      "time": "2026-10-27T09:23:11.516Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Ironing Board Covers",
+      "node_id": "3737871",
+      "page": 3,
+      "time": "2026-10-27T09:23:15.381Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cake & Pastry Rings",
+      "node_id": "17409597011",
+      "page": 2,
+      "time": "2026-10-27T09:23:19.404Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cookie Stamps",
+      "node_id": "678531011",
+      "page": 2,
+      "time": "2026-10-27T09:23:23.287Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Bird Diapers",
+      "node_id": "23763993011",
+      "page": 1,
+      "time": "2026-10-27T09:24:31.247Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Birdcage Accessories",
+      "node_id": "23763992011",
+      "page": 1,
+      "time": "2026-10-27T09:24:34.481Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Vase Fillers",
+      "node_id": "8149151011",
+      "page": 1,
+      "time": "2026-10-27T09:24:39.531Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cosmetic Display Cases",
+      "node_id": "13861693011",
+      "page": 1,
+      "time": "2026-10-27T09:24:44.470Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Under Door Draft Stoppers",
+      "node_id": "3291684011",
+      "page": 1,
+      "time": "2026-10-27T09:24:48.507Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cake & Pastry Rings",
+      "node_id": "17409597011",
+      "page": 3,
+      "time": "2026-10-27T09:24:53.330Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cookie Stamps",
+      "node_id": "678531011",
+      "page": 3,
+      "time": "2026-10-27T09:24:57.136Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Garment Steamer Accessories",
+      "node_id": "3737861",
+      "page": 2,
+      "time": "2026-10-27T09:25:00.993Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Bird Diapers",
+      "node_id": "23763993011",
+      "page": 2,
+      "time": "2026-10-27T09:25:47.819Z",
+      "returned": 17,
+      "error": null
+    },
+    {
+      "category": "Bird Diapers",
+      "node_id": "23763993011",
+      "page": 3,
+      "time": "2026-10-27T09:25:51.216Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Vase Fillers",
+      "node_id": "8149151011",
+      "page": 2,
+      "time": "2026-10-27T09:25:55.525Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Vase Fillers",
+      "node_id": "8149151011",
+      "page": 3,
+      "time": "2026-10-27T09:25:59.503Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cosmetic Display Cases",
+      "node_id": "13861693011",
+      "page": 2,
+      "time": "2026-10-27T09:26:03.608Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Cosmetic Display Cases",
+      "node_id": "13861693011",
+      "page": 3,
+      "time": "2026-10-27T09:26:07.882Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Under Door Draft Stoppers",
+      "node_id": "3291684011",
+      "page": 2,
+      "time": "2026-10-27T09:26:11.729Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Garment Steamer Accessories",
+      "node_id": "3737861",
+      "page": 3,
+      "time": "2026-10-27T09:26:15.834Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Throw Pillow Covers",
+      "node_id": "3732341",
+      "page": 1,
+      "time": "2026-10-27T09:27:48.502Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Floor Pillows & Cushions",
+      "node_id": "10671060011",
+      "page": 1,
+      "time": "2026-10-27T09:27:52.357Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Stool Slipcovers",
+      "node_id": "3735861",
+      "page": 1,
+      "time": "2026-10-27T09:27:56.534Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Bed Runners & Scarves",
+      "node_id": "16175638011",
+      "page": 1,
+      "time": "2026-10-27T09:28:00.250Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Mezuzahs",
+      "node_id": "16961059011",
+      "page": 1,
+      "time": "2026-10-27T09:28:04.170Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Home Decor Tassels",
+      "node_id": "3735211",
+      "page": 1,
+      "time": "2026-10-27T09:28:08.162Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Display Stands",
+      "node_id": "3735181",
+      "page": 1,
+      "time": "2026-10-27T09:28:11.200Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Recliner Slipcovers",
+      "node_id": "17284477011",
+      "page": 1,
+      "time": "2026-10-27T09:28:15.107Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Throw Pillow Covers",
+      "node_id": "3732341",
+      "page": 2,
+      "time": "2026-10-27T09:29:58.534Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Floor Pillows & Cushions",
+      "node_id": "10671060011",
+      "page": 2,
+      "time": "2026-10-27T09:30:02.490Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Stool Slipcovers",
+      "node_id": "3735861",
+      "page": 2,
+      "time": "2026-10-27T09:30:06.581Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Bed Runners & Scarves",
+      "node_id": "16175638011",
+      "page": 2,
+      "time": "2026-10-27T09:30:09.913Z",
+      "returned": 2,
+      "error": null
+    },
+    {
+      "category": "Mezuzahs",
+      "node_id": "16961059011",
+      "page": 2,
+      "time": "2026-10-27T09:30:13.314Z",
+      "returned": 6,
+      "error": null
+    },
+    {
+      "category": "Home Decor Tassels",
+      "node_id": "3735211",
+      "page": 2,
+      "time": "2026-10-27T09:30:17.257Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Recliner Slipcovers",
+      "node_id": "17284477011",
+      "page": 2,
+      "time": "2026-10-27T09:30:21.166Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Bread Machines",
+      "node_id": "289917",
+      "page": 1,
+      "time": "2026-10-27T09:32:12.910Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Countertop Burners",
+      "node_id": "13838451",
+      "page": 1,
+      "time": "2026-10-27T09:32:17.066Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Electric Woks",
+      "node_id": "13838491",
+      "page": 1,
+      "time": "2026-10-27T09:32:20.468Z",
+      "returned": 6,
+      "error": null
+    },
+    {
+      "category": "Rice Cookers",
+      "node_id": "678540011",
+      "page": 1,
+      "time": "2026-10-27T09:32:24.767Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Food Processors",
+      "node_id": "289920",
+      "page": 1,
+      "time": "2026-10-27T09:32:29.279Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Electric Skillets",
+      "node_id": "13838481",
+      "page": 1,
+      "time": "2026-10-27T09:32:33.151Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Wine Chillers",
+      "node_id": "13299331",
+      "page": 1,
+      "time": "2026-10-27T09:32:37.199Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Waffle Irons",
+      "node_id": "289942",
+      "page": 1,
+      "time": "2026-10-27T09:32:41.163Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Food Grinders & Mills",
+      "node_id": "1090760",
+      "page": 1,
+      "time": "2026-10-27T09:34:13.600Z",
+      "returned": 0,
+      "error": "No relevant data."
+    },
+    {
+      "category": "Dehydrators",
+      "node_id": "1090752",
+      "page": 1,
+      "time": "2026-10-27T09:34:20.079Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Yogurt Makers",
+      "node_id": "16012141",
+      "page": 1,
+      "time": "2026-10-27T09:34:23.943Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Pizzelle Makers",
+      "node_id": "1090762",
+      "page": 1,
+      "time": "2026-10-27T09:34:27.794Z",
+      "returned": 12,
+      "error": null
+    },
+    {
+      "category": "Crepe Makers",
+      "node_id": "3741671",
+      "page": 1,
+      "time": "2026-10-27T09:34:31.612Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Bread Machines",
+      "node_id": "289917",
+      "page": 2,
+      "time": "2026-10-27T09:34:35.794Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Rice Cookers",
+      "node_id": "678540011",
+      "page": 2,
+      "time": "2026-10-27T09:34:40.038Z",
+      "returned": 20,
+      "error": null
+    },
+    {
+      "category": "Food Processors",
+      "node_id": "289920",
+      "page": 2,
+      "time": "2026-10-27T09:34:44.126Z",
+      "returned": 20,
+      "error": null
+    }
+  ],
+  "status_counts": {
+    "history": 252,
+    "excluded": 30,
+    "failed": 668,
+    "review": 24,
+    "qualified": 8,
+    "candidate": 20
+  }
+}
