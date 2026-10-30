@@ -1,0 +1,3538 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "input": "E:\\10.5-脚本\\output\\direction-20261030-continued\\final-records.json",
+  "input_sha256": "15b0d725e46fde569bfc092c9237265c12de2e9cc4648c3c1bded47a49e8963c",
+  "source_call_requirement": "actual Sorftime US result with attributable time; supplied final records reviewed by parent",
+  "preview_time": "2026-10-30T09:40:48.533193+08:00",
+  "rolling_cutoff": "2026-10-29T09:40:48.533193+08:00",
+  "database_sha256_before": "ee2041d22b4087dd6d166acd0d51ec916d579c5091237b55df1a546a9d89fa70",
+  "source_rows": 95,
+  "preview": [
+    {
+      "候选编号": [
+        1
+      ],
+      "导入动作": "新增",
+      "标准方向键": "outdoor cat house | outdoor pet shelter",
+      "方向原词": "outdoor cat house",
+      "中文翻译": "户外宠物屋",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "猫/犬户外屋同形态合并，保温措辞不拆成独立方向；带电加热词另列，不计入此形态。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        2
+      ],
+      "导入动作": "新增",
+      "标准方向键": "scythe | scythe",
+      "方向原词": "scythe",
+      "中文翻译": "手动长柄镰刀",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "Manual Weeders来源的镰刀形态；不从月份推断季节性，后续确认刀刃防护、包装与平台限制。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        3
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cable hider | surface cable raceway",
+      "方向原词": "cable hider",
+      "中文翻译": "墙面电线隐藏槽",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "被动墙面理线槽形态；原词指标不改作手机配件或特定子款指标。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        4
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gift tags | gift tag",
+      "方向原词": "gift tags",
+      "中文翻译": "礼品标签",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "通用礼品标签；节日及私人定制词单独排除，原词没有确认私人定制或年份。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cat tent | pet tent",
+      "方向原词": "cat tent",
+      "中文翻译": "宠物帐篷",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "具体宠物帐篷形态；不凭关键词宣称耐候、承重或材质已核验。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        6
+      ],
+      "导入动作": "新增",
+      "标准方向键": "large print word search books | large-print word-search book",
+      "方向原词": "large print word search books",
+      "中文翻译": "大字版寻词游戏书",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "大字印刷寻词书形态，未见节日/年份限定；后续需自主内容与出版版式复核。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        7
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cord protectors from pets no chew | pet anti-chew cable sleeve",
+      "方向原词": "cord protectors from pets no chew",
+      "中文翻译": "宠物防啃咬电线保护套",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "Cable Sleeves来源的被动防护套；后续确认材料和安装，未确认任何化学防咬涂层。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "新增",
+      "标准方向键": "game night score book | game-night scorebook",
+      "方向原词": "game night score book",
+      "中文翻译": "游戏之夜记分册",
+      "调用时间": "2026-10-30T09:22:22.558000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "通用纸质记分册，原词未见儿童专用或年份/节日限定。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        9
+      ],
+      "导入动作": "新增",
+      "标准方向键": "hydraulic hose protector | hydraulic hose protective sleeve",
+      "方向原词": "hydraulic hose protector",
+      "中文翻译": "液压软管防护套",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "Cable Sleeves来源的软管外部防护套；不把原关键词指标改为承压管件指标，后续确认材料耐磨性。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fangs | fang costume accessory",
+      "方向原词": "fangs",
+      "中文翻译": "假尖牙道具",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "口腔接触配件，具体材料、固定方式及是否含胶黏剂未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "新增",
+      "标准方向键": "heated cat house | heated pet shelter",
+      "方向原词": "heated cat house",
+      "中文翻译": "加热宠物屋",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "加热/带电宠物用品，供电、温控、耐候与运输资料未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "新增",
+      "标准方向键": "heusom silent groom pro nail grinder | pet nail grinder",
+      "方向原词": "heusom silent groom pro nail grinder",
+      "中文翻译": "宠物电动磨甲器",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "磨甲器供电、电池和运输资料未确认；保留品牌原词，不生成仿牌建议。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        13
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dog nail file | dog nail file",
+      "方向原词": "dog nail file",
+      "中文翻译": "宠物磨甲锉",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "原词未区分手工锉、磨甲板或带电磨甲器；不推断非电动结构。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "新增",
+      "标准方向键": "heated bleacher seat with backrest | heated seat product",
+      "方向原词": "heated bleacher seat with backrest",
+      "中文翻译": "加热座椅/坐垫",
+      "调用时间": "2026-10-30T09:13:12.884000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "保留座椅/坐垫混合形态；供电、电池、温控和具体结构未确认，不计数。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "新增",
+      "标准方向键": "in wall cable management kit | in-wall cable management kit",
+      "方向原词": "in wall cable management kit",
+      "中文翻译": "墙内穿线套件",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "墙内套件是否包含电源插座/电气件、安装结构与电气分类未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "新增",
+      "标准方向键": "toe grips for senior dogs | senior dog toe grips",
+      "方向原词": "toe grips for senior dogs",
+      "中文翻译": "老年犬趾甲防滑套",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "趾套结构、适用范围及是否含康复/治疗宣称未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        17
+      ],
+      "导入动作": "新增",
+      "标准方向键": "small tablet | tablet computer",
+      "方向原词": "small tablet",
+      "中文翻译": "平板电脑",
+      "调用时间": "2026-10-30T09:23:32.271000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "电池与无线电子设备，规格、运输与FCC资料未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        18
+      ],
+      "导入动作": "新增",
+      "标准方向键": "lupas con luz de aumento profesional | illuminated magnifier",
+      "方向原词": "lupas con luz de aumento profesional",
+      "中文翻译": "带灯放大镜",
+      "调用时间": "2026-10-30T09:13:16.587000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "带灯放大镜的供电/电池及具体形态未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        19
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cake pop roller | cake pop roller",
+      "方向原词": "cake pop roller",
+      "中文翻译": "棒棒糖蛋糕成型滚压工具",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "滚压结构与食品接触部件材质未确认，不推断硅胶/不锈钢。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        20
+      ],
+      "导入动作": "新增",
+      "标准方向键": "aerografo para pasteleria | pastry airbrush",
+      "方向原词": "aerografo para pasteleria",
+      "中文翻译": "糕点喷绘工具",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "喷绘器是否含电动压缩机、电池或色料，以及食品接触用途未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        21
+      ],
+      "导入动作": "新增",
+      "标准方向键": "parking lot striping machine | parking-lot line striper",
+      "方向原词": "parking lot striping machine",
+      "中文翻译": "停车场划线机",
+      "调用时间": "2026-10-30T09:19:45.138000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "机器是否电动、是否捆绑涂料/气雾罐及运输分类未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        22
+      ],
+      "导入动作": "新增",
+      "标准方向键": "wheel barrel | wheelbarrow",
+      "方向原词": "wheel barrel",
+      "中文翻译": "园艺独轮车",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "原词wheel barrel位于Gardening Tools来源，尚不能区分成人园艺车与儿童玩具，不改写为已确认成人款。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        23
+      ],
+      "导入动作": "新增",
+      "标准方向键": "rog xbox ally x20 case | handheld-game-console case",
+      "方向原词": "rog xbox ally x20 case",
+      "中文翻译": "掌机保护收纳盒",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "保留原词x20，型号及设备适配不明确；不擅自纠正型号。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        24
+      ],
+      "导入动作": "新增",
+      "标准方向键": "balance beads | balance beads",
+      "方向原词": "balance beads",
+      "中文翻译": "轮胎动平衡珠",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "车辆适配、材料、安装方法和安全用途未确认。",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        25
+      ],
+      "导入动作": "新增",
+      "标准方向键": "kitchen towels | kitchen linen set",
+      "方向原词": "kitchen towels",
+      "中文翻译": "厨房布艺套装",
+      "调用时间": "2026-10-30T09:13:57.988000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        26
+      ],
+      "导入动作": "新增",
+      "标准方向键": "helium tank for balloons at home | helium tank",
+      "方向原词": "helium tank for balloons at home",
+      "中文翻译": "氦气罐",
+      "调用时间": "2026-10-30T09:11:30.030000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        27
+      ],
+      "导入动作": "新增",
+      "标准方向键": "whistle | sports whistle",
+      "方向原词": "whistle",
+      "中文翻译": "体育口哨",
+      "调用时间": "2026-10-30T09:13:09.052000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        28
+      ],
+      "导入动作": "新增",
+      "标准方向键": "water balloons | water balloon",
+      "方向原词": "water balloons",
+      "中文翻译": "水气球",
+      "调用时间": "2026-10-30T09:11:30.030000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        29
+      ],
+      "导入动作": "新增",
+      "标准方向键": "silver polishing cloth | jewelry polishing cloth",
+      "方向原词": "silver polishing cloth",
+      "中文翻译": "珠宝抛光布",
+      "调用时间": "2026-10-30T09:21:59.230000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        30
+      ],
+      "导入动作": "新增",
+      "标准方向键": "drain cleaner tool | drain hair remover tool",
+      "方向原词": "drain cleaner tool",
+      "中文翻译": "排水口除毛工具",
+      "调用时间": "2026-10-30T09:07:02.582000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        31
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fiberglass repair kit | fiberglass repair kit",
+      "方向原词": "fiberglass repair kit",
+      "中文翻译": "玻璃纤维修补套件",
+      "调用时间": "2026-10-30T09:18:30.834000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        32
+      ],
+      "导入动作": "新增",
+      "标准方向键": "cabinet lock | cabinet lock",
+      "方向原词": "cabinet lock",
+      "中文翻译": "柜锁",
+      "调用时间": "2026-10-30T09:11:45.099000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        33
+      ],
+      "导入动作": "新增",
+      "标准方向键": "presta valve adaptor | presta valve adapter",
+      "方向原词": "presta valve adaptor",
+      "中文翻译": "法式气嘴转接头",
+      "调用时间": "2026-10-30T09:11:30.030000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        34
+      ],
+      "导入动作": "新增",
+      "标准方向键": "ball pump needle | pump inflation needle",
+      "方向原词": "ball pump needle",
+      "中文翻译": "球类充气针",
+      "调用时间": "2026-10-30T09:11:34.968000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        35
+      ],
+      "导入动作": "新增",
+      "标准方向键": "ironing board hanger wall mount | ironing-board holder",
+      "方向原词": "ironing board hanger wall mount",
+      "中文翻译": "熨衣板挂架",
+      "调用时间": "2026-10-30T09:23:25.076000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        36
+      ],
+      "导入动作": "新增",
+      "标准方向键": "seat covers for dining room chairs | chair cover",
+      "方向原词": "seat covers for dining room chairs",
+      "中文翻译": "椅套",
+      "调用时间": "2026-10-30T09:09:17.069000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        37
+      ],
+      "导入动作": "新增",
+      "标准方向键": "small storage box | small storage box",
+      "方向原词": "small storage box",
+      "中文翻译": "小型收纳盒",
+      "调用时间": "2026-10-30T09:20:42.737000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        38
+      ],
+      "导入动作": "新增",
+      "标准方向键": "long needle nose pliers | long needle-nose pliers",
+      "方向原词": "long needle nose pliers",
+      "中文翻译": "长尖嘴钳",
+      "调用时间": "2026-10-30T09:08:22.263000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        39
+      ],
+      "导入动作": "新增",
+      "标准方向键": "necklace making kit | jewelry-making kit",
+      "方向原词": "necklace making kit",
+      "中文翻译": "首饰制作材料包",
+      "调用时间": "2026-10-30T09:16:08.950000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        40
+      ],
+      "导入动作": "新增",
+      "标准方向键": "clothes folding board | clothes folding board",
+      "方向原词": "clothes folding board",
+      "中文翻译": "衣物折叠板",
+      "调用时间": "2026-10-30T09:23:32.271000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        41
+      ],
+      "导入动作": "新增",
+      "标准方向键": "marking paint | marking paint",
+      "方向原词": "marking paint",
+      "中文翻译": "划线标记涂料",
+      "调用时间": "2026-10-30T09:21:02.684000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        42
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gutter screws | gutter screw",
+      "方向原词": "gutter screws",
+      "中文翻译": "雨水槽螺钉",
+      "调用时间": "2026-10-30T09:09:21.462000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.45%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        43
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dwr spray | waterproofing spray",
+      "方向原词": "dwr spray",
+      "中文翻译": "防水喷剂",
+      "调用时间": "2026-10-30T09:18:30.834000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        44
+      ],
+      "导入动作": "新增",
+      "标准方向键": "sky dancer | inflatable advertising tube man",
+      "方向原词": "sky dancer",
+      "中文翻译": "充气广告气模",
+      "调用时间": "2026-10-30T09:11:41.301000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        45
+      ],
+      "导入动作": "新增",
+      "标准方向键": "balloon tie tool | balloon tying tool",
+      "方向原词": "balloon tie tool",
+      "中文翻译": "气球打结器",
+      "调用时间": "2026-10-30T09:11:41.301000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        46
+      ],
+      "导入动作": "新增",
+      "标准方向键": "microwave kiln | glass fusing kiln",
+      "方向原词": "microwave kiln",
+      "中文翻译": "玻璃熔融窑炉",
+      "调用时间": "2026-10-30T09:10:34.880000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        47
+      ],
+      "导入动作": "新增",
+      "标准方向键": "silver polish for silverware | jewelry polishing chemical",
+      "方向原词": "silver polish for silverware",
+      "中文翻译": "珠宝抛光剂/湿巾",
+      "调用时间": "2026-10-30T09:21:59.230000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        48
+      ],
+      "导入动作": "新增",
+      "标准方向键": "valance clips for blinds | blind valance clip",
+      "方向原词": "valance clips for blinds",
+      "中文翻译": "百叶窗帘头固定夹",
+      "调用时间": "2026-10-30T09:09:25.626000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        49
+      ],
+      "导入动作": "新增",
+      "标准方向键": "agility poles | agility training pole",
+      "方向原词": "agility poles",
+      "中文翻译": "敏捷训练杆",
+      "调用时间": "2026-10-30T09:19:12.397000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        50
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fishing rod repair kit | fishing rod repair kit",
+      "方向原词": "fishing rod repair kit",
+      "中文翻译": "钓竿修补套件",
+      "调用时间": "2026-10-30T09:18:30.834000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        51
+      ],
+      "导入动作": "新增",
+      "标准方向键": "handrail bracket | handrail bracket",
+      "方向原词": "handrail bracket",
+      "中文翻译": "扶手支架",
+      "调用时间": "2026-10-30T09:09:29.432000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        52
+      ],
+      "导入动作": "新增",
+      "标准方向键": "puck lock | puck lock",
+      "方向原词": "puck lock",
+      "中文翻译": "圆饼锁",
+      "调用时间": "2026-10-30T09:11:45.099000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        53
+      ],
+      "导入动作": "新增",
+      "标准方向键": "4x4 post spike | post spike",
+      "方向原词": "4x4 post spike",
+      "中文翻译": "立柱地钉",
+      "调用时间": "2026-10-30T09:09:25.626000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        54
+      ],
+      "导入动作": "新增",
+      "标准方向键": "referee flags | sports referee flag",
+      "方向原词": "referee flags",
+      "中文翻译": "裁判旗",
+      "调用时间": "2026-10-30T09:13:00.280000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=9.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        55
+      ],
+      "导入动作": "新增",
+      "标准方向键": "loto locks | lockout padlock",
+      "方向原词": "loto locks",
+      "中文翻译": "上锁挂牌安全锁",
+      "调用时间": "2026-10-30T09:11:45.099000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        56
+      ],
+      "导入动作": "新增",
+      "标准方向键": "gate kit | gate kit",
+      "方向原词": "gate kit",
+      "中文翻译": "门栏套件",
+      "调用时间": "2026-10-30T09:09:29.432000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        57
+      ],
+      "导入动作": "新增",
+      "标准方向键": "property line markers | survey stake",
+      "方向原词": "property line markers",
+      "中文翻译": "测量标记桩",
+      "调用时间": "2026-10-30T09:21:02.684000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        58
+      ],
+      "导入动作": "新增",
+      "标准方向键": "mesh ball bag | mesh ball bag",
+      "方向原词": "mesh ball bag",
+      "中文翻译": "网状球袋",
+      "调用时间": "2026-10-30T09:21:55.572000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=7.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        59
+      ],
+      "导入动作": "新增",
+      "标准方向键": "volleyball cart | volleyball cart",
+      "方向原词": "volleyball cart",
+      "中文翻译": "排球球车",
+      "调用时间": "2026-10-30T09:21:55.572000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        60
+      ],
+      "导入动作": "新增",
+      "标准方向键": "tent seam sealer | tent seam sealer",
+      "方向原词": "tent seam sealer",
+      "中文翻译": "帐篷接缝密封剂",
+      "调用时间": "2026-10-30T09:18:34.533000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        61
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dots for spots | floor marker",
+      "方向原词": "dots for spots",
+      "中文翻译": "场地地面标记片",
+      "调用时间": "2026-10-30T09:21:02.684000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=2061，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        62
+      ],
+      "导入动作": "新增",
+      "标准方向键": "trail markers | trail marker",
+      "方向原词": "trail markers",
+      "中文翻译": "步道标记牌",
+      "调用时间": "2026-10-30T09:21:02.684000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=1995，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.45%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        63
+      ],
+      "导入动作": "新增",
+      "标准方向键": "soccer bench | portable team bench",
+      "方向原词": "soccer bench",
+      "中文翻译": "便携球队长凳",
+      "调用时间": "2026-10-30T09:15:10.442000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=1927，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=8.24%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        64
+      ],
+      "导入动作": "新增",
+      "标准方向键": "glass cabochons | glass cabochon",
+      "方向原词": "glass cabochons",
+      "中文翻译": "玻璃宝石片",
+      "调用时间": "2026-10-30T09:10:34.880000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=1323，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.02%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        65
+      ],
+      "导入动作": "新增",
+      "标准方向键": "scorecard holder | scorecard holder",
+      "方向原词": "scorecard holder",
+      "中文翻译": "记分卡夹",
+      "调用时间": "2026-10-30T09:22:30.209000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=910，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.56%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        66
+      ],
+      "导入动作": "新增",
+      "标准方向键": "tennis score keeper | tennis scorekeeper",
+      "方向原词": "tennis score keeper",
+      "中文翻译": "网球计分器",
+      "调用时间": "2026-10-30T09:22:30.209000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=900，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        67
+      ],
+      "导入动作": "新增",
+      "标准方向键": "pickleball court marking kit | court line tape and marker",
+      "方向原词": "pickleball court marking kit",
+      "中文翻译": "球场标线套件",
+      "调用时间": "2026-10-30T09:21:02.684000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=789，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        68
+      ],
+      "导入动作": "新增",
+      "标准方向键": "soccer poles | soccer training pole",
+      "方向原词": "soccer poles",
+      "中文翻译": "足球训练杆",
+      "调用时间": "2026-10-30T09:14:05.587000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=543，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        69
+      ],
+      "导入动作": "新增",
+      "标准方向键": "portable pickleball court flooring | court floor tile",
+      "方向原词": "portable pickleball court flooring",
+      "中文翻译": "球场铺地片",
+      "调用时间": "2026-10-30T09:20:57.518000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=527，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.74%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        70
+      ],
+      "导入动作": "新增",
+      "标准方向键": "jewelers bench | jeweler workbench",
+      "方向原词": "jewelers bench",
+      "中文翻译": "珠宝工作台",
+      "调用时间": "2026-10-30T09:18:13.488000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=304，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        71
+      ],
+      "导入动作": "新增",
+      "标准方向键": "soccer corner flags | sports corner flag",
+      "方向原词": "soccer corner flags",
+      "中文翻译": "球场角旗",
+      "调用时间": "2026-10-30T09:14:05.587000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=247，不严格大于3000",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        72
+      ],
+      "导入动作": "新增",
+      "标准方向键": "dugout organizer baseball | baseball dugout organizer",
+      "方向原词": "dugout organizer baseball",
+      "中文翻译": "棒球休息区收纳架",
+      "调用时间": "2026-10-30T09:10:53.185000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=223，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        73
+      ],
+      "导入动作": "新增",
+      "标准方向键": "soccer red and yellow cards | soccer referee card",
+      "方向原词": "soccer red and yellow cards",
+      "中文翻译": "足球裁判红黄牌",
+      "调用时间": "2026-10-30T09:22:26.351000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=219，不严格大于3000",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        74
+      ],
+      "导入动作": "新增",
+      "标准方向键": "line up cards softball | softball lineup card",
+      "方向原词": "line up cards softball",
+      "中文翻译": "垒球阵容卡",
+      "调用时间": "2026-10-30T09:10:53.185000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=159，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        75
+      ],
+      "导入动作": "新增",
+      "标准方向键": "football scoreboard | sport scoreboard",
+      "方向原词": "football scoreboard",
+      "中文翻译": "体育记分牌",
+      "调用时间": "2026-10-30T09:10:53.185000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=149，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        76
+      ],
+      "导入动作": "新增",
+      "标准方向键": "modeling wax | jewelry carving wax",
+      "方向原词": "modeling wax",
+      "中文翻译": "首饰雕刻蜡",
+      "调用时间": "2026-10-30T09:11:03.653000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=125，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        77
+      ],
+      "导入动作": "新增",
+      "标准方向键": "letter and number stamps | metal letter stamp",
+      "方向原词": "letter and number stamps",
+      "中文翻译": "字母数字金属印章",
+      "调用时间": "2026-10-30T09:18:13.488000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=102，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        78
+      ],
+      "导入动作": "新增",
+      "标准方向键": "football down marker | football down marker",
+      "方向原词": "football down marker",
+      "中文翻译": "橄榄球档数标志牌",
+      "调用时间": "2026-10-30T09:20:50.035000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=99，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        79
+      ],
+      "导入动作": "新增",
+      "标准方向键": "glassline paint for glass fusing | glass fusing paint",
+      "方向原词": "glassline paint for glass fusing",
+      "中文翻译": "玻璃熔融用颜料",
+      "调用时间": "2026-10-30T09:10:34.880000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=97，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.12%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        80
+      ],
+      "导入动作": "新增",
+      "标准方向键": "jewelry anvil | jeweler anvil",
+      "方向原词": "jewelry anvil",
+      "中文翻译": "首饰制作小铁砧",
+      "调用时间": "2026-10-30T09:18:13.488000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=92，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.30%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        81
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fused glass molds | glass fusing mold",
+      "方向原词": "fused glass molds",
+      "中文翻译": "玻璃熔融模具",
+      "调用时间": "2026-10-30T09:10:34.880000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=22，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        82
+      ],
+      "导入动作": "新增",
+      "标准方向键": "texture mats for clay | clay texture mat",
+      "方向原词": "texture mats for clay",
+      "中文翻译": "黏土纹理垫",
+      "调用时间": "2026-10-30T09:12:33.552000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "monthly_search_volume=6，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=5.81%，不严格大于12%",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        83
+      ],
+      "导入动作": "新增",
+      "标准方向键": "waterproof phone pouch | phone pouch",
+      "方向原词": "waterproof phone pouch",
+      "中文翻译": "手机防水袋",
+      "调用时间": "2026-10-30T09:11:30.030000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "手机/私人定制/明确节日、季节或年份限定排除；触发词：waterproof phone pouch",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        84
+      ],
+      "导入动作": "新增",
+      "标准方向键": "laundry basket with wheels | rolling laundry basket",
+      "方向原词": "laundry basket with wheels",
+      "中文翻译": "带轮洗衣篮",
+      "调用时间": "2026-10-30T09:15:21.755000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "通用收纳篮，无明确差异化证据。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        85
+      ],
+      "导入动作": "新增",
+      "标准方向键": "drano max gel clog remover | chemical drain cleaner",
+      "方向原词": "drano max gel clog remover",
+      "中文翻译": "化学管道疏通剂",
+      "调用时间": "2026-10-30T09:07:02.582000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "明确液体/凝胶/溶解剂或杀根用途，成分、运输和分类资料未确认。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        86
+      ],
+      "导入动作": "新增",
+      "标准方向键": "sondur travel cushion | travel seat cushion",
+      "方向原词": "sondur travel cushion",
+      "中文翻译": "旅行坐垫",
+      "调用时间": "2026-10-30T09:13:12.884000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "普通坐垫，未返回差异化结构证据。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        87
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bread scoring tool | bread scoring knife",
+      "方向原词": "bread scoring tool",
+      "中文翻译": "面包割纹刀",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "常规烘焙割纹工具，未返回区别于标准款的结构/用途证据，按基础厨房工具饱和项排除。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        88
+      ],
+      "导入动作": "新增",
+      "标准方向键": "egg separator | egg separator",
+      "方向原词": "egg separator",
+      "中文翻译": "蛋清蛋黄分离器",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "常规基础厨房小工具，未返回差异化结构或未满足用途证据。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        89
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bat necklace | bat necklace",
+      "方向原词": "bat necklace",
+      "中文翻译": "蝙蝠造型项链",
+      "调用时间": "2026-10-30T09:07:22.320000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "常规主题首饰，未返回结构/设计差异证据；不因bat一词直接认定节日用品。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        90
+      ],
+      "导入动作": "新增",
+      "标准方向键": "yeti phone case | phone case",
+      "方向原词": "yeti phone case",
+      "中文翻译": "手机壳",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "手机/私人定制/明确节日、季节或年份限定排除；触发词：yeti phone case",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        91
+      ],
+      "导入动作": "新增",
+      "标准方向键": "basting brush for cooking | basting brush",
+      "方向原词": "basting brush for cooking",
+      "中文翻译": "烘焙刷",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "基础厨房刷具，未返回差异化证据。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        92
+      ],
+      "导入动作": "新增",
+      "标准方向键": "fantasy football draft board | fantasy-football draft board",
+      "方向原词": "fantasy football draft board",
+      "中文翻译": "梦幻橄榄球选秀板",
+      "调用时间": "2026-10-30T09:20:57.518000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "用于赛季选秀的专用板，主要购买目的绑定选秀季。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        93
+      ],
+      "导入动作": "新增",
+      "标准方向键": "costume utility belt | costume utility belt",
+      "方向原词": "costume utility belt",
+      "中文翻译": "角色服饰工具腰带",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "普通角色服装配饰，未返回材料、适配或构造差异证据，按基础服饰饱和项排除。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        94
+      ],
+      "导入动作": "新增",
+      "标准方向键": "router box hider | router concealment box",
+      "方向原词": "router box hider",
+      "中文翻译": "路由器隐藏盒",
+      "调用时间": "2026-10-30T00:00:00+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "通用电子设备收纳盒，未返回结构或用途差异证据，命中普通收纳饱和项。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    },
+    {
+      "候选编号": [
+        95
+      ],
+      "导入动作": "新增",
+      "标准方向键": "paracord tensioner | paracord tensioner",
+      "方向原词": "paracord tensioner",
+      "中文翻译": "伞绳张紧扣",
+      "调用时间": "2026-10-30T09:18:34.533000+08:00",
+      "来源技能/脚本": "direction-selection / Sorftime US category_keywords",
+      "最近结果": "普通露营绳索张紧小配件，未返回结构或未满足用途差异证据，命中普通露营附件饱和项。",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run"
+    }
+  ],
+  "new_direction_count": 95,
+  "updated": 0,
+  "skipped_count": 0,
+  "non_importable_count": 0,
+  "skipped": [],
+  "non_importable": [],
+  "records": [
+    {
+      "candidate_ids": [
+        1
+      ],
+      "row": 1661,
+      "serial": 1655,
+      "keyword": "outdoor cat house",
+      "direction_key": "outdoor cat house | outdoor pet shelter",
+      "values": [
+        1655,
+        "outdoor cat house | outdoor pet shelter",
+        "outdoor cat house",
+        "户外宠物屋",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"204731\"; search_result_top3_pages_new_product_3m_count_share=\"27.00\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "猫/犬户外屋同形态合并，保温措辞不拆成独立方向；带电加热词另列，不计入此形态。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2975246011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：cat houses for outdoor cats / outdoor cat house weatherproof / dog house outdoor / insulated cat house outdoor；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        2
+      ],
+      "row": 1662,
+      "serial": 1656,
+      "keyword": "scythe",
+      "direction_key": "scythe | scythe",
+      "values": [
+        1656,
+        "scythe | scythe",
+        "scythe",
+        "手动长柄镰刀",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"89684\"; search_result_top3_pages_new_product_3m_count_share=\"14.44\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "Manual Weeders来源的镰刀形态；不从月份推断季节性，后续确认刀刃防护、包装与平台限制。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=553934；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        3
+      ],
+      "row": 1663,
+      "serial": 1657,
+      "keyword": "cable hider",
+      "direction_key": "cable hider | surface cable raceway",
+      "values": [
+        1657,
+        "cable hider | surface cable raceway",
+        "cable hider",
+        "墙面电线隐藏槽",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"83991\"; search_result_top3_pages_new_product_3m_count_share=\"12.22\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "被动墙面理线槽形态；原词指标不改作手机配件或特定子款指标。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=6577543011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：tv cord hider for wall mounted tv / cable hider wall / tv wire hider for wall / tv cable hider wall kit"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "row": 1664,
+      "serial": 1658,
+      "keyword": "gift tags",
+      "direction_key": "gift tags | gift tag",
+      "values": [
+        1658,
+        "gift tags | gift tag",
+        "gift tags",
+        "礼品标签",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"61184\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "通用礼品标签；节日及私人定制词单独排除，原词没有确认私人定制或年份。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=490736011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：christmas gift tags"
+      ]
+    },
+    {
+      "candidate_ids": [
+        5
+      ],
+      "row": 1665,
+      "serial": 1659,
+      "keyword": "cat tent",
+      "direction_key": "cat tent | pet tent",
+      "values": [
+        1659,
+        "cat tent | pet tent",
+        "cat tent",
+        "宠物帐篷",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"47838\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "具体宠物帐篷形态；不凭关键词宣称耐候、承重或材质已核验。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2975246011；page=2；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        6
+      ],
+      "row": 1666,
+      "serial": 1660,
+      "keyword": "large print word search books",
+      "direction_key": "large print word search books | large-print word-search book",
+      "values": [
+        1660,
+        "large print word search books | large-print word-search book",
+        "large print word search books",
+        "大字版寻词游戏书",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"35006\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "大字印刷寻词书形态，未见节日/年份限定；后续需自主内容与出版版式复核。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=6650988011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "row": 1667,
+      "serial": 1661,
+      "keyword": "cord protectors from pets no chew",
+      "direction_key": "cord protectors from pets no chew | pet anti-chew cable sleeve",
+      "values": [
+        1661,
+        "cord protectors from pets no chew | pet anti-chew cable sleeve",
+        "cord protectors from pets no chew",
+        "宠物防啃咬电线保护套",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"30358\"; search_result_top3_pages_new_product_3m_count_share=\"13.95\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "Cable Sleeves来源的被动防护套；后续确认材料和安装，未确认任何化学防咬涂层。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=6577542011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "row": 1668,
+      "serial": 1662,
+      "keyword": "game night score book",
+      "direction_key": "game night score book | game-night scorebook",
+      "values": [
+        1662,
+        "game night score book | game-night scorebook",
+        "game night score book",
+        "游戏之夜记分册",
+        "2026-10-30 09:22:22.558000",
+        "2026-10-30 09:22:22.558000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"8560\"; search_result_top3_pages_new_product_3m_count_share=\"19.44\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "通用纸质记分册，原词未见儿童专用或年份/节日限定。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:22:22.558000+08:00；node_id=3394941；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        9
+      ],
+      "row": 1669,
+      "serial": 1663,
+      "keyword": "hydraulic hose protector",
+      "direction_key": "hydraulic hose protector | hydraulic hose protective sleeve",
+      "values": [
+        1663,
+        "hydraulic hose protector | hydraulic hose protective sleeve",
+        "hydraulic hose protector",
+        "液压软管防护套",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"4511\"; search_result_top3_pages_new_product_3m_count_share=\"19.57\"; 状态=EXCELLENT_CASE",
+        "待复核",
+        "Cable Sleeves来源的软管外部防护套；不把原关键词指标改为承压管件指标，后续确认材料耐磨性。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=6577542011；page=2；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        10
+      ],
+      "row": 1670,
+      "serial": 1664,
+      "keyword": "fangs",
+      "direction_key": "fangs | fang costume accessory",
+      "values": [
+        1664,
+        "fangs | fang costume accessory",
+        "fangs",
+        "假尖牙道具",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"292724\"; search_result_top3_pages_new_product_3m_count_share=\"38.00\"; 状态=REVIEW",
+        "待复核",
+        "口腔接触配件，具体材料、固定方式及是否含胶黏剂未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=3414201；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        11
+      ],
+      "row": 1671,
+      "serial": 1665,
+      "keyword": "heated cat house",
+      "direction_key": "heated cat house | heated pet shelter",
+      "values": [
+        1665,
+        "heated cat house | heated pet shelter",
+        "heated cat house",
+        "加热宠物屋",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"123991\"; search_result_top3_pages_new_product_3m_count_share=\"24.00\"; 状态=REVIEW",
+        "待复核",
+        "加热/带电宠物用品，供电、温控、耐候与运输资料未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2975246011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：heated cat house for outside / heated outdoor cat house / heated dog house / outdoor heated cat house；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        12
+      ],
+      "row": 1672,
+      "serial": 1666,
+      "keyword": "heusom silent groom pro nail grinder",
+      "direction_key": "heusom silent groom pro nail grinder | pet nail grinder",
+      "values": [
+        1666,
+        "heusom silent groom pro nail grinder | pet nail grinder",
+        "heusom silent groom pro nail grinder",
+        "宠物电动磨甲器",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"110774\"; search_result_top3_pages_new_product_3m_count_share=\"18.00\"; 状态=REVIEW",
+        "待复核",
+        "磨甲器供电、电池和运输资料未确认；保留品牌原词，不生成仿牌建议。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2975364011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：silent groom pro / silent groom pro nail grinder"
+      ]
+    },
+    {
+      "candidate_ids": [
+        13
+      ],
+      "row": 1673,
+      "serial": 1667,
+      "keyword": "dog nail file",
+      "direction_key": "dog nail file | dog nail file",
+      "values": [
+        1667,
+        "dog nail file | dog nail file",
+        "dog nail file",
+        "宠物磨甲锉",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"51748\"; search_result_top3_pages_new_product_3m_count_share=\"15.00\"; 状态=REVIEW",
+        "待复核",
+        "原词未区分手工锉、磨甲板或带电磨甲器；不推断非电动结构。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2975364011；page=2；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        14
+      ],
+      "row": 1674,
+      "serial": 1668,
+      "keyword": "heated bleacher seat with backrest",
+      "direction_key": "heated bleacher seat with backrest | heated seat product",
+      "values": [
+        1668,
+        "heated bleacher seat with backrest | heated seat product",
+        "heated bleacher seat with backrest",
+        "加热座椅/坐垫",
+        "2026-10-30 09:13:12.884000",
+        "2026-10-30 09:13:12.884000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"36049\"; search_result_top3_pages_new_product_3m_count_share=\"18.00\"; 状态=REVIEW",
+        "待复核",
+        "保留座椅/坐垫混合形态；供电、电池、温控和具体结构未确认，不计数。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:13:12.884000+08:00；node_id=3395081；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：heated stadium seats with back support / heated hunting seat / heated stadium seats / heated bleacher seat；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        15
+      ],
+      "row": 1675,
+      "serial": 1669,
+      "keyword": "in wall cable management kit",
+      "direction_key": "in wall cable management kit | in-wall cable management kit",
+      "values": [
+        1669,
+        "in wall cable management kit | in-wall cable management kit",
+        "in wall cable management kit",
+        "墙内穿线套件",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"32603\"; search_result_top3_pages_new_product_3m_count_share=\"14.29\"; 状态=REVIEW",
+        "待复核",
+        "墙内套件是否包含电源插座/电气件、安装结构与电气分类未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=6577543011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        16
+      ],
+      "row": 1676,
+      "serial": 1670,
+      "keyword": "toe grips for senior dogs",
+      "direction_key": "toe grips for senior dogs | senior dog toe grips",
+      "values": [
+        1670,
+        "toe grips for senior dogs | senior dog toe grips",
+        "toe grips for senior dogs",
+        "老年犬趾甲防滑套",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"26738\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=REVIEW",
+        "待复核",
+        "趾套结构、适用范围及是否含康复/治疗宣称未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2975364011；page=3；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        17
+      ],
+      "row": 1677,
+      "serial": 1671,
+      "keyword": "small tablet",
+      "direction_key": "small tablet | tablet computer",
+      "values": [
+        1671,
+        "small tablet | tablet computer",
+        "small tablet",
+        "平板电脑",
+        "2026-10-30 09:23:32.271000",
+        "2026-10-30 09:23:32.271000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"22561\"; search_result_top3_pages_new_product_3m_count_share=\"18.48\"; 状态=REVIEW",
+        "待复核",
+        "电池与无线电子设备，规格、运输与FCC资料未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:23:32.271000+08:00；node_id=510246；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        18
+      ],
+      "row": 1678,
+      "serial": 1672,
+      "keyword": "lupas con luz de aumento profesional",
+      "direction_key": "lupas con luz de aumento profesional | illuminated magnifier",
+      "values": [
+        1672,
+        "lupas con luz de aumento profesional | illuminated magnifier",
+        "lupas con luz de aumento profesional",
+        "带灯放大镜",
+        "2026-10-30 09:13:16.587000",
+        "2026-10-30 09:13:16.587000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"14329\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=REVIEW",
+        "待复核",
+        "带灯放大镜的供电/电池及具体形态未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:13:16.587000+08:00；node_id=8090802011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：led illuminated magnifying glass"
+      ]
+    },
+    {
+      "candidate_ids": [
+        19
+      ],
+      "row": 1679,
+      "serial": 1673,
+      "keyword": "cake pop roller",
+      "direction_key": "cake pop roller | cake pop roller",
+      "values": [
+        1673,
+        "cake pop roller | cake pop roller",
+        "cake pop roller",
+        "棒棒糖蛋糕成型滚压工具",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"13685\"; search_result_top3_pages_new_product_3m_count_share=\"15.00\"; 状态=REVIEW",
+        "待复核",
+        "滚压结构与食品接触部件材质未确认，不推断硅胶/不锈钢。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2231402011；page=2；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        20
+      ],
+      "row": 1680,
+      "serial": 1674,
+      "keyword": "aerografo para pasteleria",
+      "direction_key": "aerografo para pasteleria | pastry airbrush",
+      "values": [
+        1674,
+        "aerografo para pasteleria | pastry airbrush",
+        "aerografo para pasteleria",
+        "糕点喷绘工具",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"9161\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=REVIEW",
+        "待复核",
+        "喷绘器是否含电动压缩机、电池或色料，以及食品接触用途未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=2231402011；page=3；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        21
+      ],
+      "row": 1681,
+      "serial": 1675,
+      "keyword": "parking lot striping machine",
+      "direction_key": "parking lot striping machine | parking-lot line striper",
+      "values": [
+        1675,
+        "parking lot striping machine | parking-lot line striper",
+        "parking lot striping machine",
+        "停车场划线机",
+        "2026-10-30 09:19:45.138000",
+        "2026-10-30 09:19:45.138000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"8922\"; search_result_top3_pages_new_product_3m_count_share=\"18.00\"; 状态=REVIEW",
+        "待复核",
+        "机器是否电动、是否捆绑涂料/气雾罐及运输分类未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:19:45.138000+08:00；node_id=13292501；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：line striping machine / striping machine / court line tape machine / paint striper；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        22
+      ],
+      "row": 1682,
+      "serial": 1676,
+      "keyword": "wheel barrel",
+      "direction_key": "wheel barrel | wheelbarrow",
+      "values": [
+        1676,
+        "wheel barrel | wheelbarrow",
+        "wheel barrel",
+        "园艺独轮车",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"6103\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=REVIEW",
+        "待复核",
+        "原词wheel barrel位于Gardening Tools来源，尚不能区分成人园艺车与儿童玩具，不改写为已确认成人款。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=166352011；page=3；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        23
+      ],
+      "row": 1683,
+      "serial": 1677,
+      "keyword": "rog xbox ally x20 case",
+      "direction_key": "rog xbox ally x20 case | handheld-game-console case",
+      "values": [
+        1677,
+        "rog xbox ally x20 case | handheld-game-console case",
+        "rog xbox ally x20 case",
+        "掌机保护收纳盒",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"5638\"; search_result_top3_pages_new_product_3m_count_share=\"17.24\"; 状态=REVIEW",
+        "待复核",
+        "保留原词x20，型号及设备适配不明确；不擅自纠正型号。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=290458；page=3；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        24
+      ],
+      "row": 1684,
+      "serial": 1678,
+      "keyword": "balance beads",
+      "direction_key": "balance beads | balance beads",
+      "values": [
+        1678,
+        "balance beads | balance beads",
+        "balance beads",
+        "轮胎动平衡珠",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"3758\"; search_result_top3_pages_new_product_3m_count_share=\"16.36\"; 状态=REVIEW",
+        "待复核",
+        "车辆适配、材料、安装方法和安全用途未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=15709161；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        25
+      ],
+      "row": 1685,
+      "serial": 1679,
+      "keyword": "kitchen towels",
+      "direction_key": "kitchen towels | kitchen linen set",
+      "values": [
+        1679,
+        "kitchen towels | kitchen linen set",
+        "kitchen towels",
+        "厨房布艺套装",
+        "2026-10-30 09:13:57.988000",
+        "2026-10-30 09:13:57.988000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"565637\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:13:57.988000+08:00；node_id=3741961；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：oven mitts and pot holders sets / kitchen set / halloween kitchen towels / kitchen rug set；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        26
+      ],
+      "row": 1686,
+      "serial": 1680,
+      "keyword": "helium tank for balloons at home",
+      "direction_key": "helium tank for balloons at home | helium tank",
+      "values": [
+        1680,
+        "helium tank for balloons at home | helium tank",
+        "helium tank for balloons at home",
+        "氦气罐",
+        "2026-10-30 09:11:30.030000",
+        "2026-10-30 09:11:30.030000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"210278\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:30.030000+08:00；node_id=2341089011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：helium tank / helium tank for balloons / hellium tanks for balloons at home / elio para globos"
+      ]
+    },
+    {
+      "candidate_ids": [
+        27
+      ],
+      "row": 1687,
+      "serial": 1681,
+      "keyword": "whistle",
+      "direction_key": "whistle | sports whistle",
+      "values": [
+        1681,
+        "whistle | sports whistle",
+        "whistle",
+        "体育口哨",
+        "2026-10-30 09:13:09.052000",
+        "2026-10-30 09:13:09.052000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"203142\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:13:09.052000+08:00；node_id=3394971；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：nerf football whistle / train whistle for kids / metal whistle / safety whistle；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        28
+      ],
+      "row": 1688,
+      "serial": 1682,
+      "keyword": "water balloons",
+      "direction_key": "water balloons | water balloon",
+      "values": [
+        1682,
+        "water balloons | water balloon",
+        "water balloons",
+        "水气球",
+        "2026-10-30 09:11:30.030000",
+        "2026-10-30 09:11:30.030000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"81145\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:30.030000+08:00；node_id=2341089011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        29
+      ],
+      "row": 1689,
+      "serial": 1683,
+      "keyword": "silver polishing cloth",
+      "direction_key": "silver polishing cloth | jewelry polishing cloth",
+      "values": [
+        1683,
+        "silver polishing cloth | jewelry polishing cloth",
+        "silver polishing cloth",
+        "珠宝抛光布",
+        "2026-10-30 09:21:59.230000",
+        "2026-10-30 09:21:59.230000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"56326\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:59.230000+08:00；node_id=12896191；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：sunshine polishing cloth / jewelry cleaning cloth / silver polishing cloth for jewelry / jewelry polishing cloth；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        30
+      ],
+      "row": 1690,
+      "serial": 1684,
+      "keyword": "drain cleaner tool",
+      "direction_key": "drain cleaner tool | drain hair remover tool",
+      "values": [
+        1684,
+        "drain cleaner tool | drain hair remover tool",
+        "drain cleaner tool",
+        "排水口除毛工具",
+        "2026-10-30 09:07:02.582000",
+        "2026-10-30 09:07:02.582000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"53955\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:07:02.582000+08:00；node_id=3226846011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：unclog drain tool / drain hair remover tool / drain brush / hair drain clog remover"
+      ]
+    },
+    {
+      "candidate_ids": [
+        31
+      ],
+      "row": 1691,
+      "serial": 1685,
+      "keyword": "fiberglass repair kit",
+      "direction_key": "fiberglass repair kit | fiberglass repair kit",
+      "values": [
+        1685,
+        "fiberglass repair kit | fiberglass repair kit",
+        "fiberglass repair kit",
+        "玻璃纤维修补套件",
+        "2026-10-30 09:18:30.834000",
+        "2026-10-30 09:18:30.834000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"52125\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:30.834000+08:00；node_id=10208184011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：fiberglass kit / gelcoat repair kit for boats / gel coat repair kit"
+      ]
+    },
+    {
+      "candidate_ids": [
+        32
+      ],
+      "row": 1692,
+      "serial": 1686,
+      "keyword": "cabinet lock",
+      "direction_key": "cabinet lock | cabinet lock",
+      "values": [
+        1686,
+        "cabinet lock | cabinet lock",
+        "cabinet lock",
+        "柜锁",
+        "2026-10-30 09:11:45.099000",
+        "2026-10-30 09:11:45.099000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"41380\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:45.099000+08:00；node_id=511384；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        33
+      ],
+      "row": 1693,
+      "serial": 1687,
+      "keyword": "presta valve adaptor",
+      "direction_key": "presta valve adaptor | presta valve adapter",
+      "values": [
+        1687,
+        "presta valve adaptor | presta valve adapter",
+        "presta valve adaptor",
+        "法式气嘴转接头",
+        "2026-10-30 09:11:30.030000",
+        "2026-10-30 09:11:30.030000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"40711\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:30.030000+08:00；node_id=2341089011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        34
+      ],
+      "row": 1694,
+      "serial": 1688,
+      "keyword": "ball pump needle",
+      "direction_key": "ball pump needle | pump inflation needle",
+      "values": [
+        1688,
+        "ball pump needle | pump inflation needle",
+        "ball pump needle",
+        "球类充气针",
+        "2026-10-30 09:11:34.968000",
+        "2026-10-30 09:11:34.968000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"33522\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:34.968000+08:00；node_id=2341089011；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：ball needles for air pump / air pump needles for balls"
+      ]
+    },
+    {
+      "candidate_ids": [
+        35
+      ],
+      "row": 1695,
+      "serial": 1689,
+      "keyword": "ironing board hanger wall mount",
+      "direction_key": "ironing board hanger wall mount | ironing-board holder",
+      "values": [
+        1689,
+        "ironing board hanger wall mount | ironing-board holder",
+        "ironing board hanger wall mount",
+        "熨衣板挂架",
+        "2026-10-30 09:23:25.076000",
+        "2026-10-30 09:23:25.076000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"31659\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:23:25.076000+08:00；node_id=510246；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：ironing board hanger / over the door ironing board holder / iron holder"
+      ]
+    },
+    {
+      "candidate_ids": [
+        36
+      ],
+      "row": 1696,
+      "serial": 1690,
+      "keyword": "seat covers for dining room chairs",
+      "direction_key": "seat covers for dining room chairs | chair cover",
+      "values": [
+        1690,
+        "seat covers for dining room chairs | chair cover",
+        "seat covers for dining room chairs",
+        "椅套",
+        "2026-10-30 09:09:17.069000",
+        "2026-10-30 09:09:17.069000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"31506\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:09:17.069000+08:00；node_id=3735851；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：chair seat covers / dining chair seat covers / seat covers for chairs / kitchen chair covers"
+      ]
+    },
+    {
+      "candidate_ids": [
+        37
+      ],
+      "row": 1697,
+      "serial": 1691,
+      "keyword": "small storage box",
+      "direction_key": "small storage box | small storage box",
+      "values": [
+        1691,
+        "small storage box | small storage box",
+        "small storage box",
+        "小型收纳盒",
+        "2026-10-30 09:20:42.737000",
+        "2026-10-30 09:20:42.737000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"29149\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:20:42.737000+08:00；node_id=8090936011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：small containers / plastic organizer box / small plastic box / small storage containers；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        38
+      ],
+      "row": 1698,
+      "serial": 1692,
+      "keyword": "long needle nose pliers",
+      "direction_key": "long needle nose pliers | long needle-nose pliers",
+      "values": [
+        1692,
+        "long needle nose pliers | long needle-nose pliers",
+        "long needle nose pliers",
+        "长尖嘴钳",
+        "2026-10-30 09:08:22.263000",
+        "2026-10-30 09:08:22.263000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"25932\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:08:22.263000+08:00；node_id=8090800011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：flat nose pliers"
+      ]
+    },
+    {
+      "candidate_ids": [
+        39
+      ],
+      "row": 1699,
+      "serial": 1693,
+      "keyword": "necklace making kit",
+      "direction_key": "necklace making kit | jewelry-making kit",
+      "values": [
+        1693,
+        "necklace making kit | jewelry-making kit",
+        "necklace making kit",
+        "首饰制作材料包",
+        "2026-10-30 09:16:08.950000",
+        "2026-10-30 09:16:08.950000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"24667\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:16:08.950000+08:00；node_id=262593011；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：kumihimo bracelet kit / pony beads kit"
+      ]
+    },
+    {
+      "candidate_ids": [
+        40
+      ],
+      "row": 1700,
+      "serial": 1694,
+      "keyword": "clothes folding board",
+      "direction_key": "clothes folding board | clothes folding board",
+      "values": [
+        1694,
+        "clothes folding board | clothes folding board",
+        "clothes folding board",
+        "衣物折叠板",
+        "2026-10-30 09:23:32.271000",
+        "2026-10-30 09:23:32.271000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"24235\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:23:32.271000+08:00；node_id=510246；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：laundry folding board"
+      ]
+    },
+    {
+      "candidate_ids": [
+        41
+      ],
+      "row": 1701,
+      "serial": 1695,
+      "keyword": "marking paint",
+      "direction_key": "marking paint | marking paint",
+      "values": [
+        1695,
+        "marking paint | marking paint",
+        "marking paint",
+        "划线标记涂料",
+        "2026-10-30 09:21:02.684000",
+        "2026-10-30 09:21:02.684000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"22860\"; search_result_top3_pages_new_product_3m_count_share=\"5.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:02.684000+08:00；node_id=3395011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：parking lot paint / striping paint / field paint / parking lot striping paint；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        42
+      ],
+      "row": 1702,
+      "serial": 1696,
+      "keyword": "gutter screws",
+      "direction_key": "gutter screws | gutter screw",
+      "values": [
+        1696,
+        "gutter screws | gutter screw",
+        "gutter screws",
+        "雨水槽螺钉",
+        "2026-10-30 09:09:21.462000",
+        "2026-10-30 09:09:21.462000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"20479\"; search_result_top3_pages_new_product_3m_count_share=\"6.45\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.45%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:09:21.462000+08:00；node_id=16412271；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        43
+      ],
+      "row": 1703,
+      "serial": 1697,
+      "keyword": "dwr spray",
+      "direction_key": "dwr spray | waterproofing spray",
+      "values": [
+        1697,
+        "dwr spray | waterproofing spray",
+        "dwr spray",
+        "防水喷剂",
+        "2026-10-30 09:18:30.834000",
+        "2026-10-30 09:18:30.834000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"18295\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:30.834000+08:00；node_id=10208184011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：dwr waterproofing"
+      ]
+    },
+    {
+      "candidate_ids": [
+        44
+      ],
+      "row": 1704,
+      "serial": 1698,
+      "keyword": "sky dancer",
+      "direction_key": "sky dancer | inflatable advertising tube man",
+      "values": [
+        1698,
+        "sky dancer | inflatable advertising tube man",
+        "sky dancer",
+        "充气广告气模",
+        "2026-10-30 09:11:41.301000",
+        "2026-10-30 09:11:41.301000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"16497\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:41.301000+08:00；node_id=2341089011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：inflatable tube man"
+      ]
+    },
+    {
+      "candidate_ids": [
+        45
+      ],
+      "row": 1705,
+      "serial": 1699,
+      "keyword": "balloon tie tool",
+      "direction_key": "balloon tie tool | balloon tying tool",
+      "values": [
+        1699,
+        "balloon tie tool | balloon tying tool",
+        "balloon tie tool",
+        "气球打结器",
+        "2026-10-30 09:11:41.301000",
+        "2026-10-30 09:11:41.301000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"15929\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:41.301000+08:00；node_id=2341089011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        46
+      ],
+      "row": 1706,
+      "serial": 1700,
+      "keyword": "microwave kiln",
+      "direction_key": "microwave kiln | glass fusing kiln",
+      "values": [
+        1700,
+        "microwave kiln | glass fusing kiln",
+        "microwave kiln",
+        "玻璃熔融窑炉",
+        "2026-10-30 09:10:34.880000",
+        "2026-10-30 09:10:34.880000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"15500\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:10:34.880000+08:00；node_id=8090782011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：microwave kiln for glass fusing / glass kiln"
+      ]
+    },
+    {
+      "candidate_ids": [
+        47
+      ],
+      "row": 1707,
+      "serial": 1701,
+      "keyword": "silver polish for silverware",
+      "direction_key": "silver polish for silverware | jewelry polishing chemical",
+      "values": [
+        1701,
+        "silver polish for silverware | jewelry polishing chemical",
+        "silver polish for silverware",
+        "珠宝抛光剂/湿巾",
+        "2026-10-30 09:21:59.230000",
+        "2026-10-30 09:21:59.230000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"14216\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:59.230000+08:00；node_id=12896191；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：tarnish remover for jewelry / hagerty silver polish / silver polish for jewelry / microcrystalline wax；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        48
+      ],
+      "row": 1708,
+      "serial": 1702,
+      "keyword": "valance clips for blinds",
+      "direction_key": "valance clips for blinds | blind valance clip",
+      "values": [
+        1702,
+        "valance clips for blinds | blind valance clip",
+        "valance clips for blinds",
+        "百叶窗帘头固定夹",
+        "2026-10-30 09:09:25.626000",
+        "2026-10-30 09:09:25.626000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"14158\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:09:25.626000+08:00；node_id=16412271；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：valance clips"
+      ]
+    },
+    {
+      "candidate_ids": [
+        49
+      ],
+      "row": 1709,
+      "serial": 1703,
+      "keyword": "agility poles",
+      "direction_key": "agility poles | agility training pole",
+      "values": [
+        1703,
+        "agility poles | agility training pole",
+        "agility poles",
+        "敏捷训练杆",
+        "2026-10-30 09:19:12.397000",
+        "2026-10-30 09:19:12.397000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"12003\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:19:12.397000+08:00；node_id=3394981；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        50
+      ],
+      "row": 1710,
+      "serial": 1704,
+      "keyword": "fishing rod repair kit",
+      "direction_key": "fishing rod repair kit | fishing rod repair kit",
+      "values": [
+        1704,
+        "fishing rod repair kit | fishing rod repair kit",
+        "fishing rod repair kit",
+        "钓竿修补套件",
+        "2026-10-30 09:18:30.834000",
+        "2026-10-30 09:18:30.834000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"11947\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:30.834000+08:00；node_id=10208184011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        51
+      ],
+      "row": 1711,
+      "serial": 1705,
+      "keyword": "handrail bracket",
+      "direction_key": "handrail bracket | handrail bracket",
+      "values": [
+        1705,
+        "handrail bracket | handrail bracket",
+        "handrail bracket",
+        "扶手支架",
+        "2026-10-30 09:09:29.432000",
+        "2026-10-30 09:09:29.432000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"10163\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:09:29.432000+08:00；node_id=16412271；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        52
+      ],
+      "row": 1712,
+      "serial": 1706,
+      "keyword": "puck lock",
+      "direction_key": "puck lock | puck lock",
+      "values": [
+        1706,
+        "puck lock | puck lock",
+        "puck lock",
+        "圆饼锁",
+        "2026-10-30 09:11:45.099000",
+        "2026-10-30 09:11:45.099000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"7540\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:45.099000+08:00；node_id=511384；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        53
+      ],
+      "row": 1713,
+      "serial": 1707,
+      "keyword": "4x4 post spike",
+      "direction_key": "4x4 post spike | post spike",
+      "values": [
+        1707,
+        "4x4 post spike | post spike",
+        "4x4 post spike",
+        "立柱地钉",
+        "2026-10-30 09:09:25.626000",
+        "2026-10-30 09:09:25.626000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"6887\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:09:25.626000+08:00；node_id=16412271；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        54
+      ],
+      "row": 1714,
+      "serial": 1708,
+      "keyword": "referee flags",
+      "direction_key": "referee flags | sports referee flag",
+      "values": [
+        1708,
+        "referee flags | sports referee flag",
+        "referee flags",
+        "裁判旗",
+        "2026-10-30 09:13:00.280000",
+        "2026-10-30 09:13:00.280000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"6483\"; search_result_top3_pages_new_product_3m_count_share=\"9.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=9.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:13:00.280000+08:00；node_id=3394971；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：referee flag / football flags for referees / penalty flags for referee / football penalty flags；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        55
+      ],
+      "row": 1715,
+      "serial": 1709,
+      "keyword": "loto locks",
+      "direction_key": "loto locks | lockout padlock",
+      "values": [
+        1709,
+        "loto locks | lockout padlock",
+        "loto locks",
+        "上锁挂牌安全锁",
+        "2026-10-30 09:11:45.099000",
+        "2026-10-30 09:11:45.099000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"6122\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:45.099000+08:00；node_id=511384；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        56
+      ],
+      "row": 1716,
+      "serial": 1710,
+      "keyword": "gate kit",
+      "direction_key": "gate kit | gate kit",
+      "values": [
+        1710,
+        "gate kit | gate kit",
+        "gate kit",
+        "门栏套件",
+        "2026-10-30 09:09:29.432000",
+        "2026-10-30 09:09:29.432000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"5966\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:09:29.432000+08:00；node_id=16412271；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        57
+      ],
+      "row": 1717,
+      "serial": 1711,
+      "keyword": "property line markers",
+      "direction_key": "property line markers | survey stake",
+      "values": [
+        1711,
+        "property line markers | survey stake",
+        "property line markers",
+        "测量标记桩",
+        "2026-10-30 09:21:02.684000",
+        "2026-10-30 09:21:02.684000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"4445\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:02.684000+08:00；node_id=3395011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：survey markers / property markers / survey stakes"
+      ]
+    },
+    {
+      "candidate_ids": [
+        58
+      ],
+      "row": 1718,
+      "serial": 1712,
+      "keyword": "mesh ball bag",
+      "direction_key": "mesh ball bag | mesh ball bag",
+      "values": [
+        1712,
+        "mesh ball bag | mesh ball bag",
+        "mesh ball bag",
+        "网状球袋",
+        "2026-10-30 09:21:55.572000",
+        "2026-10-30 09:21:55.572000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"4175\"; search_result_top3_pages_new_product_3m_count_share=\"7.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=7.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:55.572000+08:00；node_id=12118748011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：ball bags mesh"
+      ]
+    },
+    {
+      "candidate_ids": [
+        59
+      ],
+      "row": 1719,
+      "serial": 1713,
+      "keyword": "volleyball cart",
+      "direction_key": "volleyball cart | volleyball cart",
+      "values": [
+        1713,
+        "volleyball cart | volleyball cart",
+        "volleyball cart",
+        "排球球车",
+        "2026-10-30 09:21:55.572000",
+        "2026-10-30 09:21:55.572000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"3344\"; search_result_top3_pages_new_product_3m_count_share=\"5.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:55.572000+08:00；node_id=12118748011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        60
+      ],
+      "row": 1720,
+      "serial": 1714,
+      "keyword": "tent seam sealer",
+      "direction_key": "tent seam sealer | tent seam sealer",
+      "values": [
+        1714,
+        "tent seam sealer | tent seam sealer",
+        "tent seam sealer",
+        "帐篷接缝密封剂",
+        "2026-10-30 09:18:34.533000",
+        "2026-10-30 09:18:34.533000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"3327\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:34.533000+08:00；node_id=10208184011；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        61
+      ],
+      "row": 1721,
+      "serial": 1715,
+      "keyword": "dots for spots",
+      "direction_key": "dots for spots | floor marker",
+      "values": [
+        1715,
+        "dots for spots | floor marker",
+        "dots for spots",
+        "场地地面标记片",
+        "2026-10-30 09:21:02.684000",
+        "2026-10-30 09:21:02.684000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"2061\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=2061，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:02.684000+08:00；node_id=3395011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：floor dots for classroom / spot markers / rubber dots / poly dots；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        62
+      ],
+      "row": 1722,
+      "serial": 1716,
+      "keyword": "trail markers",
+      "direction_key": "trail markers | trail marker",
+      "values": [
+        1716,
+        "trail markers | trail marker",
+        "trail markers",
+        "步道标记牌",
+        "2026-10-30 09:21:02.684000",
+        "2026-10-30 09:21:02.684000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"1995\"; search_result_top3_pages_new_product_3m_count_share=\"3.45\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=1995，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.45%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:02.684000+08:00；node_id=3395011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：trail markers for hunting"
+      ]
+    },
+    {
+      "candidate_ids": [
+        63
+      ],
+      "row": 1723,
+      "serial": 1717,
+      "keyword": "soccer bench",
+      "direction_key": "soccer bench | portable team bench",
+      "values": [
+        1717,
+        "soccer bench | portable team bench",
+        "soccer bench",
+        "便携球队长凳",
+        "2026-10-30 09:15:10.442000",
+        "2026-10-30 09:15:10.442000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"1927\"; search_result_top3_pages_new_product_3m_count_share=\"8.24\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=1927，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=8.24%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:15:10.442000+08:00；node_id=3394811；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：soccer benches for team / team bench / team bench soccer / sideline bench for soccer；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        64
+      ],
+      "row": 1724,
+      "serial": 1718,
+      "keyword": "glass cabochons",
+      "direction_key": "glass cabochons | glass cabochon",
+      "values": [
+        1718,
+        "glass cabochons | glass cabochon",
+        "glass cabochons",
+        "玻璃宝石片",
+        "2026-10-30 09:10:34.880000",
+        "2026-10-30 09:10:34.880000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"1323\"; search_result_top3_pages_new_product_3m_count_share=\"2.02\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=1323，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.02%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:10:34.880000+08:00；node_id=8090782011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：glass cabochons for jewelry making / clear glass cabochons"
+      ]
+    },
+    {
+      "candidate_ids": [
+        65
+      ],
+      "row": 1725,
+      "serial": 1719,
+      "keyword": "scorecard holder",
+      "direction_key": "scorecard holder | scorecard holder",
+      "values": [
+        1719,
+        "scorecard holder | scorecard holder",
+        "scorecard holder",
+        "记分卡夹",
+        "2026-10-30 09:22:30.209000",
+        "2026-10-30 09:22:30.209000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"910\"; search_result_top3_pages_new_product_3m_count_share=\"6.56\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=910，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.56%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:22:30.209000+08:00；node_id=3394941；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        66
+      ],
+      "row": 1726,
+      "serial": 1720,
+      "keyword": "tennis score keeper",
+      "direction_key": "tennis score keeper | tennis scorekeeper",
+      "values": [
+        1720,
+        "tennis score keeper | tennis scorekeeper",
+        "tennis score keeper",
+        "网球计分器",
+        "2026-10-30 09:22:30.209000",
+        "2026-10-30 09:22:30.209000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"900\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=900，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:22:30.209000+08:00；node_id=3394941；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        67
+      ],
+      "row": 1727,
+      "serial": 1721,
+      "keyword": "pickleball court marking kit",
+      "direction_key": "pickleball court marking kit | court line tape and marker",
+      "values": [
+        1721,
+        "pickleball court marking kit | court line tape and marker",
+        "pickleball court marking kit",
+        "球场标线套件",
+        "2026-10-30 09:21:02.684000",
+        "2026-10-30 09:21:02.684000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"789\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=789，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:21:02.684000+08:00；node_id=3395011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：pickleball lines / pickleball court tape / volleyball lines"
+      ]
+    },
+    {
+      "candidate_ids": [
+        68
+      ],
+      "row": 1728,
+      "serial": 1722,
+      "keyword": "soccer poles",
+      "direction_key": "soccer poles | soccer training pole",
+      "values": [
+        1722,
+        "soccer poles | soccer training pole",
+        "soccer poles",
+        "足球训练杆",
+        "2026-10-30 09:14:05.587000",
+        "2026-10-30 09:14:05.587000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"543\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=543，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:14:05.587000+08:00；node_id=3394991；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：soccer training poles"
+      ]
+    },
+    {
+      "candidate_ids": [
+        69
+      ],
+      "row": 1729,
+      "serial": 1723,
+      "keyword": "portable pickleball court flooring",
+      "direction_key": "portable pickleball court flooring | court floor tile",
+      "values": [
+        1723,
+        "portable pickleball court flooring | court floor tile",
+        "portable pickleball court flooring",
+        "球场铺地片",
+        "2026-10-30 09:20:57.518000",
+        "2026-10-30 09:20:57.518000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"527\"; search_result_top3_pages_new_product_3m_count_share=\"6.74\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=527，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.74%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:20:57.518000+08:00；node_id=3395011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：pickleball mat"
+      ]
+    },
+    {
+      "candidate_ids": [
+        70
+      ],
+      "row": 1730,
+      "serial": 1724,
+      "keyword": "jewelers bench",
+      "direction_key": "jewelers bench | jeweler workbench",
+      "values": [
+        1724,
+        "jewelers bench | jeweler workbench",
+        "jewelers bench",
+        "珠宝工作台",
+        "2026-10-30 09:18:13.488000",
+        "2026-10-30 09:18:13.488000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"304\"; search_result_top3_pages_new_product_3m_count_share=\"1.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=304，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:13.488000+08:00；node_id=8090814011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        71
+      ],
+      "row": 1731,
+      "serial": 1725,
+      "keyword": "soccer corner flags",
+      "direction_key": "soccer corner flags | sports corner flag",
+      "values": [
+        1725,
+        "soccer corner flags | sports corner flag",
+        "soccer corner flags",
+        "球场角旗",
+        "2026-10-30 09:14:05.587000",
+        "2026-10-30 09:14:05.587000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"247\"; search_result_top3_pages_new_product_3m_count_share=\"12.77\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=247，不严格大于3000；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:14:05.587000+08:00；node_id=3394991；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：soccer corner flags set of 4 / corner flags / corner flags for soccer field"
+      ]
+    },
+    {
+      "candidate_ids": [
+        72
+      ],
+      "row": 1732,
+      "serial": 1726,
+      "keyword": "dugout organizer baseball",
+      "direction_key": "dugout organizer baseball | baseball dugout organizer",
+      "values": [
+        1726,
+        "dugout organizer baseball | baseball dugout organizer",
+        "dugout organizer baseball",
+        "棒球休息区收纳架",
+        "2026-10-30 09:10:53.185000",
+        "2026-10-30 09:10:53.185000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"223\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=223，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:10:53.185000+08:00；node_id=3394851；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        73
+      ],
+      "row": 1733,
+      "serial": 1727,
+      "keyword": "soccer red and yellow cards",
+      "direction_key": "soccer red and yellow cards | soccer referee card",
+      "values": [
+        1727,
+        "soccer red and yellow cards | soccer referee card",
+        "soccer red and yellow cards",
+        "足球裁判红黄牌",
+        "2026-10-30 09:22:26.351000",
+        "2026-10-30 09:22:26.351000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"219\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=219，不严格大于3000；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:22:26.351000+08:00；node_id=3394941；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：volleyball cards"
+      ]
+    },
+    {
+      "candidate_ids": [
+        74
+      ],
+      "row": 1734,
+      "serial": 1728,
+      "keyword": "line up cards softball",
+      "direction_key": "line up cards softball | softball lineup card",
+      "values": [
+        1728,
+        "line up cards softball | softball lineup card",
+        "line up cards softball",
+        "垒球阵容卡",
+        "2026-10-30 09:10:53.185000",
+        "2026-10-30 09:10:53.185000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"159\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=159，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:10:53.185000+08:00；node_id=3394851；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        75
+      ],
+      "row": 1735,
+      "serial": 1729,
+      "keyword": "football scoreboard",
+      "direction_key": "football scoreboard | sport scoreboard",
+      "values": [
+        1729,
+        "football scoreboard | sport scoreboard",
+        "football scoreboard",
+        "体育记分牌",
+        "2026-10-30 09:10:53.185000",
+        "2026-10-30 09:10:53.185000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"149\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=149，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:10:53.185000+08:00；node_id=3394851；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：baseball scoreboard"
+      ]
+    },
+    {
+      "candidate_ids": [
+        76
+      ],
+      "row": 1736,
+      "serial": 1730,
+      "keyword": "modeling wax",
+      "direction_key": "modeling wax | jewelry carving wax",
+      "values": [
+        1730,
+        "modeling wax | jewelry carving wax",
+        "modeling wax",
+        "首饰雕刻蜡",
+        "2026-10-30 09:11:03.653000",
+        "2026-10-30 09:11:03.653000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"125\"; search_result_top3_pages_new_product_3m_count_share=\"6.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=125，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:03.653000+08:00；node_id=12896201；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：jewelry wax / sculpting wax / carving wax / lost wax casting kit"
+      ]
+    },
+    {
+      "candidate_ids": [
+        77
+      ],
+      "row": 1737,
+      "serial": 1731,
+      "keyword": "letter and number stamps",
+      "direction_key": "letter and number stamps | metal letter stamp",
+      "values": [
+        1731,
+        "letter and number stamps | metal letter stamp",
+        "letter and number stamps",
+        "字母数字金属印章",
+        "2026-10-30 09:18:13.488000",
+        "2026-10-30 09:18:13.488000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"102\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=102，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:13.488000+08:00；node_id=8090814011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        78
+      ],
+      "row": 1738,
+      "serial": 1732,
+      "keyword": "football down marker",
+      "direction_key": "football down marker | football down marker",
+      "values": [
+        1732,
+        "football down marker | football down marker",
+        "football down marker",
+        "橄榄球档数标志牌",
+        "2026-10-30 09:20:50.035000",
+        "2026-10-30 09:20:50.035000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"99\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=99，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:20:50.035000+08:00；node_id=3395011；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        79
+      ],
+      "row": 1739,
+      "serial": 1733,
+      "keyword": "glassline paint for glass fusing",
+      "direction_key": "glassline paint for glass fusing | glass fusing paint",
+      "values": [
+        1733,
+        "glassline paint for glass fusing | glass fusing paint",
+        "glassline paint for glass fusing",
+        "玻璃熔融用颜料",
+        "2026-10-30 09:10:34.880000",
+        "2026-10-30 09:10:34.880000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"97\"; search_result_top3_pages_new_product_3m_count_share=\"1.12\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=97，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.12%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:10:34.880000+08:00；node_id=8090782011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        80
+      ],
+      "row": 1740,
+      "serial": 1734,
+      "keyword": "jewelry anvil",
+      "direction_key": "jewelry anvil | jeweler anvil",
+      "values": [
+        1734,
+        "jewelry anvil | jeweler anvil",
+        "jewelry anvil",
+        "首饰制作小铁砧",
+        "2026-10-30 09:18:13.488000",
+        "2026-10-30 09:18:13.488000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"92\"; search_result_top3_pages_new_product_3m_count_share=\"3.30\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=92，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.30%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:13.488000+08:00；node_id=8090814011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        81
+      ],
+      "row": 1741,
+      "serial": 1735,
+      "keyword": "fused glass molds",
+      "direction_key": "fused glass molds | glass fusing mold",
+      "values": [
+        1735,
+        "fused glass molds | glass fusing mold",
+        "fused glass molds",
+        "玻璃熔融模具",
+        "2026-10-30 09:10:34.880000",
+        "2026-10-30 09:10:34.880000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"22\"; search_result_top3_pages_new_product_3m_count_share=\"3.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=22，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:10:34.880000+08:00；node_id=8090782011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：glass fusing molds"
+      ]
+    },
+    {
+      "candidate_ids": [
+        82
+      ],
+      "row": 1742,
+      "serial": 1736,
+      "keyword": "texture mats for clay",
+      "direction_key": "texture mats for clay | clay texture mat",
+      "values": [
+        1736,
+        "texture mats for clay | clay texture mat",
+        "texture mats for clay",
+        "黏土纹理垫",
+        "2026-10-30 09:12:33.552000",
+        "2026-10-30 09:12:33.552000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"6\"; search_result_top3_pages_new_product_3m_count_share=\"5.81\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=6，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=5.81%，不严格大于12%；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:12:33.552000+08:00；node_id=8090806011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        83
+      ],
+      "row": 1743,
+      "serial": 1737,
+      "keyword": "waterproof phone pouch",
+      "direction_key": "waterproof phone pouch | phone pouch",
+      "values": [
+        1737,
+        "waterproof phone pouch | phone pouch",
+        "waterproof phone pouch",
+        "手机防水袋",
+        "2026-10-30 09:11:30.030000",
+        "2026-10-30 09:11:30.030000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"180412\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "手机/私人定制/明确节日、季节或年份限定排除；触发词：waterproof phone pouch；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:11:30.030000+08:00；node_id=2341089011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        84
+      ],
+      "row": 1744,
+      "serial": 1738,
+      "keyword": "laundry basket with wheels",
+      "direction_key": "laundry basket with wheels | rolling laundry basket",
+      "values": [
+        1738,
+        "laundry basket with wheels | rolling laundry basket",
+        "laundry basket with wheels",
+        "带轮洗衣篮",
+        "2026-10-30 09:15:21.755000",
+        "2026-10-30 09:15:21.755000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"159845\"; search_result_top3_pages_new_product_3m_count_share=\"12.90\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "通用收纳篮，无明确差异化证据。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:15:21.755000+08:00；node_id=3744381；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：rolling laundry basket / laundry hamper with wheels / hamper with wheels / laundry cart with wheels；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        85
+      ],
+      "row": 1745,
+      "serial": 1739,
+      "keyword": "drano max gel clog remover",
+      "direction_key": "drano max gel clog remover | chemical drain cleaner",
+      "values": [
+        1739,
+        "drano max gel clog remover | chemical drain cleaner",
+        "drano max gel clog remover",
+        "化学管道疏通剂",
+        "2026-10-30 09:07:02.582000",
+        "2026-10-30 09:07:02.582000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"127686\"; search_result_top3_pages_new_product_3m_count_share=\"4.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "明确液体/凝胶/溶解剂或杀根用途，成分、运输和分类资料未确认。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:07:02.582000+08:00；node_id=3226846011；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：liquid plumber drain cleaner / drano max gel drain clog remover / root killer for sewer line / green gobbler drain clog dissolver"
+      ]
+    },
+    {
+      "candidate_ids": [
+        86
+      ],
+      "row": 1746,
+      "serial": 1740,
+      "keyword": "sondur travel cushion",
+      "direction_key": "sondur travel cushion | travel seat cushion",
+      "values": [
+        1740,
+        "sondur travel cushion | travel seat cushion",
+        "sondur travel cushion",
+        "旅行坐垫",
+        "2026-10-30 09:13:12.884000",
+        "2026-10-30 09:13:12.884000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"72920\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "普通坐垫，未返回差异化结构证据。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:13:12.884000+08:00；node_id=3395081；page=1；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：travel seat cushion for airplane / seat cushion for airplane / travel seat cushion / airplane seat cushion；完整别名指标见本轮方向记录"
+      ]
+    },
+    {
+      "candidate_ids": [
+        87
+      ],
+      "row": 1747,
+      "serial": 1741,
+      "keyword": "bread scoring tool",
+      "direction_key": "bread scoring tool | bread scoring knife",
+      "values": [
+        1741,
+        "bread scoring tool | bread scoring knife",
+        "bread scoring tool",
+        "面包割纹刀",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"34661\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "常规烘焙割纹工具，未返回区别于标准款的结构/用途证据，按基础厨房工具饱和项排除。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=16188240011；page=2；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：lame bread tool"
+      ]
+    },
+    {
+      "candidate_ids": [
+        88
+      ],
+      "row": 1748,
+      "serial": 1742,
+      "keyword": "egg separator",
+      "direction_key": "egg separator | egg separator",
+      "values": [
+        1742,
+        "egg separator | egg separator",
+        "egg separator",
+        "蛋清蛋黄分离器",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"30109\"; search_result_top3_pages_new_product_3m_count_share=\"26.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "常规基础厨房小工具，未返回差异化结构或未满足用途证据。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=289771；page=3；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        89
+      ],
+      "row": 1749,
+      "serial": 1743,
+      "keyword": "bat necklace",
+      "direction_key": "bat necklace | bat necklace",
+      "values": [
+        1743,
+        "bat necklace | bat necklace",
+        "bat necklace",
+        "蝙蝠造型项链",
+        "2026-10-30 09:07:22.320000",
+        "2026-10-30 09:07:22.320000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"29785\"; search_result_top3_pages_new_product_3m_count_share=\"21.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "常规主题首饰，未返回结构/设计差异证据；不因bat一词直接认定节日用品。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:07:22.320000+08:00；node_id=262595011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        90
+      ],
+      "row": 1750,
+      "serial": 1744,
+      "keyword": "yeti phone case",
+      "direction_key": "yeti phone case | phone case",
+      "values": [
+        1744,
+        "yeti phone case | phone case",
+        "yeti phone case",
+        "手机壳",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"28583\"; search_result_top3_pages_new_product_3m_count_share=\"23.33\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "手机/私人定制/明确节日、季节或年份限定排除；触发词：yeti phone case；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=3414201；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        91
+      ],
+      "row": 1751,
+      "serial": 1745,
+      "keyword": "basting brush for cooking",
+      "direction_key": "basting brush for cooking | basting brush",
+      "values": [
+        1745,
+        "basting brush for cooking | basting brush",
+        "basting brush for cooking",
+        "烘焙刷",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"21300\"; search_result_top3_pages_new_product_3m_count_share=\"12.50\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "基础厨房刷具，未返回差异化证据。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=678525011；page=1；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：silicone basting brush"
+      ]
+    },
+    {
+      "candidate_ids": [
+        92
+      ],
+      "row": 1752,
+      "serial": 1746,
+      "keyword": "fantasy football draft board",
+      "direction_key": "fantasy football draft board | fantasy-football draft board",
+      "values": [
+        1746,
+        "fantasy football draft board | fantasy-football draft board",
+        "fantasy football draft board",
+        "梦幻橄榄球选秀板",
+        "2026-10-30 09:20:57.518000",
+        "2026-10-30 09:20:57.518000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"19485\"; search_result_top3_pages_new_product_3m_count_share=\"27.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "用于赛季选秀的专用板，主要购买目的绑定选秀季。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:20:57.518000+08:00；node_id=3395011；page=3；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：2026 fantasy football draft board / fantasy football draft board 2026"
+      ]
+    },
+    {
+      "candidate_ids": [
+        93
+      ],
+      "row": 1753,
+      "serial": 1747,
+      "keyword": "costume utility belt",
+      "direction_key": "costume utility belt | costume utility belt",
+      "values": [
+        1747,
+        "costume utility belt | costume utility belt",
+        "costume utility belt",
+        "角色服饰工具腰带",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"14124\"; search_result_top3_pages_new_product_3m_count_share=\"15.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "普通角色服装配饰，未返回材料、适配或构造差异证据，按基础服饰饱和项排除。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=3413541；page=2；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：tactical belt costume / cosplay utility belt"
+      ]
+    },
+    {
+      "candidate_ids": [
+        94
+      ],
+      "row": 1754,
+      "serial": 1748,
+      "keyword": "router box hider",
+      "direction_key": "router box hider | router concealment box",
+      "values": [
+        1748,
+        "router box hider | router concealment box",
+        "router box hider",
+        "路由器隐藏盒",
+        "2026-10-30 00:00:00",
+        "2026-10-30 00:00:00",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"13822\"; search_result_top3_pages_new_product_3m_count_share=\"12.50\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "通用电子设备收纳盒，未返回结构或用途差异证据，命中普通收纳饱和项。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；逐请求时分秒未记录；E/F为仅日期值，不代表午夜调用；node_id=290458；page=3；category_keywords页码范围=1-3；时间精度=date_only；当前聊天前段实际Sorftime结果；真实查询日期为2026-10-30，逐请求时刻未记录；非本次续查的新请求。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。"
+      ]
+    },
+    {
+      "candidate_ids": [
+        95
+      ],
+      "row": 1755,
+      "serial": 1749,
+      "keyword": "paracord tensioner",
+      "direction_key": "paracord tensioner | paracord tensioner",
+      "values": [
+        1749,
+        "paracord tensioner | paracord tensioner",
+        "paracord tensioner",
+        "伞绳张紧扣",
+        "2026-10-30 09:18:34.533000",
+        "2026-10-30 09:18:34.533000",
+        "direction-selection / Sorftime US category_keywords",
+        "monthly_search_volume=\"3635\"; search_result_top3_pages_new_product_3m_count_share=\"14.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "普通露营绳索张紧小配件，未返回结构或未满足用途差异证据，命中普通露营附件饱和项。；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run",
+        "Sorftime US category_keywords；2026-10-30T09:18:34.533000+08:00；node_id=10208184011；page=2；category_keywords页码范围=1-3；时间精度=request_result_observed_at；工具结果返回后记录的UTC执行时刻；不是接口市场快照日期。；实际查询日=2026-10-30；本轮仅执行monthly_search_volume>3000及search_result_top3_pages_new_product_3m_count_share>12%；指标仅属原关键词，不相加别名、不重标为子形态。；同形态/近义归并：rope tensioner"
+      ]
+    }
+  ],
+  "status": "preview_only",
+  "database_written": false,
+  "authorization": "当前自动任务明确授权导入本轮全部实际查询方向；内部预览后执行，不要求再次批准"
+}

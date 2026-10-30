@@ -1,0 +1,4538 @@
+{
+  "started_at": "2026-10-29T10:08:41.952Z",
+  "seed": 2267159524,
+  "tree_calls": 74,
+  "keyword_calls": 396,
+  "empty_pages": 1,
+  "queried_pages": [
+    {
+      "node_id": "1063252",
+      "page": 1,
+      "path": "Bedding",
+      "count": 0
+    },
+    {
+      "node_id": "3732201",
+      "page": 1,
+      "path": "Bedding / Bed Canopies & Drapes",
+      "count": 20
+    },
+    {
+      "node_id": "9001141011",
+      "page": 2,
+      "path": "Garden / Gardening Gloves & Protective Gear",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:12:37.897Z",
+      "error": null
+    },
+    {
+      "node_id": "9001141011",
+      "page": 1,
+      "path": "Garden / Gardening Gloves & Protective Gear",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:12:43.880Z",
+      "error": null
+    },
+    {
+      "node_id": "9001141011",
+      "page": 3,
+      "path": "Garden / Gardening Gloves & Protective Gear",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:12:47.299Z",
+      "error": null
+    },
+    {
+      "node_id": "5392425011",
+      "page": 1,
+      "path": "Furniture / Bathroom Furniture",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:12:51.144Z",
+      "error": null
+    },
+    {
+      "node_id": "5392425011",
+      "page": 2,
+      "path": "Furniture / Bathroom Furniture",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:12:54.365Z",
+      "error": null
+    },
+    {
+      "node_id": "5392425011",
+      "page": 3,
+      "path": "Furniture / Bathroom Furniture",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:12:57.592Z",
+      "error": null
+    },
+    {
+      "node_id": "5422303011",
+      "page": 1,
+      "path": "Furniture / Game & Recreation Room Furniture",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:13:01.501Z",
+      "error": null
+    },
+    {
+      "node_id": "5422303011",
+      "page": 2,
+      "path": "Furniture / Game & Recreation Room Furniture",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:13:05.811Z",
+      "error": null
+    },
+    {
+      "node_id": "10671038011",
+      "page": 1,
+      "path": "Bedding / Bedspreads, Coverlets & Sets",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:13:09.090Z",
+      "error": null
+    },
+    {
+      "node_id": "5422303011",
+      "page": 3,
+      "path": "Furniture / Game & Recreation Room Furniture",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:13:12.940Z",
+      "error": null
+    },
+    {
+      "node_id": "10671038011",
+      "page": 2,
+      "path": "Bedding / Bedspreads, Coverlets & Sets",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:13:17.266Z",
+      "error": null
+    },
+    {
+      "node_id": "10671038011",
+      "page": 3,
+      "path": "Bedding / Bedspreads, Coverlets & Sets",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:12:32.832Z",
+      "query_time": "2026-10-29T10:13:20.488Z",
+      "error": null
+    },
+    {
+      "node_id": "3480737011",
+      "page": 2,
+      "path": "Outdoor Decor / Outdoor Curtains",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:13:42.685Z",
+      "error": null
+    },
+    {
+      "node_id": "3480737011",
+      "page": 1,
+      "path": "Outdoor Decor / Outdoor Curtains",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:13:46.523Z",
+      "error": null
+    },
+    {
+      "node_id": "3480737011",
+      "page": 3,
+      "path": "Outdoor Decor / Outdoor Curtains",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:13:50.422Z",
+      "error": null
+    },
+    {
+      "node_id": "3732201",
+      "page": 2,
+      "path": "Bedding / Bed Canopies & Drapes",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:13:55.316Z",
+      "error": null
+    },
+    {
+      "node_id": "3732201",
+      "page": 3,
+      "path": "Bedding / Bed Canopies & Drapes",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:13:59.124Z",
+      "error": null
+    },
+    {
+      "node_id": "3732211",
+      "page": 1,
+      "path": "Bedding / Bed Skirts",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:14:04.256Z",
+      "error": null
+    },
+    {
+      "node_id": "3732211",
+      "page": 2,
+      "path": "Bedding / Bed Skirts",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:14:07.767Z",
+      "error": null
+    },
+    {
+      "node_id": "3732211",
+      "page": 3,
+      "path": "Bedding / Bed Skirts",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:14:11.759Z",
+      "error": null
+    },
+    {
+      "node_id": "3732231",
+      "page": 1,
+      "path": "Bedding / Bedding Accessories",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:14:16.002Z",
+      "error": null
+    },
+    {
+      "node_id": "3732231",
+      "page": 2,
+      "path": "Bedding / Bedding Accessories",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:14:20.230Z",
+      "error": null
+    },
+    {
+      "node_id": "3732231",
+      "page": 3,
+      "path": "Bedding / Bedding Accessories",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:13:38.377Z",
+      "query_time": "2026-10-29T10:14:24.319Z",
+      "error": null
+    },
+    {
+      "node_id": "3735691",
+      "page": 1,
+      "path": "Home Decor / Rugs / Area Rug Sets",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.045Z",
+      "query_time": "2026-10-29T10:15:16.618Z",
+      "error": null
+    },
+    {
+      "node_id": "3735691",
+      "page": 2,
+      "path": "Home Decor / Rugs / Area Rug Sets",
+      "count": 5,
+      "request_started_at": "2026-10-29T10:15:12.045Z",
+      "query_time": "2026-10-29T10:15:20.231Z",
+      "error": null
+    },
+    {
+      "node_id": "3735691",
+      "page": 3,
+      "path": "Home Decor / Rugs / Area Rug Sets",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.045Z",
+      "query_time": "2026-10-29T10:15:23.465Z",
+      "error": null
+    },
+    {
+      "node_id": "3735721",
+      "page": 1,
+      "path": "Home Decor / Rugs / Rug Pads",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.045Z",
+      "query_time": "2026-10-29T10:15:27.350Z",
+      "error": null
+    },
+    {
+      "node_id": "3735721",
+      "page": 2,
+      "path": "Home Decor / Rugs / Rug Pads",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.045Z",
+      "query_time": "2026-10-29T10:15:30.973Z",
+      "error": null
+    },
+    {
+      "node_id": "3735721",
+      "page": 3,
+      "path": "Home Decor / Rugs / Rug Pads",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.046Z",
+      "query_time": "2026-10-29T10:15:34.567Z",
+      "error": null
+    },
+    {
+      "node_id": "14236221",
+      "page": 1,
+      "path": "Home Decor / Window Treatments / Stained Glass Panels",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:15:38.244Z",
+      "error": null
+    },
+    {
+      "node_id": "14236221",
+      "page": 2,
+      "path": "Home Decor / Window Treatments / Stained Glass Panels",
+      "count": 12,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:15:41.832Z",
+      "error": null
+    },
+    {
+      "node_id": "14236221",
+      "page": 3,
+      "path": "Home Decor / Window Treatments / Stained Glass Panels",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:15:45.981Z",
+      "error": null
+    },
+    {
+      "node_id": "16136295011",
+      "page": 1,
+      "path": "Home Decor / Window Treatments / Window Stickers",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:15:50.235Z",
+      "error": null
+    },
+    {
+      "node_id": "16136295011",
+      "page": 3,
+      "path": "Home Decor / Window Treatments / Window Stickers",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:15:54.078Z",
+      "error": null
+    },
+    {
+      "node_id": "553802",
+      "page": 1,
+      "path": "Garden / Garden Sculptures & Statues",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:15:57.047Z",
+      "error": null
+    },
+    {
+      "node_id": "16136295011",
+      "page": 2,
+      "path": "Home Decor / Window Treatments / Window Stickers",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:01.432Z",
+      "error": null
+    },
+    {
+      "node_id": "553802",
+      "page": 2,
+      "path": "Garden / Garden Sculptures & Statues",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:04.422Z",
+      "error": null
+    },
+    {
+      "node_id": "553802",
+      "page": 3,
+      "path": "Garden / Garden Sculptures & Statues",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:07.606Z",
+      "error": null
+    },
+    {
+      "node_id": "3563985011",
+      "page": 1,
+      "path": "Outdoor Decor / Decorative Garden Stools",
+      "count": 19,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:11.179Z",
+      "error": null
+    },
+    {
+      "node_id": "3563985011",
+      "page": 2,
+      "path": "Outdoor Decor / Decorative Garden Stools",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:14.784Z",
+      "error": null
+    },
+    {
+      "node_id": "3563985011",
+      "page": 3,
+      "path": "Outdoor Decor / Decorative Garden Stools",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:18.140Z",
+      "error": null
+    },
+    {
+      "node_id": "3480736011",
+      "page": 1,
+      "path": "Outdoor Decor / Rain Chains",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:21.875Z",
+      "error": null
+    },
+    {
+      "node_id": "3480736011",
+      "page": 2,
+      "path": "Outdoor Decor / Rain Chains",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:25.866Z",
+      "error": null
+    },
+    {
+      "node_id": "3480736011",
+      "page": 3,
+      "path": "Outdoor Decor / Rain Chains",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:29.714Z",
+      "error": null
+    },
+    {
+      "node_id": "16175638011",
+      "page": 1,
+      "path": "Bedding / Bed Runners & Scarves",
+      "count": 20,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:33.348Z",
+      "error": null
+    },
+    {
+      "node_id": "16175638011",
+      "page": 2,
+      "path": "Bedding / Bed Runners & Scarves",
+      "count": 2,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:36.663Z",
+      "error": null
+    },
+    {
+      "node_id": "16175638011",
+      "page": 3,
+      "path": "Bedding / Bed Runners & Scarves",
+      "count": 0,
+      "request_started_at": "2026-10-29T10:15:12.047Z",
+      "query_time": "2026-10-29T10:16:40.012Z",
+      "error": null
+    },
+    {
+      "node_id": "553792",
+      "path": "Outdoor Decor / Outdoor Flags & Banners",
+      "page": 1,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.071Z",
+      "query_time": "2026-10-29T10:22:22.851Z",
+      "error": null
+    },
+    {
+      "node_id": "553792",
+      "path": "Outdoor Decor / Outdoor Flags & Banners",
+      "page": 2,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:27.130Z",
+      "error": null
+    },
+    {
+      "node_id": "553792",
+      "path": "Outdoor Decor / Outdoor Flags & Banners",
+      "page": 3,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:31.099Z",
+      "error": null
+    },
+    {
+      "node_id": "17874225011",
+      "path": "Bedding / Mattress Protectors & Encasements",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:36.240Z",
+      "error": null
+    },
+    {
+      "node_id": "17874225011",
+      "path": "Bedding / Mattress Protectors & Encasements",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:39.504Z",
+      "error": null
+    },
+    {
+      "node_id": "17874225011",
+      "path": "Bedding / Mattress Protectors & Encasements",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:44.886Z",
+      "error": null
+    },
+    {
+      "node_id": "3742341",
+      "path": "Outdoor Decor / Decorative Fences",
+      "page": 1,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:49.774Z",
+      "error": null
+    },
+    {
+      "node_id": "3742341",
+      "path": "Outdoor Decor / Decorative Fences",
+      "page": 2,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:54.176Z",
+      "error": null
+    },
+    {
+      "node_id": "3742341",
+      "path": "Outdoor Decor / Decorative Fences",
+      "page": 3,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:22:57.888Z",
+      "error": null
+    },
+    {
+      "node_id": "17874224011",
+      "path": "Bedding / Mattress Pads & Toppers",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:00.986Z",
+      "error": null
+    },
+    {
+      "node_id": "17874224011",
+      "path": "Bedding / Mattress Pads & Toppers",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:04.280Z",
+      "error": null
+    },
+    {
+      "node_id": "17874224011",
+      "path": "Bedding / Mattress Pads & Toppers",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:07.709Z",
+      "error": null
+    },
+    {
+      "node_id": "21404093011",
+      "path": "Bedding / Bedding Duvets & Sets",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:10.783Z",
+      "error": null
+    },
+    {
+      "node_id": "21404093011",
+      "path": "Bedding / Bedding Duvets & Sets",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:13.984Z",
+      "error": null
+    },
+    {
+      "node_id": "21404093011",
+      "path": "Bedding / Bedding Duvets & Sets",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:17.878Z",
+      "error": null
+    },
+    {
+      "node_id": "1063280",
+      "path": "Bedding / Blankets & Throws",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:21.625Z",
+      "error": null
+    },
+    {
+      "node_id": "1063280",
+      "path": "Bedding / Blankets & Throws",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:24.899Z",
+      "error": null
+    },
+    {
+      "node_id": "1063280",
+      "path": "Bedding / Blankets & Throws",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:27.996Z",
+      "error": null
+    },
+    {
+      "node_id": "3736121",
+      "path": "Home Decor / Window Treatments / Window Treatment Sets",
+      "page": 1,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:33.908Z",
+      "error": null
+    },
+    {
+      "node_id": "3736121",
+      "path": "Home Decor / Window Treatments / Window Treatment Sets",
+      "page": 2,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:37.595Z",
+      "error": null
+    },
+    {
+      "node_id": "3736121",
+      "path": "Home Decor / Window Treatments / Window Treatment Sets",
+      "page": 3,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:41.155Z",
+      "error": null
+    },
+    {
+      "node_id": "2224405011",
+      "path": "Bedding / Bedding Comforters & Sets",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:50.287Z",
+      "error": null
+    },
+    {
+      "node_id": "2224405011",
+      "path": "Bedding / Bedding Comforters & Sets",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:44.188Z",
+      "error": null
+    },
+    {
+      "node_id": "2224405011",
+      "path": "Bedding / Bedding Comforters & Sets",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:22:17.072Z",
+      "query_time": "2026-10-29T10:23:47.327Z",
+      "error": null
+    },
+    {
+      "node_id": "8553197011",
+      "path": "Industrial / Packaging & Shipping Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:25:53.446Z",
+      "error": null
+    },
+    {
+      "node_id": "8553197011",
+      "path": "Industrial / Packaging & Shipping Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:25:56.708Z",
+      "error": null
+    },
+    {
+      "node_id": "8553197011",
+      "path": "Industrial / Packaging & Shipping Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:25:59.639Z",
+      "error": null
+    },
+    {
+      "node_id": "383599011",
+      "path": "Industrial / Fasteners",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:02.871Z",
+      "error": null
+    },
+    {
+      "node_id": "383599011",
+      "path": "Industrial / Fasteners",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:06.197Z",
+      "error": null
+    },
+    {
+      "node_id": "383599011",
+      "path": "Industrial / Fasteners",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:09.143Z",
+      "error": null
+    },
+    {
+      "node_id": "16412251",
+      "path": "Industrial / Industrial Hardware",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:13.136Z",
+      "error": null
+    },
+    {
+      "node_id": "16412251",
+      "path": "Industrial / Industrial Hardware",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:17.268Z",
+      "error": null
+    },
+    {
+      "node_id": "16412251",
+      "path": "Industrial / Industrial Hardware",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:20.407Z",
+      "error": null
+    },
+    {
+      "node_id": "16310191",
+      "path": "Industrial / Industrial Materials",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:23.427Z",
+      "error": null
+    },
+    {
+      "node_id": "16310191",
+      "path": "Industrial / Industrial Materials",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:26.488Z",
+      "error": null
+    },
+    {
+      "node_id": "16310191",
+      "path": "Industrial / Industrial Materials",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:29.508Z",
+      "error": null
+    },
+    {
+      "node_id": "8615538011",
+      "path": "Industrial / Retail Store Fixtures & Equipment",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:32.500Z",
+      "error": null
+    },
+    {
+      "node_id": "8615538011",
+      "path": "Industrial / Retail Store Fixtures & Equipment",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:35.590Z",
+      "error": null
+    },
+    {
+      "node_id": "8615538011",
+      "path": "Industrial / Retail Store Fixtures & Equipment",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:38.833Z",
+      "error": null
+    },
+    {
+      "node_id": "378733011",
+      "path": "Arts/Crafts / Craft Supplies & Materials",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:42.009Z",
+      "error": null
+    },
+    {
+      "node_id": "378733011",
+      "path": "Arts/Crafts / Craft Supplies & Materials",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:45.128Z",
+      "error": null
+    },
+    {
+      "node_id": "378733011",
+      "path": "Arts/Crafts / Craft Supplies & Materials",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:48.182Z",
+      "error": null
+    },
+    {
+      "node_id": "12896081",
+      "path": "Arts/Crafts / Beading & Jewelry Making",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:52.453Z",
+      "error": null
+    },
+    {
+      "node_id": "12896081",
+      "path": "Arts/Crafts / Beading & Jewelry Making",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:55.732Z",
+      "error": null
+    },
+    {
+      "node_id": "12896081",
+      "path": "Arts/Crafts / Beading & Jewelry Making",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:02.189Z",
+      "error": null
+    },
+    {
+      "node_id": "2237329011",
+      "path": "Arts/Crafts / Needlework Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:26:58.998Z",
+      "error": null
+    },
+    {
+      "node_id": "2237329011",
+      "path": "Arts/Crafts / Needlework Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:05.290Z",
+      "error": null
+    },
+    {
+      "node_id": "2237329011",
+      "path": "Arts/Crafts / Needlework Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:08.479Z",
+      "error": null
+    },
+    {
+      "node_id": "12899091",
+      "path": "Arts/Crafts / Sewing Products",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:11.448Z",
+      "error": null
+    },
+    {
+      "node_id": "12899091",
+      "path": "Arts/Crafts / Sewing Products",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:14.983Z",
+      "error": null
+    },
+    {
+      "node_id": "12899091",
+      "path": "Arts/Crafts / Sewing Products",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:18.740Z",
+      "error": null
+    },
+    {
+      "node_id": "1069242",
+      "path": "Office / Office & School Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:21.765Z",
+      "error": null
+    },
+    {
+      "node_id": "1069242",
+      "path": "Office / Office & School Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:24.718Z",
+      "error": null
+    },
+    {
+      "node_id": "1069242",
+      "path": "Office / Office & School Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:27.692Z",
+      "error": null
+    },
+    {
+      "node_id": "289754",
+      "path": "Kitchen / Kitchen Utensils & Gadgets",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:31.550Z",
+      "error": null
+    },
+    {
+      "node_id": "289754",
+      "path": "Kitchen / Kitchen Utensils & Gadgets",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:35.050Z",
+      "error": null
+    },
+    {
+      "node_id": "289754",
+      "path": "Kitchen / Kitchen Utensils & Gadgets",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:38.166Z",
+      "error": null
+    },
+    {
+      "node_id": "289668",
+      "path": "Kitchen / Bakeware",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:41.165Z",
+      "error": null
+    },
+    {
+      "node_id": "289668",
+      "path": "Kitchen / Bakeware",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:44.171Z",
+      "error": null
+    },
+    {
+      "node_id": "289668",
+      "path": "Kitchen / Bakeware",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:25:49.855Z",
+      "query_time": "2026-10-29T10:27:47.405Z",
+      "error": null
+    },
+    {
+      "node_id": "12899801",
+      "path": "Office / Education Supplies & Craft Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:25.437Z",
+      "error": null
+    },
+    {
+      "node_id": "12899801",
+      "path": "Office / Education Supplies & Craft Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:28.944Z",
+      "error": null
+    },
+    {
+      "node_id": "12899801",
+      "path": "Office / Education Supplies & Craft Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:33.112Z",
+      "error": null
+    },
+    {
+      "node_id": "1068972",
+      "path": "Office / Mail Supplies & Shipping Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:39.405Z",
+      "error": null
+    },
+    {
+      "node_id": "1068972",
+      "path": "Office / Mail Supplies & Shipping Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:36.283Z",
+      "error": null
+    },
+    {
+      "node_id": "1068972",
+      "path": "Office / Mail Supplies & Shipping Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:45.536Z",
+      "error": null
+    },
+    {
+      "node_id": "1069254",
+      "path": "Office / Presentation Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:42.571Z",
+      "error": null
+    },
+    {
+      "node_id": "1069254",
+      "path": "Office / Presentation Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:48.666Z",
+      "error": null
+    },
+    {
+      "node_id": "1069254",
+      "path": "Office / Presentation Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:51.988Z",
+      "error": null
+    },
+    {
+      "node_id": "2747968011",
+      "path": "Arts/Crafts / Painting Drawing & Art Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:55.078Z",
+      "error": null
+    },
+    {
+      "node_id": "2747968011",
+      "path": "Arts/Crafts / Painting Drawing & Art Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:28:58.133Z",
+      "error": null
+    },
+    {
+      "node_id": "2747968011",
+      "path": "Arts/Crafts / Painting Drawing & Art Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:01.163Z",
+      "error": null
+    },
+    {
+      "node_id": "262625011",
+      "path": "Arts/Crafts / Yarn",
+      "page": 1,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:05.674Z",
+      "error": null
+    },
+    {
+      "node_id": "262625011",
+      "path": "Arts/Crafts / Yarn",
+      "page": 2,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:09.692Z",
+      "error": null
+    },
+    {
+      "node_id": "262625011",
+      "path": "Arts/Crafts / Yarn",
+      "page": 3,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:13.275Z",
+      "error": null
+    },
+    {
+      "node_id": "11965871",
+      "path": "Musical / Musical Instrument Accessories",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:25.742Z",
+      "error": null
+    },
+    {
+      "node_id": "11965871",
+      "path": "Musical / Musical Instrument Accessories",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:19.569Z",
+      "error": null
+    },
+    {
+      "node_id": "11965871",
+      "path": "Musical / Musical Instrument Accessories",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:16.545Z",
+      "error": null
+    },
+    {
+      "node_id": "706813011",
+      "path": "Sports / Hunting & Fishing Products",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:22.773Z",
+      "error": null
+    },
+    {
+      "node_id": "706813011",
+      "path": "Sports / Hunting & Fishing Products",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:28.999Z",
+      "error": null
+    },
+    {
+      "node_id": "706813011",
+      "path": "Sports / Hunting & Fishing Products",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:35.490Z",
+      "error": null
+    },
+    {
+      "node_id": "3394801",
+      "path": "Sports / Sports & Outdoor Recreation Accessories",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:32.412Z",
+      "error": null
+    },
+    {
+      "node_id": "3394801",
+      "path": "Sports / Sports & Outdoor Recreation Accessories",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:38.634Z",
+      "error": null
+    },
+    {
+      "node_id": "3394801",
+      "path": "Sports / Sports & Outdoor Recreation Accessories",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:28:22.148Z",
+      "query_time": "2026-10-29T10:29:41.646Z",
+      "error": null
+    },
+    {
+      "node_id": "2975221011",
+      "path": "Pet / Pet Bird Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:05.078Z",
+      "error": null
+    },
+    {
+      "node_id": "2975221011",
+      "path": "Pet / Pet Bird Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:08.199Z",
+      "error": null
+    },
+    {
+      "node_id": "2975221011",
+      "path": "Pet / Pet Bird Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:11.332Z",
+      "error": null
+    },
+    {
+      "node_id": "2975241011",
+      "path": "Pet / Cat Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:15.165Z",
+      "error": null
+    },
+    {
+      "node_id": "2975241011",
+      "path": "Pet / Cat Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:18.456Z",
+      "error": null
+    },
+    {
+      "node_id": "2975241011",
+      "path": "Pet / Cat Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:21.506Z",
+      "error": null
+    },
+    {
+      "node_id": "2975312011",
+      "path": "Pet / Dog Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:24.668Z",
+      "error": null
+    },
+    {
+      "node_id": "2975312011",
+      "path": "Pet / Dog Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:27.606Z",
+      "error": null
+    },
+    {
+      "node_id": "2975312011",
+      "path": "Pet / Dog Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:30.661Z",
+      "error": null
+    },
+    {
+      "node_id": "2975446011",
+      "path": "Pet / Fish & Aquatic Pets",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:33.627Z",
+      "error": null
+    },
+    {
+      "node_id": "2975446011",
+      "path": "Pet / Fish & Aquatic Pets",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:37.075Z",
+      "error": null
+    },
+    {
+      "node_id": "2975446011",
+      "path": "Pet / Fish & Aquatic Pets",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:40.465Z",
+      "error": null
+    },
+    {
+      "node_id": "553632",
+      "path": "Garden / Backyard Birding & Wildlife",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:43.450Z",
+      "error": null
+    },
+    {
+      "node_id": "553632",
+      "path": "Garden / Backyard Birding & Wildlife",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:46.597Z",
+      "error": null
+    },
+    {
+      "node_id": "553632",
+      "path": "Garden / Backyard Birding & Wildlife",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:49.686Z",
+      "error": null
+    },
+    {
+      "node_id": "4619352011",
+      "path": "Garden / Farm & Ranch",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:52.694Z",
+      "error": null
+    },
+    {
+      "node_id": "4619352011",
+      "path": "Garden / Farm & Ranch",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:55.891Z",
+      "error": null
+    },
+    {
+      "node_id": "4619352011",
+      "path": "Garden / Farm & Ranch",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:31:59.074Z",
+      "error": null
+    },
+    {
+      "node_id": "13400641",
+      "path": "Garden / Outdoor Storage & Housing",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:02.042Z",
+      "error": null
+    },
+    {
+      "node_id": "13400641",
+      "path": "Garden / Outdoor Storage & Housing",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:05.260Z",
+      "error": null
+    },
+    {
+      "node_id": "13400641",
+      "path": "Garden / Outdoor Storage & Housing",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:09.131Z",
+      "error": null
+    },
+    {
+      "node_id": "553824",
+      "path": "Garden / Patio Furniture & Accessories",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:47.766Z",
+      "error": null
+    },
+    {
+      "node_id": "553824",
+      "path": "Garden / Patio Furniture & Accessories",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:16.339Z",
+      "error": null
+    },
+    {
+      "node_id": "553824",
+      "path": "Garden / Patio Furniture & Accessories",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:19.477Z",
+      "error": null
+    },
+    {
+      "node_id": "15706941",
+      "path": "Automotive / Automotive Tools & Equipment",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:22.654Z",
+      "error": null
+    },
+    {
+      "node_id": "15706941",
+      "path": "Automotive / Automotive Tools & Equipment",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:13.395Z",
+      "error": null
+    },
+    {
+      "node_id": "15706941",
+      "path": "Automotive / Automotive Tools & Equipment",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:29.733Z",
+      "error": null
+    },
+    {
+      "node_id": "15719731",
+      "path": "Automotive / Automotive Replacement Parts",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:50.724Z",
+      "error": null
+    },
+    {
+      "node_id": "15719731",
+      "path": "Automotive / Automotive Replacement Parts",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:39.488Z",
+      "error": null
+    },
+    {
+      "node_id": "15719731",
+      "path": "Automotive / Automotive Replacement Parts",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:57.077Z",
+      "error": null
+    },
+    {
+      "node_id": "172435",
+      "path": "Photo / Camera & Photo Accessories",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:32.784Z",
+      "error": null
+    },
+    {
+      "node_id": "172435",
+      "path": "Photo / Camera & Photo Accessories",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:33:00.050Z",
+      "error": null
+    },
+    {
+      "node_id": "172435",
+      "path": "Photo / Camera & Photo Accessories",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:54.031Z",
+      "error": null
+    },
+    {
+      "node_id": "525460",
+      "path": "Photo / Digital Picture Frames",
+      "page": 1,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:43.166Z",
+      "error": null
+    },
+    {
+      "node_id": "525460",
+      "path": "Photo / Digital Picture Frames",
+      "page": 2,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:36.387Z",
+      "error": null
+    },
+    {
+      "node_id": "525460",
+      "path": "Photo / Digital Picture Frames",
+      "page": 3,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:31:01.238Z",
+      "query_time": "2026-10-29T10:32:26.524Z",
+      "error": null
+    },
+    {
+      "node_id": "490778011",
+      "path": "Office/Education / Art Supplies & Craft Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:19.871Z",
+      "error": null
+    },
+    {
+      "node_id": "490778011",
+      "path": "Office/Education / Art Supplies & Craft Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:23.936Z",
+      "error": null
+    },
+    {
+      "node_id": "490778011",
+      "path": "Office/Education / Art Supplies & Craft Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:26.973Z",
+      "error": null
+    },
+    {
+      "node_id": "2748212011",
+      "path": "Art / Art Paper",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:30.250Z",
+      "error": null
+    },
+    {
+      "node_id": "2748212011",
+      "path": "Art / Art Paper",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:33.462Z",
+      "error": null
+    },
+    {
+      "node_id": "2748212011",
+      "path": "Art / Art Paper",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:36.442Z",
+      "error": null
+    },
+    {
+      "node_id": "12896211",
+      "path": "Art / Artists Boards & Canvas",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:39.415Z",
+      "error": null
+    },
+    {
+      "node_id": "12896211",
+      "path": "Art / Artists Boards & Canvas",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:42.524Z",
+      "error": null
+    },
+    {
+      "node_id": "12896211",
+      "path": "Art / Artists Boards & Canvas",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:45.659Z",
+      "error": null
+    },
+    {
+      "node_id": "12896641",
+      "path": "Art / Art Drawing Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:48.865Z",
+      "error": null
+    },
+    {
+      "node_id": "12896641",
+      "path": "Art / Art Drawing Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:51.895Z",
+      "error": null
+    },
+    {
+      "node_id": "12896641",
+      "path": "Art / Art Drawing Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:54.902Z",
+      "error": null
+    },
+    {
+      "node_id": "12897411",
+      "path": "Art / Artists Painting Supplies",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:39:57.858Z",
+      "error": null
+    },
+    {
+      "node_id": "12897411",
+      "path": "Art / Artists Painting Supplies",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:01.003Z",
+      "error": null
+    },
+    {
+      "node_id": "12897411",
+      "path": "Art / Artists Painting Supplies",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:04.621Z",
+      "error": null
+    },
+    {
+      "node_id": "1069258",
+      "path": "Office / Foam Boards",
+      "page": 1,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:08.386Z",
+      "error": null
+    },
+    {
+      "node_id": "1069258",
+      "path": "Office / Foam Boards",
+      "page": 2,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:12.294Z",
+      "error": null
+    },
+    {
+      "node_id": "1069258",
+      "path": "Office / Foam Boards",
+      "page": 3,
+      "count": 20,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:16.149Z",
+      "error": null
+    },
+    {
+      "node_id": "12900681",
+      "path": "Office / Packing Materials",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:19.336Z",
+      "error": null
+    },
+    {
+      "node_id": "12900681",
+      "path": "Office / Packing Materials",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:22.554Z",
+      "error": null
+    },
+    {
+      "node_id": "12900681",
+      "path": "Office / Packing Materials",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:25.624Z",
+      "error": null
+    },
+    {
+      "node_id": "8553199011",
+      "path": "Industrial / Shipping Mailers",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:28.682Z",
+      "error": null
+    },
+    {
+      "node_id": "8553199011",
+      "path": "Industrial / Shipping Mailers",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:31.783Z",
+      "error": null
+    },
+    {
+      "node_id": "8553199011",
+      "path": "Industrial / Shipping Mailers",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:34.778Z",
+      "error": null
+    },
+    {
+      "node_id": "8553200011",
+      "path": "Industrial / Packaging Labels & Tags",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:37.848Z",
+      "error": null
+    },
+    {
+      "node_id": "8553200011",
+      "path": "Industrial / Packaging Labels & Tags",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:41.160Z",
+      "error": null
+    },
+    {
+      "node_id": "8553200011",
+      "path": "Industrial / Packaging Labels & Tags",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:44.399Z",
+      "error": null
+    },
+    {
+      "node_id": "16409771",
+      "path": "Industrial / Grommets",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:50.514Z",
+      "error": null
+    },
+    {
+      "node_id": "16409771",
+      "path": "Industrial / Grommets",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:47.508Z",
+      "error": null
+    },
+    {
+      "node_id": "16409771",
+      "path": "Industrial / Grommets",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:53.527Z",
+      "error": null
+    },
+    {
+      "node_id": "16412441",
+      "path": "Industrial / Handles & Pulls",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:41:13.642Z",
+      "error": null
+    },
+    {
+      "node_id": "16412441",
+      "path": "Industrial / Handles & Pulls",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:40:57.195Z",
+      "error": null
+    },
+    {
+      "node_id": "16412441",
+      "path": "Industrial / Handles & Pulls",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:41:10.521Z",
+      "error": null
+    },
+    {
+      "node_id": "16412531",
+      "path": "Industrial / Hinges",
+      "page": 1,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:41:01.446Z",
+      "error": null
+    },
+    {
+      "node_id": "16412531",
+      "path": "Industrial / Hinges",
+      "page": 2,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:41:04.473Z",
+      "error": null
+    },
+    {
+      "node_id": "16412531",
+      "path": "Industrial / Hinges",
+      "page": 3,
+      "count": 0,
+      "request_started_at": "2026-10-29T10:39:00.489Z",
+      "query_time": "2026-10-29T10:41:07.510Z",
+      "error": null
+    },
+    {
+      "node_id": "499262",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:04:52.867Z",
+      "error": null
+    },
+    {
+      "node_id": "499262",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:04:55.936Z",
+      "error": null
+    },
+    {
+      "node_id": "499262",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:04:58.989Z",
+      "error": null
+    },
+    {
+      "node_id": "5524122011",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:02.199Z",
+      "error": null
+    },
+    {
+      "node_id": "5524122011",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:05.353Z",
+      "error": null
+    },
+    {
+      "node_id": "5524122011",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:08.598Z",
+      "error": null
+    },
+    {
+      "node_id": "11967211",
+      "page": 1,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:11.793Z",
+      "error": null
+    },
+    {
+      "node_id": "11967211",
+      "page": 2,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:14.830Z",
+      "error": null
+    },
+    {
+      "node_id": "11967211",
+      "page": 3,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:18.069Z",
+      "error": null
+    },
+    {
+      "node_id": "490592011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Copyholders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:21.876Z",
+      "error": null
+    },
+    {
+      "node_id": "490592011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Copyholders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:25.570Z",
+      "error": null
+    },
+    {
+      "node_id": "10676449011",
+      "page": 2,
+      "path": "Beauty / Hair Care / Hair Cutting Tools",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:28.856Z",
+      "error": null
+    },
+    {
+      "node_id": "490592011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Copyholders",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:32.333Z",
+      "error": null
+    },
+    {
+      "node_id": "10676449011",
+      "page": 1,
+      "path": "Beauty / Hair Care / Hair Cutting Tools",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:35.436Z",
+      "error": null
+    },
+    {
+      "node_id": "5524171011",
+      "page": 2,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:38.650Z",
+      "error": null
+    },
+    {
+      "node_id": "5524171011",
+      "page": 3,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:42.550Z",
+      "error": null
+    },
+    {
+      "node_id": "10676449011",
+      "page": 3,
+      "path": "Beauty / Hair Care / Hair Cutting Tools",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:45.968Z",
+      "error": null
+    },
+    {
+      "node_id": "5524171011",
+      "page": 1,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:04:49.742Z",
+      "query_time": "2026-10-30T01:05:49.095Z",
+      "error": null
+    },
+    {
+      "node_id": "11966911",
+      "page": 2,
+      "path": "Musical / Percussion Accessories / Drum Set Rugs",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:26.117Z",
+      "error": null
+    },
+    {
+      "node_id": "11966911",
+      "page": 1,
+      "path": "Musical / Percussion Accessories / Drum Set Rugs",
+      "count": 13,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:29.760Z",
+      "error": null
+    },
+    {
+      "node_id": "11966911",
+      "page": 3,
+      "path": "Musical / Percussion Accessories / Drum Set Rugs",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:33.183Z",
+      "error": null
+    },
+    {
+      "node_id": "490672011",
+      "page": 1,
+      "path": "Office / Writing Supplies / Multifunction Writing Instruments",
+      "count": 12,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:36.751Z",
+      "error": null
+    },
+    {
+      "node_id": "490672011",
+      "page": 2,
+      "path": "Office / Writing Supplies / Multifunction Writing Instruments",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:40.257Z",
+      "error": null
+    },
+    {
+      "node_id": "490672011",
+      "page": 3,
+      "path": "Office / Writing Supplies / Multifunction Writing Instruments",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:43.731Z",
+      "error": null
+    },
+    {
+      "node_id": "525464",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Slide Projectors",
+      "count": 10,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:47.366Z",
+      "error": null
+    },
+    {
+      "node_id": "525464",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Slide Projectors",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:50.772Z",
+      "error": null
+    },
+    {
+      "node_id": "525464",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Slide Projectors",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:54.097Z",
+      "error": null
+    },
+    {
+      "node_id": "12900801",
+      "page": 1,
+      "path": "Office / Desk Accessories / Cubicle Hooks",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:07:58.061Z",
+      "error": null
+    },
+    {
+      "node_id": "490619011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Office Desk Flags",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:01.747Z",
+      "error": null
+    },
+    {
+      "node_id": "490619011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Office Desk Flags",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:05.639Z",
+      "error": null
+    },
+    {
+      "node_id": "490619011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Office Desk Flags",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:09.555Z",
+      "error": null
+    },
+    {
+      "node_id": "12900801",
+      "page": 2,
+      "path": "Office / Desk Accessories / Cubicle Hooks",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:13.160Z",
+      "error": null
+    },
+    {
+      "node_id": "1069806",
+      "page": 1,
+      "path": "Office / Writing Supplies / Pencil Sharpeners",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:17.092Z",
+      "error": null
+    },
+    {
+      "node_id": "11968831",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Double Bass Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:20.374Z",
+      "error": null
+    },
+    {
+      "node_id": "1069806",
+      "page": 2,
+      "path": "Office / Writing Supplies / Pencil Sharpeners",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:24.238Z",
+      "error": null
+    },
+    {
+      "node_id": "1069806",
+      "page": 3,
+      "path": "Office / Writing Supplies / Pencil Sharpeners",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:27.882Z",
+      "error": null
+    },
+    {
+      "node_id": "11967611",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Cello Strings",
+      "count": 12,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:32.975Z",
+      "error": null
+    },
+    {
+      "node_id": "12900801",
+      "page": 3,
+      "path": "Office / Desk Accessories / Cubicle Hooks",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:38.071Z",
+      "error": null
+    },
+    {
+      "node_id": "11967611",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Cello Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:41.627Z",
+      "error": null
+    },
+    {
+      "node_id": "11967611",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Cello Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:45.218Z",
+      "error": null
+    },
+    {
+      "node_id": "11968831",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Double Bass Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:48.445Z",
+      "error": null
+    },
+    {
+      "node_id": "11968831",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Double Bass Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:51.695Z",
+      "error": null
+    },
+    {
+      "node_id": "11968931",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Viola Strings",
+      "count": 5,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:55.057Z",
+      "error": null
+    },
+    {
+      "node_id": "11968931",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Viola Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:08:58.677Z",
+      "error": null
+    },
+    {
+      "node_id": "11969021",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Violin Strings",
+      "count": 15,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:03.890Z",
+      "error": null
+    },
+    {
+      "node_id": "11969021",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Violin Strings",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:08.811Z",
+      "error": null
+    },
+    {
+      "node_id": "11969021",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Violin Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:12.271Z",
+      "error": null
+    },
+    {
+      "node_id": "11968931",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Viola Strings",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:15.801Z",
+      "error": null
+    },
+    {
+      "node_id": "11967221",
+      "page": 1,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drum & Percussion Brushes",
+      "count": 6,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:19.293Z",
+      "error": null
+    },
+    {
+      "node_id": "11967221",
+      "page": 2,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drum & Percussion Brushes",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:22.941Z",
+      "error": null
+    },
+    {
+      "node_id": "11967251",
+      "page": 1,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drumsticks",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:27.016Z",
+      "error": null
+    },
+    {
+      "node_id": "11967251",
+      "page": 2,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drumsticks",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:30.720Z",
+      "error": null
+    },
+    {
+      "node_id": "11967251",
+      "page": 3,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drumsticks",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:34.744Z",
+      "error": null
+    },
+    {
+      "node_id": "10676491011",
+      "page": 1,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shear & Razor Cases",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:38.427Z",
+      "error": null
+    },
+    {
+      "node_id": "10676491011",
+      "page": 2,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shear & Razor Cases",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:42.071Z",
+      "error": null
+    },
+    {
+      "node_id": "10676491011",
+      "page": 3,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shear & Razor Cases",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:46.532Z",
+      "error": null
+    },
+    {
+      "node_id": "3006300011",
+      "page": 1,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shears",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:50.376Z",
+      "error": null
+    },
+    {
+      "node_id": "3006300011",
+      "page": 2,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shears",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:54.143Z",
+      "error": null
+    },
+    {
+      "node_id": "3006300011",
+      "page": 3,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shears",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:09:57.879Z",
+      "error": null
+    },
+    {
+      "node_id": "11969491",
+      "page": 1,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Clarinet Stands",
+      "count": 5,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:10:01.296Z",
+      "error": null
+    },
+    {
+      "node_id": "11969491",
+      "page": 3,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Clarinet Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:10:04.921Z",
+      "error": null
+    },
+    {
+      "node_id": "11967221",
+      "page": 3,
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drum & Percussion Brushes",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:10:08.349Z",
+      "error": null
+    },
+    {
+      "node_id": "11969491",
+      "page": 2,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Clarinet Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:10:12.326Z",
+      "error": null
+    },
+    {
+      "node_id": "11969561",
+      "page": 1,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Flute Stands",
+      "count": 9,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:10:16.336Z",
+      "error": null
+    },
+    {
+      "node_id": "11969561",
+      "page": 2,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Flute Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:10:20.452Z",
+      "error": null
+    },
+    {
+      "node_id": "11969561",
+      "page": 3,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Flute Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:07:22.801Z",
+      "query_time": "2026-10-30T01:10:23.749Z",
+      "error": null
+    },
+    {
+      "node_id": "3109900011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Black & White Contrast Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.017Z",
+      "query_time": "2026-10-30T01:10:53.415Z",
+      "error": null
+    },
+    {
+      "node_id": "3109900011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Black & White Contrast Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:10:56.464Z",
+      "error": null
+    },
+    {
+      "node_id": "3109901011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Color Correction & Compensation Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:10:59.742Z",
+      "error": null
+    },
+    {
+      "node_id": "3109901011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Color Correction & Compensation Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:02.836Z",
+      "error": null
+    },
+    {
+      "node_id": "3109900011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Black & White Contrast Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:05.862Z",
+      "error": null
+    },
+    {
+      "node_id": "3109902011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Effects Filters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:09.770Z",
+      "error": null
+    },
+    {
+      "node_id": "3109902011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Effects Filters",
+      "count": 5,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:13.355Z",
+      "error": null
+    },
+    {
+      "node_id": "3109901011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Color Correction & Compensation Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:16.411Z",
+      "error": null
+    },
+    {
+      "node_id": "3109902011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Effects Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:19.769Z",
+      "error": null
+    },
+    {
+      "node_id": "14015121",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Filter Accessories",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:22.849Z",
+      "error": null
+    },
+    {
+      "node_id": "14015121",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Filter Accessories",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:25.982Z",
+      "error": null
+    },
+    {
+      "node_id": "3109903011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Filter Sets",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:31.821Z",
+      "error": null
+    },
+    {
+      "node_id": "14015121",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Filter Accessories",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:35.097Z",
+      "error": null
+    },
+    {
+      "node_id": "3109903011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Filter Sets",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:38.761Z",
+      "error": null
+    },
+    {
+      "node_id": "3109904011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Graduated Color Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:43.166Z",
+      "error": null
+    },
+    {
+      "node_id": "3109903011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Filter Sets",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:46.864Z",
+      "error": null
+    },
+    {
+      "node_id": "3109904011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Graduated Color Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:50.128Z",
+      "error": null
+    },
+    {
+      "node_id": "3109905011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Infrared Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:54.197Z",
+      "error": null
+    },
+    {
+      "node_id": "3109905011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Infrared Filters",
+      "count": 1,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:11:59.383Z",
+      "error": null
+    },
+    {
+      "node_id": "3109905011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Infrared Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:02.720Z",
+      "error": null
+    },
+    {
+      "node_id": "3109904011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Graduated Color Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:05.745Z",
+      "error": null
+    },
+    {
+      "node_id": "3109906011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Neutral Density Filters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:09.449Z",
+      "error": null
+    },
+    {
+      "node_id": "3109907011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Polarizing Filters",
+      "count": 9,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:14.633Z",
+      "error": null
+    },
+    {
+      "node_id": "3109906011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Neutral Density Filters",
+      "count": 17,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:18.270Z",
+      "error": null
+    },
+    {
+      "node_id": "3109907011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Polarizing Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:21.729Z",
+      "error": null
+    },
+    {
+      "node_id": "3109908011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Sky & UV Filters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:25.690Z",
+      "error": null
+    },
+    {
+      "node_id": "3109906011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Neutral Density Filters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:29.746Z",
+      "error": null
+    },
+    {
+      "node_id": "3109907011",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Polarizing Filters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:35.422Z",
+      "error": null
+    },
+    {
+      "node_id": "3109908011",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Sky & UV Filters",
+      "count": 17,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:39.949Z",
+      "error": null
+    },
+    {
+      "node_id": "3109908011",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Sky & UV Filters",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:43.397Z",
+      "error": null
+    },
+    {
+      "node_id": "3006301011",
+      "page": 2,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Kits",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:47.361Z",
+      "error": null
+    },
+    {
+      "node_id": "3006301011",
+      "page": 1,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Kits",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:51.088Z",
+      "error": null
+    },
+    {
+      "node_id": "11969901",
+      "page": 1,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Saxophone Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:54.229Z",
+      "error": null
+    },
+    {
+      "node_id": "3006301011",
+      "page": 3,
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Kits",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:12:57.924Z",
+      "error": null
+    },
+    {
+      "node_id": "11969901",
+      "page": 3,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Saxophone Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:00.907Z",
+      "error": null
+    },
+    {
+      "node_id": "490608011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Paper Clip Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:04.545Z",
+      "error": null
+    },
+    {
+      "node_id": "490608011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Paper Clip Holders",
+      "count": 17,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:08.288Z",
+      "error": null
+    },
+    {
+      "node_id": "11969901",
+      "page": 2,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Saxophone Stands",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:11.536Z",
+      "error": null
+    },
+    {
+      "node_id": "490608011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Paper Clip Holders",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:15.843Z",
+      "error": null
+    },
+    {
+      "node_id": "12901041",
+      "page": 3,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Pencil Holders & Pen Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:20.254Z",
+      "error": null
+    },
+    {
+      "node_id": "12901041",
+      "page": 2,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Pencil Holders & Pen Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:24.362Z",
+      "error": null
+    },
+    {
+      "node_id": "12901041",
+      "page": 1,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Pencil Holders & Pen Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:10:50.018Z",
+      "query_time": "2026-10-30T01:13:28.546Z",
+      "error": null
+    },
+    {
+      "node_id": "490615011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Office Desk Call Bells",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:13:48.763Z",
+      "error": null
+    },
+    {
+      "node_id": "490615011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Office Desk Call Bells",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:13:52.373Z",
+      "error": null
+    },
+    {
+      "node_id": "490615011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Office Desk Call Bells",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:13:56.277Z",
+      "error": null
+    },
+    {
+      "node_id": "490682011",
+      "page": 1,
+      "path": "Office / Writing Supplies / Pocket Protectors",
+      "count": 14,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:00.075Z",
+      "error": null
+    },
+    {
+      "node_id": "490682011",
+      "page": 2,
+      "path": "Office / Writing Supplies / Pocket Protectors",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:03.459Z",
+      "error": null
+    },
+    {
+      "node_id": "490682011",
+      "page": 3,
+      "path": "Office / Writing Supplies / Pocket Protectors",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:06.930Z",
+      "error": null
+    },
+    {
+      "node_id": "11414113011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Paperweights",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:10.823Z",
+      "error": null
+    },
+    {
+      "node_id": "11414113011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Paperweights",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:14.455Z",
+      "error": null
+    },
+    {
+      "node_id": "1069534",
+      "page": 1,
+      "path": "Office / Desk Accessories / Office Bookends & Book Racks",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:17.523Z",
+      "error": null
+    },
+    {
+      "node_id": "11414113011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Paperweights",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:21.107Z",
+      "error": null
+    },
+    {
+      "node_id": "1069534",
+      "page": 2,
+      "path": "Office / Desk Accessories / Office Bookends & Book Racks",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:24.180Z",
+      "error": null
+    },
+    {
+      "node_id": "1069534",
+      "page": 3,
+      "path": "Office / Desk Accessories / Office Bookends & Book Racks",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:27.320Z",
+      "error": null
+    },
+    {
+      "node_id": "3346261",
+      "page": 1,
+      "path": "Photo / Camera Accessories / Camera & Photo Case & Bag Rain Covers",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:31.061Z",
+      "error": null
+    },
+    {
+      "node_id": "3346261",
+      "page": 2,
+      "path": "Photo / Camera Accessories / Camera & Photo Case & Bag Rain Covers",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:34.755Z",
+      "error": null
+    },
+    {
+      "node_id": "3346261",
+      "page": 3,
+      "path": "Photo / Camera Accessories / Camera & Photo Case & Bag Rain Covers",
+      "count": 17,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:38.837Z",
+      "error": null
+    },
+    {
+      "node_id": "5524119011",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Shoulder & Chin Rests",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:42.023Z",
+      "error": null
+    },
+    {
+      "node_id": "5524119011",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Shoulder & Chin Rests",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:45.209Z",
+      "error": null
+    },
+    {
+      "node_id": "5524119011",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Shoulder & Chin Rests",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:48.381Z",
+      "error": null
+    },
+    {
+      "node_id": "1069538",
+      "page": 1,
+      "path": "Office / Desk Accessories / Desk Pads & Blotters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:52.641Z",
+      "error": null
+    },
+    {
+      "node_id": "1069538",
+      "page": 2,
+      "path": "Office / Desk Accessories / Desk Pads & Blotters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:14:56.640Z",
+      "error": null
+    },
+    {
+      "node_id": "1069538",
+      "page": 3,
+      "path": "Office / Desk Accessories / Desk Pads & Blotters",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:01.126Z",
+      "error": null
+    },
+    {
+      "node_id": "1069208",
+      "page": 1,
+      "path": "Office / Desk Accessories / Suggestion Boxes",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:04.973Z",
+      "error": null
+    },
+    {
+      "node_id": "1069208",
+      "page": 2,
+      "path": "Office / Desk Accessories / Suggestion Boxes",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:08.752Z",
+      "error": null
+    },
+    {
+      "node_id": "490617011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Gavels",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:12.452Z",
+      "error": null
+    },
+    {
+      "node_id": "5524177011",
+      "page": 3,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Straps",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:15.934Z",
+      "error": null
+    },
+    {
+      "node_id": "1069208",
+      "page": 3,
+      "path": "Office / Desk Accessories / Suggestion Boxes",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:19.613Z",
+      "error": null
+    },
+    {
+      "node_id": "5524177011",
+      "page": 2,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Straps",
+      "count": 17,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:23.915Z",
+      "error": null
+    },
+    {
+      "node_id": "5524177011",
+      "page": 1,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Straps",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:27.940Z",
+      "error": null
+    },
+    {
+      "node_id": "490617011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Gavels",
+      "count": 5,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:31.340Z",
+      "error": null
+    },
+    {
+      "node_id": "490617011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Gavels",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:13:44.462Z",
+      "query_time": "2026-10-30T01:15:34.755Z",
+      "error": null
+    },
+    {
+      "node_id": "490609011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Postage Stamp Dispensers",
+      "count": 12,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:15:54.412Z",
+      "error": null
+    },
+    {
+      "node_id": "490609011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Postage Stamp Dispensers",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:15:57.820Z",
+      "error": null
+    },
+    {
+      "node_id": "490609011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Postage Stamp Dispensers",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:01.303Z",
+      "error": null
+    },
+    {
+      "node_id": "490611011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Self-Stick Note Pad Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:05.960Z",
+      "error": null
+    },
+    {
+      "node_id": "490611011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Self-Stick Note Pad Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:09.910Z",
+      "error": null
+    },
+    {
+      "node_id": "490611011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Self-Stick Note Pad Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:13.556Z",
+      "error": null
+    },
+    {
+      "node_id": "490654011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Tape Dispensers",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:16.707Z",
+      "error": null
+    },
+    {
+      "node_id": "490654011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Tape Dispensers",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:20.188Z",
+      "error": null
+    },
+    {
+      "node_id": "490654011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Tape Dispensers",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:24.658Z",
+      "error": null
+    },
+    {
+      "node_id": "11967551",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Cello Bows",
+      "count": 6,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:28.085Z",
+      "error": null
+    },
+    {
+      "node_id": "11967551",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Cello Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:31.843Z",
+      "error": null
+    },
+    {
+      "node_id": "11967551",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Cello Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:35.176Z",
+      "error": null
+    },
+    {
+      "node_id": "11968771",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Bows / String Bass Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:38.283Z",
+      "error": null
+    },
+    {
+      "node_id": "11968771",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Bows / String Bass Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:41.801Z",
+      "error": null
+    },
+    {
+      "node_id": "11968771",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Bows / String Bass Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:44.980Z",
+      "error": null
+    },
+    {
+      "node_id": "11968871",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Viola Bows",
+      "count": 1,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:48.463Z",
+      "error": null
+    },
+    {
+      "node_id": "11968871",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Viola Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:51.741Z",
+      "error": null
+    },
+    {
+      "node_id": "11968871",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Viola Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:54.838Z",
+      "error": null
+    },
+    {
+      "node_id": "11968961",
+      "page": 1,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Violin Bows",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:16:58.527Z",
+      "error": null
+    },
+    {
+      "node_id": "11968961",
+      "page": 2,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Violin Bows",
+      "count": 4,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:02.738Z",
+      "error": null
+    },
+    {
+      "node_id": "11968961",
+      "page": 3,
+      "path": "Musical / Orchestral Strings Accessories / Bows / Violin Bows",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:06.152Z",
+      "error": null
+    },
+    {
+      "node_id": "5524166011",
+      "page": 1,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Ligatures",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:09.224Z",
+      "error": null
+    },
+    {
+      "node_id": "5524166011",
+      "page": 2,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Ligatures",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:12.372Z",
+      "error": null
+    },
+    {
+      "node_id": "5524166011",
+      "page": 3,
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Ligatures",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:15.668Z",
+      "error": null
+    },
+    {
+      "node_id": "5524101011",
+      "page": 1,
+      "path": "Musical / Percussion Accessories / Drumheads",
+      "count": 4,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:19.011Z",
+      "error": null
+    },
+    {
+      "node_id": "5524101011",
+      "page": 2,
+      "path": "Musical / Percussion Accessories / Drumheads",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:22.421Z",
+      "error": null
+    },
+    {
+      "node_id": "5524101011",
+      "page": 3,
+      "path": "Musical / Percussion Accessories / Drumheads",
+      "count": 0,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:25.806Z",
+      "error": null
+    },
+    {
+      "node_id": "490598011",
+      "page": 1,
+      "path": "Office / Desk Accessories / Office Memo Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:29.546Z",
+      "error": null
+    },
+    {
+      "node_id": "490598011",
+      "page": 2,
+      "path": "Office / Desk Accessories / Office Memo Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:33.215Z",
+      "error": null
+    },
+    {
+      "node_id": "490598011",
+      "page": 3,
+      "path": "Office / Desk Accessories / Office Memo Holders",
+      "count": 20,
+      "request_started_at": "2026-10-30T01:15:50.741Z",
+      "query_time": "2026-10-30T01:17:36.993Z",
+      "error": null
+    }
+  ],
+  "nodes": [
+    {
+      "category_name": "Area Rug Sets",
+      "node_id": "3735691",
+      "path": "Home Decor / Rugs / Area Rug Sets"
+    },
+    {
+      "category_name": "Area Rugs",
+      "node_id": "684541011",
+      "path": "Home Decor / Rugs / Area Rugs"
+    },
+    {
+      "category_name": "Bath Rugs",
+      "node_id": "1063242",
+      "path": "Home Decor / Rugs / Bath Rugs"
+    },
+    {
+      "category_name": "Rug Grip Tape & Pads",
+      "node_id": "21487704011",
+      "path": "Home Decor / Rugs / Rug Grip Tape & Pads"
+    },
+    {
+      "category_name": "Rug Pads",
+      "node_id": "3735721",
+      "path": "Home Decor / Rugs / Rug Pads"
+    },
+    {
+      "category_name": "Rug Protectors",
+      "node_id": "21487703011",
+      "path": "Home Decor / Rugs / Rug Protectors"
+    },
+    {
+      "category_name": "Runner Rugs",
+      "node_id": "3735831",
+      "path": "Home Decor / Rugs / Runner Rugs"
+    },
+    {
+      "category_name": "Blinds & Shades",
+      "node_id": "3736181",
+      "path": "Home Decor / Window Treatments / Blinds & Shades"
+    },
+    {
+      "category_name": "Curtains & Drapes",
+      "node_id": "3736141",
+      "path": "Home Decor / Window Treatments / Curtains & Drapes"
+    },
+    {
+      "category_name": "Stained Glass Panels",
+      "node_id": "14236221",
+      "path": "Home Decor / Window Treatments / Stained Glass Panels"
+    },
+    {
+      "category_name": "Window Stickers",
+      "node_id": "16136295011",
+      "path": "Home Decor / Window Treatments / Window Stickers"
+    },
+    {
+      "category_name": "Window Stickers & Films",
+      "node_id": "16136294011",
+      "path": "Home Decor / Window Treatments / Window Stickers & Films"
+    },
+    {
+      "category_name": "Window Treatment Sets",
+      "node_id": "3736121",
+      "path": "Home Decor / Window Treatments / Window Treatment Sets"
+    },
+    {
+      "category_name": "Outdoor Composting & Yard Waste Bins",
+      "node_id": "9001142011",
+      "path": "Garden / Outdoor Composting & Yard Waste Bins"
+    },
+    {
+      "category_name": "Garden Sculptures & Statues",
+      "node_id": "553802",
+      "path": "Garden / Garden Sculptures & Statues"
+    },
+    {
+      "category_name": "Gardening Gloves & Protective Gear",
+      "node_id": "9001141011",
+      "path": "Garden / Gardening Gloves & Protective Gear"
+    },
+    {
+      "category_name": "Greenhouses & Plant Germination Equipment",
+      "node_id": "23539045011",
+      "path": "Garden / Greenhouses & Plant Germination Equipment"
+    },
+    {
+      "category_name": "Gardening Hand Tools",
+      "node_id": "128061011",
+      "path": "Garden / Gardening Hand Tools"
+    },
+    {
+      "category_name": "Outdoor Gardening Carts",
+      "node_id": "917870",
+      "path": "Garden / Outdoor Gardening Carts"
+    },
+    {
+      "category_name": "Plant Covers",
+      "node_id": "3563987011",
+      "path": "Garden / Plant Covers"
+    },
+    {
+      "category_name": "Plant Support Structures",
+      "node_id": "14106461",
+      "path": "Garden / Plant Support Structures"
+    },
+    {
+      "category_name": "Gardening Pots, Planters & Accessories",
+      "node_id": "3480694011",
+      "path": "Garden / Gardening Pots, Planters & Accessories"
+    },
+    {
+      "category_name": "Potting Benches & Tables",
+      "node_id": "16135368011",
+      "path": "Garden / Potting Benches & Tables"
+    },
+    {
+      "category_name": "Lawn & Garden Spreaders",
+      "node_id": "553928",
+      "path": "Garden / Lawn & Garden Spreaders"
+    },
+    {
+      "category_name": "Pond Equipment",
+      "node_id": "13764241",
+      "path": "Garden / Pond Equipment"
+    },
+    {
+      "category_name": "Lawn & Garden Watering Equipment",
+      "node_id": "553958",
+      "path": "Garden / Lawn & Garden Watering Equipment"
+    },
+    {
+      "category_name": "Weed & Moss Control",
+      "node_id": "3480706011",
+      "path": "Garden / Weed & Moss Control"
+    },
+    {
+      "category_name": "Decorative Address Signs",
+      "node_id": "16135371011",
+      "path": "Outdoor Decor / Decorative Address Signs"
+    },
+    {
+      "category_name": "Artificial Grass",
+      "node_id": "21592042011",
+      "path": "Outdoor Decor / Artificial Grass"
+    },
+    {
+      "category_name": "Wind Chimes",
+      "node_id": "553806",
+      "path": "Outdoor Decor / Wind Chimes"
+    },
+    {
+      "category_name": "Cupolas & Accessories",
+      "node_id": "13839651",
+      "path": "Outdoor Decor / Cupolas & Accessories"
+    },
+    {
+      "category_name": "Decorative Fences",
+      "node_id": "3742341",
+      "path": "Outdoor Decor / Decorative Fences"
+    },
+    {
+      "category_name": "Decorative Garden Stakes",
+      "node_id": "16164098011",
+      "path": "Outdoor Decor / Decorative Garden Stakes"
+    },
+    {
+      "category_name": "Decorative Garden Stools",
+      "node_id": "3563985011",
+      "path": "Outdoor Decor / Decorative Garden Stools"
+    },
+    {
+      "category_name": "Outdoor Doormats",
+      "node_id": "3742271",
+      "path": "Outdoor Decor / Outdoor Doormats"
+    },
+    {
+      "category_name": "Flagpole Hardware",
+      "node_id": "13923601",
+      "path": "Outdoor Decor / Flagpole Hardware"
+    },
+    {
+      "category_name": "Outdoor Flags & Banners",
+      "node_id": "553792",
+      "path": "Outdoor Decor / Outdoor Flags & Banners"
+    },
+    {
+      "category_name": "Outdoor Fountain Accessories",
+      "node_id": "13400901",
+      "path": "Outdoor Decor / Outdoor Fountain Accessories"
+    },
+    {
+      "category_name": "Outdoor Fountains",
+      "node_id": "14083101",
+      "path": "Outdoor Decor / Outdoor Fountains"
+    },
+    {
+      "category_name": "Garage Door Decorations",
+      "node_id": "16926105011",
+      "path": "Outdoor Decor / Garage Door Decorations"
+    },
+    {
+      "category_name": "Garden Bridges",
+      "node_id": "14008361",
+      "path": "Outdoor Decor / Garden Bridges"
+    },
+    {
+      "category_name": "Garden Sculptures & Statues",
+      "node_id": "553802",
+      "path": "Outdoor Decor / Garden Sculptures & Statues"
+    },
+    {
+      "category_name": "Garden Hardscaping Materials",
+      "node_id": "23736927011",
+      "path": "Outdoor Decor / Garden Hardscaping Materials"
+    },
+    {
+      "category_name": "Outdoor Décorative Lighting",
+      "node_id": "14107631",
+      "path": "Outdoor Decor / Outdoor Décorative Lighting"
+    },
+    {
+      "category_name": "Decorative Mailbox Accessories",
+      "node_id": "16135373011",
+      "path": "Outdoor Decor / Decorative Mailbox Accessories"
+    },
+    {
+      "category_name": "Mailbox Covers",
+      "node_id": "9628874011",
+      "path": "Outdoor Decor / Mailbox Covers"
+    },
+    {
+      "category_name": "Outdoor Clocks",
+      "node_id": "553794",
+      "path": "Outdoor Decor / Outdoor Clocks"
+    },
+    {
+      "category_name": "Outdoor Curtains",
+      "node_id": "3480737011",
+      "path": "Outdoor Decor / Outdoor Curtains"
+    },
+    {
+      "category_name": "Outdoor Hanging Brackets",
+      "node_id": "21208375011",
+      "path": "Outdoor Decor / Outdoor Hanging Brackets"
+    },
+    {
+      "category_name": "Outdoor Rugs",
+      "node_id": "16509767011",
+      "path": "Outdoor Decor / Outdoor Rugs"
+    },
+    {
+      "category_name": "Outdoor Shepherd‘s Hooks",
+      "node_id": "21208376011",
+      "path": "Outdoor Decor / Outdoor Shepherd‘s Hooks"
+    },
+    {
+      "category_name": "Outdoor Plaques & Wall Art",
+      "node_id": "3742281",
+      "path": "Outdoor Decor / Outdoor Plaques & Wall Art"
+    },
+    {
+      "category_name": "Rain Chains",
+      "node_id": "3480736011",
+      "path": "Outdoor Decor / Rain Chains"
+    },
+    {
+      "category_name": "Thermometers & Weather Instruments",
+      "node_id": "554038",
+      "path": "Outdoor Decor / Thermometers & Weather Instruments"
+    },
+    {
+      "category_name": "Pond Equipment",
+      "node_id": "13764241",
+      "path": "Outdoor Decor / Pond Equipment"
+    },
+    {
+      "category_name": "Weathervanes",
+      "node_id": "13827291",
+      "path": "Outdoor Decor / Weathervanes"
+    },
+    {
+      "category_name": "Yard Signs",
+      "node_id": "14083111",
+      "path": "Outdoor Decor / Yard Signs"
+    },
+    {
+      "category_name": "Accent Furniture",
+      "node_id": "16543322011",
+      "path": "Furniture / Accent Furniture"
+    },
+    {
+      "category_name": "Bathroom Furniture",
+      "node_id": "5392425011",
+      "path": "Furniture / Bathroom Furniture"
+    },
+    {
+      "category_name": "Bedroom Furniture",
+      "node_id": "1063308",
+      "path": "Furniture / Bedroom Furniture"
+    },
+    {
+      "category_name": "Dining Room Furniture",
+      "node_id": "3733781",
+      "path": "Furniture / Dining Room Furniture"
+    },
+    {
+      "category_name": "Entryway Furniture",
+      "node_id": "3249856011",
+      "path": "Furniture / Entryway Furniture"
+    },
+    {
+      "category_name": "Game & Recreation Room Furniture",
+      "node_id": "5422303011",
+      "path": "Furniture / Game & Recreation Room Furniture"
+    },
+    {
+      "category_name": "Home Office Furniture",
+      "node_id": "1063312",
+      "path": "Furniture / Home Office Furniture"
+    },
+    {
+      "category_name": "Kitchen Furniture",
+      "node_id": "23691551011",
+      "path": "Furniture / Kitchen Furniture"
+    },
+    {
+      "category_name": "Living Room Furniture",
+      "node_id": "1063318",
+      "path": "Furniture / Living Room Furniture"
+    },
+    {
+      "category_name": "Furniture Replacement Parts",
+      "node_id": "8516080011",
+      "path": "Furniture / Furniture Replacement Parts"
+    },
+    {
+      "category_name": "Air Mattresses & Accessories",
+      "node_id": "562190",
+      "path": "Bedding / Air Mattresses & Accessories"
+    },
+    {
+      "category_name": "Bed Canopies & Drapes",
+      "node_id": "3732201",
+      "path": "Bedding / Bed Canopies & Drapes"
+    },
+    {
+      "category_name": "Bed Pillows & Positioners",
+      "node_id": "1199122",
+      "path": "Bedding / Bed Pillows & Positioners"
+    },
+    {
+      "category_name": "Bed Runners & Scarves",
+      "node_id": "16175638011",
+      "path": "Bedding / Bed Runners & Scarves"
+    },
+    {
+      "category_name": "Bed Skirts",
+      "node_id": "3732211",
+      "path": "Bedding / Bed Skirts"
+    },
+    {
+      "category_name": "Bedding Accessories",
+      "node_id": "3732231",
+      "path": "Bedding / Bedding Accessories"
+    },
+    {
+      "category_name": "Bedding Sets & Collections",
+      "node_id": "3732131",
+      "path": "Bedding / Bedding Sets & Collections"
+    },
+    {
+      "category_name": "Bedspreads, Coverlets & Sets",
+      "node_id": "10671038011",
+      "path": "Bedding / Bedspreads, Coverlets & Sets"
+    },
+    {
+      "category_name": "Blankets & Throws",
+      "node_id": "1063280",
+      "path": "Bedding / Blankets & Throws"
+    },
+    {
+      "category_name": "Bedding Comforters & Sets",
+      "node_id": "2224405011",
+      "path": "Bedding / Bedding Comforters & Sets"
+    },
+    {
+      "category_name": "Decorative Pillows, Inserts & Covers",
+      "node_id": "1063262",
+      "path": "Bedding / Decorative Pillows, Inserts & Covers"
+    },
+    {
+      "category_name": "Bedding Duvet Covers & Sets",
+      "node_id": "21404094011",
+      "path": "Bedding / Bedding Duvet Covers & Sets"
+    },
+    {
+      "category_name": "Bedding Duvets & Sets",
+      "node_id": "21404093011",
+      "path": "Bedding / Bedding Duvets & Sets"
+    },
+    {
+      "category_name": "Mattress Pads & Toppers",
+      "node_id": "17874224011",
+      "path": "Bedding / Mattress Pads & Toppers"
+    },
+    {
+      "category_name": "Mattress Protectors & Encasements",
+      "node_id": "17874225011",
+      "path": "Bedding / Mattress Protectors & Encasements"
+    },
+    {
+      "category_name": "Quilts & Sets",
+      "node_id": "10671039011",
+      "path": "Bedding / Quilts & Sets"
+    },
+    {
+      "category_name": "Sheets & Pillowcases",
+      "node_id": "1063274",
+      "path": "Bedding / Sheets & Pillowcases"
+    }
+  ],
+  "seed_state": 809144429,
+  "resumed_at": "2026-10-30T01:03:01.901Z",
+  "resumed_sampling_seed": 2320927273,
+  "resume_queue": [
+    {
+      "category_name": "Camera & Photo Filters",
+      "node_id": "499262",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters"
+    },
+    {
+      "category_name": "Orchestral String Instrument Strings",
+      "node_id": "5524122011",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings"
+    },
+    {
+      "category_name": "Drumsticks, Mallets & Brushes",
+      "node_id": "11967211",
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes"
+    },
+    {
+      "category_name": "Copyholders",
+      "node_id": "490592011",
+      "path": "Office / Desk Accessories / Copyholders"
+    },
+    {
+      "category_name": "Hair Cutting Tools",
+      "node_id": "10676449011",
+      "path": "Beauty / Hair Care / Hair Cutting Tools"
+    },
+    {
+      "category_name": "Woodwind Instrument Stands",
+      "node_id": "5524171011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands"
+    },
+    {
+      "category_name": "Desk Supplies Holders & Dispensers",
+      "node_id": "490593011",
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers"
+    },
+    {
+      "category_name": "Action Camera Accessories",
+      "node_id": "75364150011",
+      "path": "Photo / Camera Accessories / Action Camera Accessories"
+    },
+    {
+      "category_name": "Drum Set Rugs",
+      "node_id": "11966911",
+      "path": "Musical / Percussion Accessories / Drum Set Rugs"
+    },
+    {
+      "category_name": "Hair Care Products Sets & Kits",
+      "node_id": "11158680011",
+      "path": "Beauty / Hair Care / Hair Care Products Sets & Kits"
+    },
+    {
+      "category_name": "Multifunction Writing Instruments",
+      "node_id": "490672011",
+      "path": "Office / Writing Supplies / Multifunction Writing Instruments"
+    },
+    {
+      "category_name": "Slide Projectors",
+      "node_id": "525464",
+      "path": "Photo / Camera Accessories / Slide Projectors"
+    },
+    {
+      "category_name": "Lighting & Studio Equipment",
+      "node_id": "7161086011",
+      "path": "Photo / Camera Accessories / Lighting & Studio Equipment"
+    },
+    {
+      "category_name": "Office Desk Flags",
+      "node_id": "490619011",
+      "path": "Office / Desk Accessories / Office Desk Flags"
+    },
+    {
+      "category_name": "Cubicle Hooks",
+      "node_id": "12900801",
+      "path": "Office / Desk Accessories / Cubicle Hooks"
+    },
+    {
+      "category_name": "Bows",
+      "node_id": "5524113011",
+      "path": "Musical / Orchestral Strings Accessories / Bows"
+    },
+    {
+      "category_name": "Camera & Video Accessory Bundles",
+      "node_id": "7242007011",
+      "path": "Photo / Camera Accessories / Camera & Video Accessory Bundles"
+    },
+    {
+      "category_name": "Pencil Sharpeners",
+      "node_id": "1069806",
+      "path": "Office / Writing Supplies / Pencil Sharpeners"
+    },
+    {
+      "category_name": "Mouse Pads & Wrist Rests",
+      "node_id": "490596011",
+      "path": "Office / Desk Accessories / Mouse Pads & Wrist Rests"
+    },
+    {
+      "category_name": "Orchestral String Instrument Parts",
+      "node_id": "5524116011",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Parts"
+    },
+    {
+      "category_name": "Woodwind Instrument Ligatures",
+      "node_id": "5524166011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Ligatures"
+    },
+    {
+      "category_name": "Drum & Percussion Bags, Cases & Covers",
+      "node_id": "5524099011",
+      "path": "Musical / Percussion Accessories / Drum & Percussion Bags, Cases & Covers"
+    },
+    {
+      "category_name": "School Chalk",
+      "node_id": "12900121",
+      "path": "Office / Writing Supplies / School Chalk"
+    },
+    {
+      "category_name": "Drumheads",
+      "node_id": "5524101011",
+      "path": "Musical / Percussion Accessories / Drumheads"
+    },
+    {
+      "category_name": "Office Memo Holders",
+      "node_id": "490598011",
+      "path": "Office / Desk Accessories / Office Memo Holders"
+    },
+    {
+      "category_name": "Endpins, Rests & Wheels",
+      "node_id": "5524115011",
+      "path": "Musical / Orchestral Strings Accessories / Endpins, Rests & Wheels"
+    },
+    {
+      "category_name": "Drawer Organizers",
+      "node_id": "1069540",
+      "path": "Office / Desk Accessories / Drawer Organizers"
+    },
+    {
+      "category_name": "Hair Styling Accessories",
+      "node_id": "11057971",
+      "path": "Beauty / Hair Care / Hair Styling Accessories"
+    },
+    {
+      "category_name": "Camera Flash Accessories",
+      "node_id": "3346401",
+      "path": "Photo / Camera Accessories / Camera Flash Accessories"
+    },
+    {
+      "category_name": "Lap Desks",
+      "node_id": "490924011",
+      "path": "Office / Desk Accessories / Lap Desks"
+    },
+    {
+      "category_name": "Professional Video Accessories",
+      "node_id": "196569011",
+      "path": "Photo / Camera Accessories / Professional Video Accessories"
+    },
+    {
+      "category_name": "Business Card Holders",
+      "node_id": "490604011",
+      "path": "Office / Desk Accessories / Business Card Holders"
+    },
+    {
+      "category_name": "Marching Percussion Accessories",
+      "node_id": "11967271",
+      "path": "Musical / Percussion Accessories / Marching Percussion Accessories"
+    },
+    {
+      "category_name": "Office Desk Call Bells",
+      "node_id": "490615011",
+      "path": "Office / Desk Accessories / Office Desk Call Bells"
+    },
+    {
+      "category_name": "Darkroom Supplies",
+      "node_id": "3348501",
+      "path": "Photo / Camera Accessories / Darkroom Supplies"
+    },
+    {
+      "category_name": "Markers & Highlighters",
+      "node_id": "1069794",
+      "path": "Office / Writing Supplies / Markers & Highlighters"
+    },
+    {
+      "category_name": "Woodwind Instrument Parts",
+      "node_id": "5524168011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Parts"
+    },
+    {
+      "category_name": "Pocket Protectors",
+      "node_id": "490682011",
+      "path": "Office / Writing Supplies / Pocket Protectors"
+    },
+    {
+      "category_name": "Wastebaskets",
+      "node_id": "11601926011",
+      "path": "Office / Desk Accessories / Wastebaskets"
+    },
+    {
+      "category_name": "Erasers & Correction Products",
+      "node_id": "1069786",
+      "path": "Office / Writing Supplies / Erasers & Correction Products"
+    },
+    {
+      "category_name": "Makeup Bags & Cases",
+      "node_id": "11062751",
+      "path": "Beauty / Tools & Accessories / Makeup Bags & Cases"
+    },
+    {
+      "category_name": "Digital Camera Accessories",
+      "node_id": "505110",
+      "path": "Photo / Camera Accessories / Digital Camera Accessories"
+    },
+    {
+      "category_name": "Orchestral String Instrument Bags & Cases",
+      "node_id": "5524111011",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Bags & Cases"
+    },
+    {
+      "category_name": "Paperweights",
+      "node_id": "11414113011",
+      "path": "Office / Desk Accessories / Paperweights"
+    },
+    {
+      "category_name": "Camera Tripods & Monopods",
+      "node_id": "499306",
+      "path": "Photo / Camera Accessories / Camera Tripods & Monopods"
+    },
+    {
+      "category_name": "Magnifiers",
+      "node_id": "3776271",
+      "path": "Office / Desk Accessories / Magnifiers"
+    },
+    {
+      "category_name": "Office Bookends & Book Racks",
+      "node_id": "1069534",
+      "path": "Office / Desk Accessories / Office Bookends & Book Racks"
+    },
+    {
+      "category_name": "Pencils",
+      "node_id": "12901051",
+      "path": "Office / Writing Supplies / Pencils"
+    },
+    {
+      "category_name": "Bathing Accessories",
+      "node_id": "11056491",
+      "path": "Beauty / Tools & Accessories / Bathing Accessories"
+    },
+    {
+      "category_name": "Digital Picture Frame Screen Protector Foils",
+      "node_id": "3109899011",
+      "path": "Photo / Camera Accessories / Digital Picture Frame Screen Protector Foils"
+    },
+    {
+      "category_name": "Woodwind Instrument Reeds",
+      "node_id": "5524169011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Reeds"
+    },
+    {
+      "category_name": "Technical Drawing Supplies",
+      "node_id": "490678011",
+      "path": "Office / Writing Supplies / Technical Drawing Supplies"
+    },
+    {
+      "category_name": "Telescope & Microscope Accessories",
+      "node_id": "7161068011",
+      "path": "Photo / Camera Accessories / Telescope & Microscope Accessories"
+    },
+    {
+      "category_name": "Hair Extensions, Wigs & Accessories",
+      "node_id": "13105931",
+      "path": "Beauty / Hair Care / Hair Extensions, Wigs & Accessories"
+    },
+    {
+      "category_name": "File Folder Racks & File Folder Holders",
+      "node_id": "490594011",
+      "path": "Office / Desk Accessories / File Folder Racks & File Folder Holders"
+    },
+    {
+      "category_name": "China Markers",
+      "node_id": "705367011",
+      "path": "Office / Writing Supplies / China Markers"
+    },
+    {
+      "category_name": "Camera Lens Accessories",
+      "node_id": "525898",
+      "path": "Photo / Camera Accessories / Camera Lens Accessories"
+    },
+    {
+      "category_name": "Mouse Pads",
+      "node_id": "705323011",
+      "path": "Office / Desk Accessories / Mouse Pads"
+    },
+    {
+      "category_name": "Woodwind Instrument Bags & Cases",
+      "node_id": "5524162011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Bags & Cases"
+    },
+    {
+      "category_name": "Concert Percussion Accessories",
+      "node_id": "11966431",
+      "path": "Musical / Percussion Accessories / Concert Percussion Accessories"
+    },
+    {
+      "category_name": "Drum Stools",
+      "node_id": "37222998011",
+      "path": "Musical / Percussion Accessories / Drum Stools"
+    },
+    {
+      "category_name": "Orchestral String Instrument Stands & Hangers",
+      "node_id": "5524120011",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Stands & Hangers"
+    },
+    {
+      "category_name": "Camera & Photo Case & Bag Rain Covers",
+      "node_id": "3346261",
+      "path": "Photo / Camera Accessories / Camera & Photo Case & Bag Rain Covers"
+    },
+    {
+      "category_name": "Drum & Percussion Hardware",
+      "node_id": "5524103011",
+      "path": "Musical / Percussion Accessories / Drum & Percussion Hardware"
+    },
+    {
+      "category_name": "Camcorder Accessories",
+      "node_id": "505106",
+      "path": "Photo / Camera Accessories / Camcorder Accessories"
+    },
+    {
+      "category_name": "Binocular Accessories",
+      "node_id": "3345801",
+      "path": "Photo / Camera Accessories / Binocular Accessories"
+    },
+    {
+      "category_name": "Orchestral String Instrument Shoulder & Chin Rests",
+      "node_id": "5524119011",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Shoulder & Chin Rests"
+    },
+    {
+      "category_name": "Refillable Cosmetic Containers",
+      "node_id": "11062781",
+      "path": "Beauty / Tools & Accessories / Refillable Cosmetic Containers"
+    },
+    {
+      "category_name": "Practice Pads & Devices",
+      "node_id": "11967481",
+      "path": "Musical / Percussion Accessories / Practice Pads & Devices"
+    },
+    {
+      "category_name": "Camera & Camcorder Viewfinders",
+      "node_id": "14015021",
+      "path": "Photo / Camera Accessories / Camera & Camcorder Viewfinders"
+    },
+    {
+      "category_name": "Hanging Wall Files",
+      "node_id": "1069546",
+      "path": "Office / Desk Accessories / Hanging Wall Files"
+    },
+    {
+      "category_name": "Woodwind Instrument Mouthpieces",
+      "node_id": "5524167011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Mouthpieces"
+    },
+    {
+      "category_name": "Desk Pads & Blotters",
+      "node_id": "1069538",
+      "path": "Office / Desk Accessories / Desk Pads & Blotters"
+    },
+    {
+      "category_name": "Letter Trays & Stacking Supports",
+      "node_id": "1069544",
+      "path": "Office / Desk Accessories / Letter Trays & Stacking Supports"
+    },
+    {
+      "category_name": "Suggestion Boxes",
+      "node_id": "1069208",
+      "path": "Office / Desk Accessories / Suggestion Boxes"
+    },
+    {
+      "category_name": "Woodwind Instrument Straps",
+      "node_id": "5524177011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Straps"
+    },
+    {
+      "category_name": "Styling Tools & Appliances",
+      "node_id": "11058091",
+      "path": "Beauty / Hair Care / Styling Tools & Appliances"
+    },
+    {
+      "category_name": "Tripod Accessories",
+      "node_id": "3347771",
+      "path": "Photo / Camera Accessories / Tripod Accessories"
+    },
+    {
+      "category_name": "Percussion Cymbal & Gong Accessories",
+      "node_id": "11966441",
+      "path": "Musical / Percussion Accessories / Percussion Cymbal & Gong Accessories"
+    },
+    {
+      "category_name": "Finger Pads & Finger Moisteners",
+      "node_id": "490616011",
+      "path": "Office / Desk Accessories / Finger Pads & Finger Moisteners"
+    },
+    {
+      "category_name": "Office Platforms, Stands & Shelves",
+      "node_id": "490597011",
+      "path": "Office / Desk Accessories / Office Platforms, Stands & Shelves"
+    },
+    {
+      "category_name": "Pens & Pen Refills",
+      "node_id": "1069820",
+      "path": "Office / Writing Supplies / Pens & Pen Refills"
+    },
+    {
+      "category_name": "Drum Set Accessories",
+      "node_id": "11966761",
+      "path": "Musical / Percussion Accessories / Drum Set Accessories"
+    },
+    {
+      "category_name": "Catalog Racks & Reference Racks",
+      "node_id": "490591011",
+      "path": "Office / Desk Accessories / Catalog Racks & Reference Racks"
+    },
+    {
+      "category_name": "Camera Bags & Cases",
+      "node_id": "172437",
+      "path": "Photo / Camera Accessories / Camera Bags & Cases"
+    },
+    {
+      "category_name": "Gavels",
+      "node_id": "490617011",
+      "path": "Office / Desk Accessories / Gavels"
+    }
+  ],
+  "expanded_nodes": [
+    {
+      "node_id": "499262",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters"
+    },
+    {
+      "node_id": "5524122011",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings"
+    },
+    {
+      "node_id": "11967211",
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes"
+    },
+    {
+      "node_id": "490592011",
+      "path": "Office / Desk Accessories / Copyholders"
+    },
+    {
+      "node_id": "10676449011",
+      "path": "Beauty / Hair Care / Hair Cutting Tools"
+    },
+    {
+      "node_id": "5524171011",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands"
+    },
+    {
+      "node_id": "490593011",
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers"
+    },
+    {
+      "node_id": "75364150011",
+      "path": "Photo / Camera Accessories / Action Camera Accessories"
+    },
+    {
+      "node_id": "11966911",
+      "path": "Musical / Percussion Accessories / Drum Set Rugs"
+    },
+    {
+      "node_id": "11158680011",
+      "path": "Beauty / Hair Care / Hair Care Products Sets & Kits"
+    },
+    {
+      "node_id": "490672011",
+      "path": "Office / Writing Supplies / Multifunction Writing Instruments"
+    },
+    {
+      "node_id": "525464",
+      "path": "Photo / Camera Accessories / Slide Projectors"
+    },
+    {
+      "node_id": "7161086011",
+      "path": "Photo / Camera Accessories / Lighting & Studio Equipment"
+    },
+    {
+      "node_id": "490619011",
+      "path": "Office / Desk Accessories / Office Desk Flags"
+    },
+    {
+      "node_id": "12900801",
+      "path": "Office / Desk Accessories / Cubicle Hooks"
+    },
+    {
+      "node_id": "5524113011",
+      "path": "Musical / Orchestral Strings Accessories / Bows"
+    },
+    {
+      "node_id": "7242007011",
+      "path": "Photo / Camera Accessories / Camera & Video Accessory Bundles"
+    },
+    {
+      "node_id": "1069806",
+      "path": "Office / Writing Supplies / Pencil Sharpeners"
+    }
+  ],
+  "leaf_queue": [
+    {
+      "category_name": "Copyholders",
+      "node_id": "490592011",
+      "path": "Office / Desk Accessories / Copyholders"
+    },
+    {
+      "category_name": "Action Camera Accessories",
+      "node_id": "75364150011",
+      "path": "Photo / Camera Accessories / Action Camera Accessories"
+    },
+    {
+      "category_name": "Drum Set Rugs",
+      "node_id": "11966911",
+      "path": "Musical / Percussion Accessories / Drum Set Rugs"
+    },
+    {
+      "category_name": "Hair Care Products Sets & Kits",
+      "node_id": "11158680011",
+      "path": "Beauty / Hair Care / Hair Care Products Sets & Kits"
+    },
+    {
+      "category_name": "Multifunction Writing Instruments",
+      "node_id": "490672011",
+      "path": "Office / Writing Supplies / Multifunction Writing Instruments"
+    },
+    {
+      "category_name": "Slide Projectors",
+      "node_id": "525464",
+      "path": "Photo / Camera Accessories / Slide Projectors"
+    },
+    {
+      "category_name": "Office Desk Flags",
+      "node_id": "490619011",
+      "path": "Office / Desk Accessories / Office Desk Flags"
+    },
+    {
+      "category_name": "Cubicle Hooks",
+      "node_id": "12900801",
+      "path": "Office / Desk Accessories / Cubicle Hooks"
+    },
+    {
+      "category_name": "Pencil Sharpeners",
+      "node_id": "1069806",
+      "path": "Office / Writing Supplies / Pencil Sharpeners"
+    },
+    {
+      "category_name": "Camera & Video Accessory Bundles",
+      "node_id": "7242007011",
+      "path": "Photo / Camera Accessories / Camera & Video Accessory Bundles"
+    }
+  ],
+  "child_queue": [
+    {
+      "category_name": "Camera Lens Black & White Contrast Filters",
+      "node_id": "3109900011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Black & White Contrast Filters"
+    },
+    {
+      "category_name": "Camera Lens Color Correction & Compensation Filters",
+      "node_id": "3109901011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Color Correction & Compensation Filters"
+    },
+    {
+      "category_name": "Camera Lens Effects Filters",
+      "node_id": "3109902011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Effects Filters"
+    },
+    {
+      "category_name": "Filter Accessories",
+      "node_id": "14015121",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Filter Accessories"
+    },
+    {
+      "category_name": "Camera Lens Filter Sets",
+      "node_id": "3109903011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Filter Sets"
+    },
+    {
+      "category_name": "Camera Lens Graduated Color Filters",
+      "node_id": "3109904011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Graduated Color Filters"
+    },
+    {
+      "category_name": "Camera Lens Infrared Filters",
+      "node_id": "3109905011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Infrared Filters"
+    },
+    {
+      "category_name": "Camera Lens Neutral Density Filters",
+      "node_id": "3109906011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Neutral Density Filters"
+    },
+    {
+      "category_name": "Camera Lens Polarizing Filters",
+      "node_id": "3109907011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Polarizing Filters"
+    },
+    {
+      "category_name": "Camera Lens Sky & UV Filters",
+      "node_id": "3109908011",
+      "path": "Photo / Camera Accessories / Camera & Photo Filters / Camera Lens Sky & UV Filters"
+    },
+    {
+      "category_name": "Cello Strings",
+      "node_id": "11967611",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Cello Strings"
+    },
+    {
+      "category_name": "Double Bass Strings",
+      "node_id": "11968831",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Double Bass Strings"
+    },
+    {
+      "category_name": "Viola Strings",
+      "node_id": "11968931",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Viola Strings"
+    },
+    {
+      "category_name": "Violin Strings",
+      "node_id": "11969021",
+      "path": "Musical / Orchestral Strings Accessories / Orchestral String Instrument Strings / Violin Strings"
+    },
+    {
+      "category_name": "Drum & Percussion Brushes",
+      "node_id": "11967221",
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drum & Percussion Brushes"
+    },
+    {
+      "category_name": "Drumsticks",
+      "node_id": "11967251",
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drumsticks"
+    },
+    {
+      "category_name": "Drum & Percussion Mallets",
+      "node_id": "11967261",
+      "path": "Musical / Percussion Accessories / Drumsticks, Mallets & Brushes / Drum & Percussion Mallets"
+    },
+    {
+      "category_name": "Hair Clippers & Accessories",
+      "node_id": "7706130011",
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Clippers & Accessories"
+    },
+    {
+      "category_name": "Hair Cutting Kits",
+      "node_id": "3006301011",
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Kits"
+    },
+    {
+      "category_name": "Hair Cutting Shear & Razor Cases",
+      "node_id": "10676491011",
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shear & Razor Cases"
+    },
+    {
+      "category_name": "Hair Cutting Shears",
+      "node_id": "3006300011",
+      "path": "Beauty / Hair Care / Hair Cutting Tools / Hair Cutting Shears"
+    },
+    {
+      "category_name": "Clarinet Stands",
+      "node_id": "11969491",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Clarinet Stands"
+    },
+    {
+      "category_name": "Flute Stands",
+      "node_id": "11969561",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Flute Stands"
+    },
+    {
+      "category_name": "Saxophone Stands",
+      "node_id": "11969901",
+      "path": "Musical / Wind & Woodwind Accessories / Woodwind Instrument Stands / Saxophone Stands"
+    },
+    {
+      "category_name": "Paper Clip Holders",
+      "node_id": "490608011",
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Paper Clip Holders"
+    },
+    {
+      "category_name": "Pencil Holders & Pen Holders",
+      "node_id": "12901041",
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Pencil Holders & Pen Holders"
+    },
+    {
+      "category_name": "Postage Stamp Dispensers",
+      "node_id": "490609011",
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Postage Stamp Dispensers"
+    },
+    {
+      "category_name": "Self-Stick Note Pad Holders",
+      "node_id": "490611011",
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Self-Stick Note Pad Holders"
+    },
+    {
+      "category_name": "Tape Dispensers",
+      "node_id": "490654011",
+      "path": "Office / Desk Accessories / Desk Supplies Holders & Dispensers / Tape Dispensers"
+    },
+    {
+      "category_name": "Camera Light Meters & Accessories",
+      "node_id": "3348291",
+      "path": "Photo / Camera Accessories / Lighting & Studio Equipment / Camera Light Meters & Accessories"
+    },
+    {
+      "category_name": "Camera & Photo Lighting",
+      "node_id": "3347871",
+      "path": "Photo / Camera Accessories / Lighting & Studio Equipment / Camera & Photo Lighting"
+    },
+    {
+      "category_name": "Photo Studio Equipment",
+      "node_id": "3443921",
+      "path": "Photo / Camera Accessories / Lighting & Studio Equipment / Photo Studio Equipment"
+    },
+    {
+      "category_name": "Video Studio Equipment",
+      "node_id": "7161087011",
+      "path": "Photo / Camera Accessories / Lighting & Studio Equipment / Video Studio Equipment"
+    },
+    {
+      "category_name": "Cello Bows",
+      "node_id": "11967551",
+      "path": "Musical / Orchestral Strings Accessories / Bows / Cello Bows"
+    },
+    {
+      "category_name": "String Bass Bows",
+      "node_id": "11968771",
+      "path": "Musical / Orchestral Strings Accessories / Bows / String Bass Bows"
+    },
+    {
+      "category_name": "Viola Bows",
+      "node_id": "11968871",
+      "path": "Musical / Orchestral Strings Accessories / Bows / Viola Bows"
+    },
+    {
+      "category_name": "Violin Bows",
+      "node_id": "11968961",
+      "path": "Musical / Orchestral Strings Accessories / Bows / Violin Bows"
+    }
+  ],
+  "status": "sampled_scope_complete_below_target_imported",
+  "found": 0,
+  "pending_verification": 2,
+  "failed_numeric": 105,
+  "excluded": 17,
+  "imported": 124,
+  "completed_at": "2026-10-30T09:31:27.895727+08:00",
+  "next_run": "重读当前1654条方向及本轮2163个查询词，跳过新增124组、全部别名及不可导入研究词；从其他未探索Sorftime US叶节点开始，不重导本批。"
+}

@@ -1,0 +1,48 @@
+Sorftime US category_tree/category_keywords only. Every category_keywords query used page 1, 2, and/or 3; no MJJL/1688/web/P1/trend/new-product-sales calls.
+Run batch close: 2026-10-30 03:39:04 Asia/Shanghai.
+
+Scanned node/page scopes (selected): 289831,289700,3736091,8149151011,3745451,525460,300334,12898921,262669011,12896731,1069538,3395091,553806,256393011,553022,15707531,9628874011,13400901,15743211,15743241,2477385011,671804011,3480724011,553490,6909200011 plus category_tree expansions for arts-crafts, kitchen, industrial, office-products, lawn-garden, pet-supplies, sporting-goods, hi, musical-instruments, home-garden, photo, automotive, appliances, fashion.
+
+Numerical-hit keywords retained in this run (40 direction records):
+1. angel wings wall decor | msv=19479 | new_share=15 | node=3736091 | page=3 | status=PASS
+2. pinecones for crafts | msv=20557 | new_share=15 | node=8149151011 | page=3 | status=PASS
+3. grave decorations for cemetery | msv=34122 | new_share=13 | node=3745451 | page=3 | status=PASS
+4. oil change ramps | msv=13138 | new_share=14.63 | node=256393011 | page=2 | status=PASS
+5. vehicle ramps | msv=11675 | new_share=16.18 | node=256393011 | page=2 | status=PASS
+6. hydraulic car ramps | msv=8357 | new_share=13.64 | node=256393011 | page=2 | status=PASS
+7. mailbox covers magnetic standard size | msv=29776 | new_share=13 | node=9628874011 | page=1 | status=PASS
+8. parcel box | msv=9142 | new_share=14 | node=671804011 | page=3 | status=PASS
+9. food steamer | msv=41820 | new_share=15.49 | node=289831 | page=1 | status=REVIEW
+10. idli maker | msv=26258 | new_share=18.84 | node=289831 | page=2 | status=REVIEW
+11. idli cooker | msv=12938 | new_share=15.48 | node=289831 | page=3 | status=REVIEW
+12. microwave cooker | msv=3485 | new_share=15 | node=289831 | page=3 | status=REVIEW
+13. digital picture frames with large display | msv=32692 | new_share=12.5 | node=525460 | page=2 | status=REVIEW
+14. digital picture frames with wi-fi | msv=30802 | new_share=14.67 | node=525460 | page=3 | status=REVIEW
+15. projector | msv=1054436 | new_share=22 | node=300334 | page=1 | status=REVIEW
+16. mini projector | msv=212887 | new_share=17 | node=300334 | page=1 | status=REVIEW
+17. projector with wifi and bluetooth | msv=200967 | new_share=22 | node=300334 | page=1 | status=REVIEW
+18. outdoor projector | msv=116357 | new_share=20 | node=300334 | page=1 | status=REVIEW
+19. portable projector | msv=103098 | new_share=18 | node=300334 | page=1 | status=REVIEW
+20. 4k projector | msv=97544 | new_share=20 | node=300334 | page=1 | status=REVIEW
+21. projector for bedroom | msv=86729 | new_share=20 | node=300334 | page=1 | status=REVIEW
+22. digital photo album | msv=14232 | new_share=12.2 | node=525460 | page=3 | status=REVIEW
+23. popcorn pens | msv=129772 | new_share=54 | node=12896731 | page=1 | status=REVIEW
+24. heated desk pad | msv=30805 | new_share=13.92 | node=1069538 | page=2 | status=REVIEW
+25. copper water bottle | msv=212057 | new_share=14 | node=3395091 | page=1 | status=REVIEW
+26. stroller bag | msv=54999 | new_share=13 | node=15743211 | page=3 | status=REVIEW
+27. electric scaffolding lift platform | msv=4313 | new_share=12.68 | node=553490 | page=1 | status=REVIEW
+28. halloween baking molds | msv=28487 | new_share=13 | node=289700 | page=3 | status=NOT_ELIGIBLE
+29. digital calendar | msv=355491 | new_share=17 | node=525460 | page=1 | status=NOT_ELIGIBLE
+30. digital calendar no subscription | msv=29367 | new_share=22 | node=525460 | page=3 | status=NOT_ELIGIBLE
+31. cardboard cutter for kids | msv=80320 | new_share=19 | node=12898921 | page=1 | status=NOT_ELIGIBLE
+32. sticker box | msv=147889 | new_share=16 | node=262669011 | page=1 | status=NOT_ELIGIBLE
+33. witch bells | msv=25828 | new_share=14 | node=553806 | page=2 | status=NOT_ELIGIBLE
+34. vacuum for car | msv=41307 | new_share=13 | node=553022 | page=1 | status=NOT_ELIGIBLE
+35. cauldron mister | msv=10814 | new_share=20 | node=13400901 | page=1 | status=NOT_ELIGIBLE
+36. small fog machine for cauldron | msv=6947 | new_share=18 | node=13400901 | page=1 | status=NOT_ELIGIBLE
+37. coach tote bag | msv=78446 | new_share=13 | node=15743241 | page=2 | status=NOT_ELIGIBLE
+38. fake belly | msv=61416 | new_share=20 | node=2477385011 | page=2 | status=NOT_ELIGIBLE
+39. padme costume accessories | msv=55577 | new_share=19 | node=2477385011 | page=2 | status=NOT_ELIGIBLE
+40. digital picture frames load from phone | msv=16610 | new_share=11.69 | node=525460 | page=3 | status=NOT_QUALIFIED
+
+Observed and skipped before import: steam juicer (synonym/history: steam juice extractor), dumpling box (history), sea glass (history), fake ice/fake ice cubes (history), mini pie molds (history/seasonal), halloween/Christmas/fall mailbox-cover variants (seasonal), jiffy steamer/keevly cardboard cutter/ryobi vacuum/coach and Padme brand terms (brand or non-importable), galaxy projector/proyector/ceiling projector synonyms, plus normal empty category pages.

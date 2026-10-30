@@ -1,0 +1,66 @@
+{
+  "status": "sampled_scope_complete_below_target_imported",
+  "target": 20,
+  "found": 0,
+  "pending_verification": 2,
+  "failed_numeric": 105,
+  "excluded": 17,
+  "new_direction_records": 124,
+  "history_keyword_skips": 1609,
+  "non_importable_keywords": 119,
+  "unique_queried_keywords": 2163,
+  "normalized_observations": 2231,
+  "retained_source_pages": 373,
+  "recorded_keyword_requests": 396,
+  "request_count_note": "含23页本地整理失败后的重获；中断批次可能有未保留请求，不声称是全部实际请求的精确总数",
+  "database_records_before": 1530,
+  "history_term_count": 33982,
+  "thresholds": {
+    "monthly_search_volume": ">3000",
+    "search_result_top3_pages_new_product_3m_count_share": ">12%"
+  },
+  "paused_fields": "not_run",
+  "source": "Sorftime US category_tree/category_keywords only",
+  "query_keyword_file": "E:\\10.5-脚本\\output\\direction-20261029-1810\\queried-keywords-and-reasons.csv",
+  "scope": "已完成本轮选定家居、庭院、工业、办公、艺术手工及续查摄影/乐器/办公/理发工具节点的关键词第1—3页；局部抽样不代表全站穷尽",
+  "completed_review_at": "2026-10-30T09:25:27.460225+08:00",
+  "remaining": 20,
+  "completed_at": "2026-10-30T09:31:27.895727+08:00",
+  "imported": 124,
+  "updated": 0,
+  "import_skipped": 0,
+  "database_written": true,
+  "written_rows": [
+    1537,
+    1660
+  ],
+  "fixed_serials": [
+    1531,
+    1654
+  ],
+  "database_records_after": 1654,
+  "product_sheet_max_row": 313,
+  "database_sha256_after": "ee2041d22b4087dd6d166acd0d51ec916d579c5091237b55df1a546a9d89fa70",
+  "backup": "E:\\10.5-脚本\\output\\direction-20261029-1810\\database-before-import.xlsx",
+  "validation": {
+    "unchanged_package_parts": 12,
+    "old_xml_rows_unchanged": 1536,
+    "old_serials_unchanged": true,
+    "all_keys_unique": true,
+    "typed_dates_verified": true,
+    "product_and_supply_sheets_unchanged": true
+  },
+  "visual_verification": {
+    "first": {
+      "actual_png": "E:\\10.5-脚本\\output\\direction-20261029-1810\\actual-first.png",
+      "identical_to_visually_reviewed_staging": true
+    },
+    "last": {
+      "actual_png": "E:\\10.5-脚本\\output\\direction-20261029-1810\\actual-last.png",
+      "identical_to_visually_reviewed_staging": true
+    }
+  },
+  "stop_reason": "本轮已完成选定节点/分页的局部抽样与复核，未找到20个同时通过查重、排除及两项硬条件的新方向；不能据此声称全站无更多方向",
+  "lock_resolution": "用户先关闭工作库页面；确认editor_sdk.exe仍持锁后，用户明确允许结束该后台进程。仅结束身份复核后的PID 25684，释放锁后完成原子替换。",
+  "next_run": "重读当前1654条方向及本轮2163个查询词，跳过新增124组、全部别名及不可导入研究词；从其他未探索Sorftime US叶节点开始，不重导本批。"
+}

@@ -1,0 +1,96 @@
+﻿candidate_id,keyword,chinese,monthly_search_volume,search_result_top3_pages_new_product_3m_count_share,admission_status,database_status,reason,direction_key
+1,outdoor cat house,户外宠物屋,204731,27.00,EXCELLENT_CASE,待复核,猫/犬户外屋同形态合并，保温措辞不拆成独立方向；带电加热词另列，不计入此形态。,outdoor cat house | outdoor pet shelter
+2,scythe,手动长柄镰刀,89684,14.44,EXCELLENT_CASE,待复核,Manual Weeders来源的镰刀形态；不从月份推断季节性，后续确认刀刃防护、包装与平台限制。,scythe | scythe
+3,cable hider,墙面电线隐藏槽,83991,12.22,EXCELLENT_CASE,待复核,被动墙面理线槽形态；原词指标不改作手机配件或特定子款指标。,cable hider | surface cable raceway
+4,gift tags,礼品标签,61184,13.00,EXCELLENT_CASE,待复核,通用礼品标签；节日及私人定制词单独排除，原词没有确认私人定制或年份。,gift tags | gift tag
+5,cat tent,宠物帐篷,47838,13.00,EXCELLENT_CASE,待复核,具体宠物帐篷形态；不凭关键词宣称耐候、承重或材质已核验。,cat tent | pet tent
+6,large print word search books,大字版寻词游戏书,35006,16.00,EXCELLENT_CASE,待复核,大字印刷寻词书形态，未见节日/年份限定；后续需自主内容与出版版式复核。,large print word search books | large-print word-search book
+7,cord protectors from pets no chew,宠物防啃咬电线保护套,30358,13.95,EXCELLENT_CASE,待复核,Cable Sleeves来源的被动防护套；后续确认材料和安装，未确认任何化学防咬涂层。,cord protectors from pets no chew | pet anti-chew cable sleeve
+8,game night score book,游戏之夜记分册,8560,19.44,EXCELLENT_CASE,待复核,通用纸质记分册，原词未见儿童专用或年份/节日限定。,game night score book | game-night scorebook
+9,hydraulic hose protector,液压软管防护套,4511,19.57,EXCELLENT_CASE,待复核,Cable Sleeves来源的软管外部防护套；不把原关键词指标改为承压管件指标，后续确认材料耐磨性。,hydraulic hose protector | hydraulic hose protective sleeve
+10,fangs,假尖牙道具,292724,38.00,REVIEW,待复核,口腔接触配件，具体材料、固定方式及是否含胶黏剂未确认。,fangs | fang costume accessory
+11,heated cat house,加热宠物屋,123991,24.00,REVIEW,待复核,加热/带电宠物用品，供电、温控、耐候与运输资料未确认。,heated cat house | heated pet shelter
+12,heusom silent groom pro nail grinder,宠物电动磨甲器,110774,18.00,REVIEW,待复核,磨甲器供电、电池和运输资料未确认；保留品牌原词，不生成仿牌建议。,heusom silent groom pro nail grinder | pet nail grinder
+13,dog nail file,宠物磨甲锉,51748,15.00,REVIEW,待复核,原词未区分手工锉、磨甲板或带电磨甲器；不推断非电动结构。,dog nail file | dog nail file
+14,heated bleacher seat with backrest,加热座椅/坐垫,36049,18.00,REVIEW,待复核,保留座椅/坐垫混合形态；供电、电池、温控和具体结构未确认，不计数。,heated bleacher seat with backrest | heated seat product
+15,in wall cable management kit,墙内穿线套件,32603,14.29,REVIEW,待复核,墙内套件是否包含电源插座/电气件、安装结构与电气分类未确认。,in wall cable management kit | in-wall cable management kit
+16,toe grips for senior dogs,老年犬趾甲防滑套,26738,13.00,REVIEW,待复核,趾套结构、适用范围及是否含康复/治疗宣称未确认。,toe grips for senior dogs | senior dog toe grips
+17,small tablet,平板电脑,22561,18.48,REVIEW,待复核,电池与无线电子设备，规格、运输与FCC资料未确认。,small tablet | tablet computer
+18,lupas con luz de aumento profesional,带灯放大镜,14329,13.00,REVIEW,待复核,带灯放大镜的供电/电池及具体形态未确认。,lupas con luz de aumento profesional | illuminated magnifier
+19,cake pop roller,棒棒糖蛋糕成型滚压工具,13685,15.00,REVIEW,待复核,滚压结构与食品接触部件材质未确认，不推断硅胶/不锈钢。,cake pop roller | cake pop roller
+20,aerografo para pasteleria,糕点喷绘工具,9161,13.00,REVIEW,待复核,喷绘器是否含电动压缩机、电池或色料，以及食品接触用途未确认。,aerografo para pasteleria | pastry airbrush
+21,parking lot striping machine,停车场划线机,8922,18.00,REVIEW,待复核,机器是否电动、是否捆绑涂料/气雾罐及运输分类未确认。,parking lot striping machine | parking-lot line striper
+22,wheel barrel,园艺独轮车,6103,16.00,REVIEW,待复核,原词wheel barrel位于Gardening Tools来源，尚不能区分成人园艺车与儿童玩具，不改写为已确认成人款。,wheel barrel | wheelbarrow
+23,rog xbox ally x20 case,掌机保护收纳盒,5638,17.24,REVIEW,待复核,保留原词x20，型号及设备适配不明确；不擅自纠正型号。,rog xbox ally x20 case | handheld-game-console case
+24,balance beads,轮胎动平衡珠,3758,16.36,REVIEW,待复核,车辆适配、材料、安装方法和安全用途未确认。,balance beads | balance beads
+25,kitchen towels,厨房布艺套装,565637,0.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%,kitchen towels | kitchen linen set
+26,helium tank for balloons at home,氦气罐,210278,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,helium tank for balloons at home | helium tank
+27,whistle,体育口哨,203142,3.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%,whistle | sports whistle
+28,water balloons,水气球,81145,1.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,water balloons | water balloon
+29,silver polishing cloth,珠宝抛光布,56326,0.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%,silver polishing cloth | jewelry polishing cloth
+30,drain cleaner tool,排水口除毛工具,53955,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,drain cleaner tool | drain hair remover tool
+31,fiberglass repair kit,玻璃纤维修补套件,52125,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,fiberglass repair kit | fiberglass repair kit
+32,cabinet lock,柜锁,41380,1.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,cabinet lock | cabinet lock
+33,presta valve adaptor,法式气嘴转接头,40711,1.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,presta valve adaptor | presta valve adapter
+34,ball pump needle,球类充气针,33522,2.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%,ball pump needle | pump inflation needle
+35,ironing board hanger wall mount,熨衣板挂架,31659,6.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%,ironing board hanger wall mount | ironing-board holder
+36,seat covers for dining room chairs,椅套,31506,1.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,seat covers for dining room chairs | chair cover
+37,small storage box,小型收纳盒,29149,2.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%,small storage box | small storage box
+38,long needle nose pliers,长尖嘴钳,25932,1.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,long needle nose pliers | long needle-nose pliers
+39,necklace making kit,首饰制作材料包,24667,0.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%,necklace making kit | jewelry-making kit
+40,clothes folding board,衣物折叠板,24235,6.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%,clothes folding board | clothes folding board
+41,marking paint,划线标记涂料,22860,5.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%,marking paint | marking paint
+42,gutter screws,雨水槽螺钉,20479,6.45,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=6.45%，不严格大于12%,gutter screws | gutter screw
+43,dwr spray,防水喷剂,18295,3.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%,dwr spray | waterproofing spray
+44,sky dancer,充气广告气模,16497,0.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%,sky dancer | inflatable advertising tube man
+45,balloon tie tool,气球打结器,15929,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,balloon tie tool | balloon tying tool
+46,microwave kiln,玻璃熔融窑炉,15500,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,microwave kiln | glass fusing kiln
+47,silver polish for silverware,珠宝抛光剂/湿巾,14216,3.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%,silver polish for silverware | jewelry polishing chemical
+48,valance clips for blinds,百叶窗帘头固定夹,14158,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,valance clips for blinds | blind valance clip
+49,agility poles,敏捷训练杆,12003,3.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%,agility poles | agility training pole
+50,fishing rod repair kit,钓竿修补套件,11947,6.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%,fishing rod repair kit | fishing rod repair kit
+51,handrail bracket,扶手支架,10163,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,handrail bracket | handrail bracket
+52,puck lock,圆饼锁,7540,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,puck lock | puck lock
+53,4x4 post spike,立柱地钉,6887,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,4x4 post spike | post spike
+54,referee flags,裁判旗,6483,9.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=9.00%，不严格大于12%,referee flags | sports referee flag
+55,loto locks,上锁挂牌安全锁,6122,0.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%,loto locks | lockout padlock
+56,gate kit,门栏套件,5966,4.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,gate kit | gate kit
+57,property line markers,测量标记桩,4445,1.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,property line markers | survey stake
+58,mesh ball bag,网状球袋,4175,7.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=7.00%，不严格大于12%,mesh ball bag | mesh ball bag
+59,volleyball cart,排球球车,3344,5.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%,volleyball cart | volleyball cart
+60,tent seam sealer,帐篷接缝密封剂,3327,1.00,NOT_QUALIFIED,避雷,search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,tent seam sealer | tent seam sealer
+61,dots for spots,场地地面标记片,2061,1.00,NOT_QUALIFIED,避雷,monthly_search_volume=2061，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,dots for spots | floor marker
+62,trail markers,步道标记牌,1995,3.45,NOT_QUALIFIED,避雷,monthly_search_volume=1995，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.45%，不严格大于12%,trail markers | trail marker
+63,soccer bench,便携球队长凳,1927,8.24,NOT_QUALIFIED,避雷,monthly_search_volume=1927，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=8.24%，不严格大于12%,soccer bench | portable team bench
+64,glass cabochons,玻璃宝石片,1323,2.02,NOT_QUALIFIED,避雷,monthly_search_volume=1323，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.02%，不严格大于12%,glass cabochons | glass cabochon
+65,scorecard holder,记分卡夹,910,6.56,NOT_QUALIFIED,避雷,monthly_search_volume=910，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.56%，不严格大于12%,scorecard holder | scorecard holder
+66,tennis score keeper,网球计分器,900,2.00,NOT_QUALIFIED,避雷,monthly_search_volume=900，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%,tennis score keeper | tennis scorekeeper
+67,pickleball court marking kit,球场标线套件,789,2.00,NOT_QUALIFIED,避雷,monthly_search_volume=789，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%,pickleball court marking kit | court line tape and marker
+68,soccer poles,足球训练杆,543,3.00,NOT_QUALIFIED,避雷,monthly_search_volume=543，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%,soccer poles | soccer training pole
+69,portable pickleball court flooring,球场铺地片,527,6.74,NOT_QUALIFIED,避雷,monthly_search_volume=527，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.74%，不严格大于12%,portable pickleball court flooring | court floor tile
+70,jewelers bench,珠宝工作台,304,1.00,NOT_QUALIFIED,避雷,monthly_search_volume=304，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%,jewelers bench | jeweler workbench
+71,soccer corner flags,球场角旗,247,12.77,NOT_QUALIFIED,避雷,monthly_search_volume=247，不严格大于3000,soccer corner flags | sports corner flag
+72,dugout organizer baseball,棒球休息区收纳架,223,0.00,NOT_QUALIFIED,避雷,monthly_search_volume=223，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%,dugout organizer baseball | baseball dugout organizer
+73,soccer red and yellow cards,足球裁判红黄牌,219,16.00,NOT_QUALIFIED,避雷,monthly_search_volume=219，不严格大于3000,soccer red and yellow cards | soccer referee card
+74,line up cards softball,垒球阵容卡,159,4.00,NOT_QUALIFIED,避雷,monthly_search_volume=159，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%,line up cards softball | softball lineup card
+75,football scoreboard,体育记分牌,149,6.00,NOT_QUALIFIED,避雷,monthly_search_volume=149，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%,football scoreboard | sport scoreboard
+76,modeling wax,首饰雕刻蜡,125,6.00,NOT_QUALIFIED,避雷,monthly_search_volume=125，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%,modeling wax | jewelry carving wax
+77,letter and number stamps,字母数字金属印章,102,2.00,NOT_QUALIFIED,避雷,monthly_search_volume=102，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%,letter and number stamps | metal letter stamp
+78,football down marker,橄榄球档数标志牌,99,0.00,NOT_QUALIFIED,避雷,monthly_search_volume=99，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%,football down marker | football down marker
+79,glassline paint for glass fusing,玻璃熔融用颜料,97,1.12,NOT_QUALIFIED,避雷,monthly_search_volume=97，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.12%，不严格大于12%,glassline paint for glass fusing | glass fusing paint
+80,jewelry anvil,首饰制作小铁砧,92,3.30,NOT_QUALIFIED,避雷,monthly_search_volume=92，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.30%，不严格大于12%,jewelry anvil | jeweler anvil
+81,fused glass molds,玻璃熔融模具,22,3.00,NOT_QUALIFIED,避雷,monthly_search_volume=22，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%,fused glass molds | glass fusing mold
+82,texture mats for clay,黏土纹理垫,6,5.81,NOT_QUALIFIED,避雷,monthly_search_volume=6，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=5.81%，不严格大于12%,texture mats for clay | clay texture mat
+83,waterproof phone pouch,手机防水袋,180412,2.00,NOT_ELIGIBLE,避雷,手机/私人定制/明确节日、季节或年份限定排除；触发词：waterproof phone pouch,waterproof phone pouch | phone pouch
+84,laundry basket with wheels,带轮洗衣篮,159845,12.90,NOT_ELIGIBLE,避雷,通用收纳篮，无明确差异化证据。,laundry basket with wheels | rolling laundry basket
+85,drano max gel clog remover,化学管道疏通剂,127686,4.00,NOT_ELIGIBLE,避雷,明确液体/凝胶/溶解剂或杀根用途，成分、运输和分类资料未确认。,drano max gel clog remover | chemical drain cleaner
+86,sondur travel cushion,旅行坐垫,72920,16.00,NOT_ELIGIBLE,避雷,普通坐垫，未返回差异化结构证据。,sondur travel cushion | travel seat cushion
+87,bread scoring tool,面包割纹刀,34661,13.00,NOT_ELIGIBLE,避雷,常规烘焙割纹工具，未返回区别于标准款的结构/用途证据，按基础厨房工具饱和项排除。,bread scoring tool | bread scoring knife
+88,egg separator,蛋清蛋黄分离器,30109,26.00,NOT_ELIGIBLE,避雷,常规基础厨房小工具，未返回差异化结构或未满足用途证据。,egg separator | egg separator
+89,bat necklace,蝙蝠造型项链,29785,21.00,NOT_ELIGIBLE,避雷,常规主题首饰，未返回结构/设计差异证据；不因bat一词直接认定节日用品。,bat necklace | bat necklace
+90,yeti phone case,手机壳,28583,23.33,NOT_ELIGIBLE,避雷,手机/私人定制/明确节日、季节或年份限定排除；触发词：yeti phone case,yeti phone case | phone case
+91,basting brush for cooking,烘焙刷,21300,12.50,NOT_ELIGIBLE,避雷,基础厨房刷具，未返回差异化证据。,basting brush for cooking | basting brush
+92,fantasy football draft board,梦幻橄榄球选秀板,19485,27.00,NOT_ELIGIBLE,避雷,用于赛季选秀的专用板，主要购买目的绑定选秀季。,fantasy football draft board | fantasy-football draft board
+93,costume utility belt,角色服饰工具腰带,14124,15.00,NOT_ELIGIBLE,避雷,普通角色服装配饰，未返回材料、适配或构造差异证据，按基础服饰饱和项排除。,costume utility belt | costume utility belt
+94,router box hider,路由器隐藏盒,13822,12.50,NOT_ELIGIBLE,避雷,通用电子设备收纳盒，未返回结构或用途差异证据，命中普通收纳饱和项。,router box hider | router concealment box
+95,paracord tensioner,伞绳张紧扣,3635,14.00,NOT_ELIGIBLE,避雷,普通露营绳索张紧小配件，未返回结构或未满足用途差异证据，命中普通露营附件饱和项。,paracord tensioner | paracord tensioner

@@ -1,0 +1,266 @@
+{
+  "run_time": "2026-10-30T03:39:04+08:00",
+  "workbook": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "written": [
+    {
+      "candidate": 1,
+      "row": 1497,
+      "serial": 1491,
+      "status": "待复核"
+    },
+    {
+      "candidate": 2,
+      "row": 1498,
+      "serial": 1492,
+      "status": "待复核"
+    },
+    {
+      "candidate": 3,
+      "row": 1499,
+      "serial": 1493,
+      "status": "待复核"
+    },
+    {
+      "candidate": 4,
+      "row": 1500,
+      "serial": 1494,
+      "status": "待复核"
+    },
+    {
+      "candidate": 5,
+      "row": 1501,
+      "serial": 1495,
+      "status": "待复核"
+    },
+    {
+      "candidate": 6,
+      "row": 1502,
+      "serial": 1496,
+      "status": "待复核"
+    },
+    {
+      "candidate": 7,
+      "row": 1503,
+      "serial": 1497,
+      "status": "待复核"
+    },
+    {
+      "candidate": 8,
+      "row": 1504,
+      "serial": 1498,
+      "status": "待复核"
+    },
+    {
+      "candidate": 9,
+      "row": 1505,
+      "serial": 1499,
+      "status": "待复核"
+    },
+    {
+      "candidate": 10,
+      "row": 1506,
+      "serial": 1500,
+      "status": "待复核"
+    },
+    {
+      "candidate": 11,
+      "row": 1507,
+      "serial": 1501,
+      "status": "待复核"
+    },
+    {
+      "candidate": 12,
+      "row": 1508,
+      "serial": 1502,
+      "status": "待复核"
+    },
+    {
+      "candidate": 13,
+      "row": 1509,
+      "serial": 1503,
+      "status": "待复核"
+    },
+    {
+      "candidate": 14,
+      "row": 1510,
+      "serial": 1504,
+      "status": "待复核"
+    },
+    {
+      "candidate": 15,
+      "row": 1511,
+      "serial": 1505,
+      "status": "待复核"
+    },
+    {
+      "candidate": 16,
+      "row": 1512,
+      "serial": 1506,
+      "status": "待复核"
+    },
+    {
+      "candidate": 17,
+      "row": 1513,
+      "serial": 1507,
+      "status": "待复核"
+    },
+    {
+      "candidate": 18,
+      "row": 1514,
+      "serial": 1508,
+      "status": "待复核"
+    },
+    {
+      "candidate": 19,
+      "row": 1515,
+      "serial": 1509,
+      "status": "待复核"
+    },
+    {
+      "candidate": 20,
+      "row": 1516,
+      "serial": 1510,
+      "status": "待复核"
+    },
+    {
+      "candidate": 21,
+      "row": 1517,
+      "serial": 1511,
+      "status": "待复核"
+    },
+    {
+      "candidate": 22,
+      "row": 1518,
+      "serial": 1512,
+      "status": "待复核"
+    },
+    {
+      "candidate": 23,
+      "row": 1519,
+      "serial": 1513,
+      "status": "待复核"
+    },
+    {
+      "candidate": 24,
+      "row": 1520,
+      "serial": 1514,
+      "status": "待复核"
+    },
+    {
+      "candidate": 25,
+      "row": 1521,
+      "serial": 1515,
+      "status": "待复核"
+    },
+    {
+      "candidate": 26,
+      "row": 1522,
+      "serial": 1516,
+      "status": "待复核"
+    },
+    {
+      "candidate": 27,
+      "row": 1523,
+      "serial": 1517,
+      "status": "待复核"
+    },
+    {
+      "candidate": 28,
+      "row": 1524,
+      "serial": 1518,
+      "status": "避雷"
+    },
+    {
+      "candidate": 29,
+      "row": 1525,
+      "serial": 1519,
+      "status": "避雷"
+    },
+    {
+      "candidate": 30,
+      "row": 1526,
+      "serial": 1520,
+      "status": "避雷"
+    },
+    {
+      "candidate": 31,
+      "row": 1527,
+      "serial": 1521,
+      "status": "避雷"
+    },
+    {
+      "candidate": 32,
+      "row": 1528,
+      "serial": 1522,
+      "status": "避雷"
+    },
+    {
+      "candidate": 33,
+      "row": 1529,
+      "serial": 1523,
+      "status": "避雷"
+    },
+    {
+      "candidate": 34,
+      "row": 1530,
+      "serial": 1524,
+      "status": "避雷"
+    },
+    {
+      "candidate": 35,
+      "row": 1531,
+      "serial": 1525,
+      "status": "避雷"
+    },
+    {
+      "candidate": 36,
+      "row": 1532,
+      "serial": 1526,
+      "status": "避雷"
+    },
+    {
+      "candidate": 37,
+      "row": 1533,
+      "serial": 1527,
+      "status": "避雷"
+    },
+    {
+      "candidate": 38,
+      "row": 1534,
+      "serial": 1528,
+      "status": "避雷"
+    },
+    {
+      "candidate": 39,
+      "row": 1535,
+      "serial": 1529,
+      "status": "避雷"
+    },
+    {
+      "candidate": 40,
+      "row": 1536,
+      "serial": 1530,
+      "status": "避雷"
+    }
+  ],
+  "skipped_existing": [],
+  "counts": {
+    "new_rows": 40,
+    "updated": 0,
+    "skipped_existing": 0,
+    "non_importable": 0,
+    "numeric_pass": 39,
+    "eligible_after_dedupe_exclusion": 8,
+    "pending_verification": 19,
+    "failed_or_excluded": 13,
+    "target": 40,
+    "remaining_to_target": 32
+  },
+  "verification": {
+    "direction_sheet_xml_rows": 1536,
+    "direction_data_rows": 1530,
+    "unique_direction_keys": 1530,
+    "product_sheet_xml_rows": 313,
+    "sha256": "f7f961ac0d38aaa08ca15c1092823e52807f1f8c6bcffc15e4ca0d807ec7882d"
+  }
+}

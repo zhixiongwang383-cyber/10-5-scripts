@@ -1,0 +1,40 @@
+{
+  "run_started_at": "2026-10-29T10:08:41.952Z",
+  "completed_at": "2026-10-29T14:46:22.713443+00:00",
+  "thresholds": {
+    "monthly_search_volume": ">3000",
+    "new_product_count_share": ">12%"
+  },
+  "records_observed": 3610,
+  "selected_records": 38,
+  "qualified_count": 16,
+  "pending_count": 7,
+  "failed_or_excluded_count": 8,
+  "target_40_remaining": 24,
+  "target_20_remaining": 4,
+  "database_new_candidates": 33,
+  "history_or_duplicate_skips": 5,
+  "paused_fields": "not_run",
+  "database_path": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "database_written": true,
+  "imported_new_rows": 31,
+  "import_skipped": 7,
+  "import_invalid": 0,
+  "written_serial_range": "1460–1490",
+  "written_worksheet": "共享查重数据库",
+  "product_sheet_unchanged": true,
+  "database_sha256_after": "6fc0d1dcf2a54f6924b6afded43596fa4ff4bba311eea0a2f0cded71b6331539",
+  "actual_completed_at": "2026-10-29T14:59:38.281355+00:00",
+  "source_observation_files": [
+    "queried-keywords-and-reasons.json",
+    "queried-keywords-and-reasons.csv"
+  ],
+  "candidate_files": [
+    "final-records.json",
+    "directions-and-reasons.csv"
+  ],
+  "import_preview": "preview.json",
+  "import_result": "result.json",
+  "qualified_observations_before_final_dedupe": 18,
+  "qualified_dedupe_skips": 2
+}

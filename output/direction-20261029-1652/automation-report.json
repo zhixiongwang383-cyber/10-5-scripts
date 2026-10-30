@@ -1,0 +1,584 @@
+{
+  "run_time": "2026-10-29T17:28:23.177879+08:00",
+  "rules_version": "5.0",
+  "marketplace": "US",
+  "seed": 746828740,
+  "target": 40,
+  "found": 3,
+  "pending_verification": 3,
+  "failed_numeric": 118,
+  "excluded": 25,
+  "failed_or_excluded": 143,
+  "remaining": 37,
+  "new_direction_records": 149,
+  "historical_or_synonym_keywords_skipped": 1143,
+  "non_importable_keywords": 307,
+  "unique_queried_keywords": 2148,
+  "normalized_observations": 2519,
+  "sampled_nodes_completed": 93,
+  "calls": {
+    "tree": 22,
+    "keywords": 280,
+    "empty": 143
+  },
+  "paused_rules": "not_run",
+  "scope": "本轮选定的93个返回节点及第1–3页已完成；不是全站穷尽，也不是全市场均匀随机样本",
+  "database": "E:/10.5-脚本/shared-direction-database-us-working.xlsx",
+  "counts_unit": "达标/待验证/失败/排除按合并后的新方向；历史跳过及不可导入按唯一关键词，互不相加",
+  "passed": [
+    {
+      "keyword": "family passport holder",
+      "monthly_search_volume": "16683",
+      "search_result_top3_pages_new_product_3m_count_share": "17.00",
+      "node_id": "673133011",
+      "page": 2,
+      "path": "15743971 > Passport Wallets",
+      "category": "Passport Wallets",
+      "query_time": "2026-10-29T09:13:23.028Z",
+      "request_started_at": "2026-10-29T09:11:02.447Z",
+      "source_time_basis": "实际请求起始/结果接收时间",
+      "history_exact": false,
+      "history_variant": false,
+      "source_locations": [
+        {
+          "node_id": "2477398011",
+          "page": 2,
+          "path": "15743971 > Passport Covers",
+          "query_time": "2026-10-29T09:01:10.566Z",
+          "monthly_search_volume": "16683",
+          "search_result_top3_pages_new_product_3m_count_share": "17.00"
+        },
+        {
+          "node_id": "673133011",
+          "page": 2,
+          "path": "15743971 > Passport Wallets",
+          "query_time": "2026-10-29T09:13:23.028Z",
+          "monthly_search_volume": "16683",
+          "search_result_top3_pages_new_product_3m_count_share": "17.00"
+        }
+      ],
+      "metric_conflict": false,
+      "form": "family passport organizer",
+      "chinese": "家庭多护照收纳夹",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "relevance": "not_run",
+        "competition": "not_run",
+        "recent_growth": "not_run",
+        "annual_growth": "not_run",
+        "growth_persistence": "not_run"
+      },
+      "admission_status": "EXCELLENT_CASE",
+      "reason": "两项严格硬门槛均通过；规则筛选达标，待复核；指标仅属于原关键词family passport holder，未移用为合并别名或子形态的指标",
+      "disposition": "EXCELLENT_CASE",
+      "direction_key": "family passport holder | family passport organizer",
+      "aliases": [
+        "family passport holder",
+        "family passport holder for 4",
+        "passport holder for travel family"
+      ],
+      "rules_version": "5.0",
+      "eligible_for_count": true,
+      "source": "direction-selection V5.0 / Sorftime US category_keywords",
+      "source_skill": "direction-selection V5.0",
+      "database_status": "待复核",
+      "page_range": "1–3（类目关键词发现分页；原指标自身为同一关键词搜索结果前三页统计）",
+      "candidate_id": 1,
+      "alias_evidence": [
+        {
+          "keyword": "passport holder for travel family",
+          "monthly_search_volume": "27085",
+          "search_result_top3_pages_new_product_3m_count_share": "7.00",
+          "node_id": "673133011",
+          "page": 1,
+          "query_time": "2026-10-29T09:13:19.389Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "search_result_top3_pages_new_product_3m_count_share=7.00，未严格大于15%"
+        },
+        {
+          "keyword": "family passport holder",
+          "monthly_search_volume": "16683",
+          "search_result_top3_pages_new_product_3m_count_share": "17.00",
+          "node_id": "673133011",
+          "page": 2,
+          "query_time": "2026-10-29T09:13:23.028Z",
+          "admission_status": "EXCELLENT_CASE",
+          "reason": "两项严格硬门槛均通过；规则筛选达标，待复核"
+        },
+        {
+          "keyword": "family passport holder for 4",
+          "monthly_search_volume": "8412",
+          "search_result_top3_pages_new_product_3m_count_share": "16.00",
+          "node_id": "673133011",
+          "page": 3,
+          "query_time": "2026-10-29T09:13:28.004Z",
+          "admission_status": "EXCELLENT_CASE",
+          "reason": "两项严格硬门槛均通过；规则筛选达标，待复核"
+        }
+      ]
+    },
+    {
+      "keyword": "lab diamond",
+      "monthly_search_volume": "1577",
+      "search_result_top3_pages_new_product_3m_count_share": "18.00",
+      "node_id": "8975615011",
+      "page": 2,
+      "path": "9616098011 > Loose Gemstones",
+      "category": "Loose Gemstones",
+      "query_time": "2026-10-29T09:04:54.631Z",
+      "request_started_at": "2026-10-29T09:02:47.143Z",
+      "source_time_basis": "实际请求起始/结果接收时间",
+      "history_exact": false,
+      "history_variant": false,
+      "source_locations": [
+        {
+          "node_id": "8975615011",
+          "page": 2,
+          "path": "9616098011 > Loose Gemstones",
+          "query_time": "2026-10-29T09:04:54.631Z",
+          "monthly_search_volume": "1577",
+          "search_result_top3_pages_new_product_3m_count_share": "18.00"
+        }
+      ],
+      "metric_conflict": false,
+      "form": "lab grown loose diamond",
+      "chinese": "人工培育裸钻",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "relevance": "not_run",
+        "competition": "not_run",
+        "recent_growth": "not_run",
+        "annual_growth": "not_run",
+        "growth_persistence": "not_run"
+      },
+      "admission_status": "EXCELLENT_CASE",
+      "reason": "两项严格硬门槛均通过；规则筛选达标，待复核；指标仅属于原关键词lab diamond，未移用为合并别名或子形态的指标",
+      "disposition": "EXCELLENT_CASE",
+      "direction_key": "lab diamond | lab grown loose diamond",
+      "aliases": [
+        "cvd lab grown diamonds",
+        "lab diamond",
+        "lab diamonds",
+        "lab grown diamond",
+        "lab grown diamonds",
+        "lab grown diamonds clearance"
+      ],
+      "rules_version": "5.0",
+      "eligible_for_count": true,
+      "source": "direction-selection V5.0 / Sorftime US category_keywords",
+      "source_skill": "direction-selection V5.0",
+      "database_status": "待复核",
+      "page_range": "1–3（类目关键词发现分页；原指标自身为同一关键词搜索结果前三页统计）",
+      "candidate_id": 2,
+      "alias_evidence": [
+        {
+          "keyword": "lab grown diamond",
+          "monthly_search_volume": "12153",
+          "search_result_top3_pages_new_product_3m_count_share": "5.00",
+          "node_id": "8975615011",
+          "page": 1,
+          "query_time": "2026-10-29T09:04:50.772Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "search_result_top3_pages_new_product_3m_count_share=5.00，未严格大于15%"
+        },
+        {
+          "keyword": "lab diamond",
+          "monthly_search_volume": "1577",
+          "search_result_top3_pages_new_product_3m_count_share": "18.00",
+          "node_id": "8975615011",
+          "page": 2,
+          "query_time": "2026-10-29T09:04:54.631Z",
+          "admission_status": "EXCELLENT_CASE",
+          "reason": "两项严格硬门槛均通过；规则筛选达标，待复核"
+        },
+        {
+          "keyword": "lab grown diamonds",
+          "monthly_search_volume": "456",
+          "search_result_top3_pages_new_product_3m_count_share": "16.67",
+          "node_id": "8975615011",
+          "page": 2,
+          "query_time": "2026-10-29T09:04:54.631Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "monthly_search_volume=456，未严格大于1000"
+        },
+        {
+          "keyword": "lab grown diamonds clearance",
+          "monthly_search_volume": "327",
+          "search_result_top3_pages_new_product_3m_count_share": "22.00",
+          "node_id": "8975615011",
+          "page": 2,
+          "query_time": "2026-10-29T09:04:54.631Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "monthly_search_volume=327，未严格大于1000"
+        },
+        {
+          "keyword": "lab diamonds",
+          "monthly_search_volume": "89",
+          "search_result_top3_pages_new_product_3m_count_share": "18.00",
+          "node_id": "8975615011",
+          "page": 3,
+          "query_time": "2026-10-29T09:04:59.073Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "monthly_search_volume=89，未严格大于1000"
+        },
+        {
+          "keyword": "cvd lab grown diamonds",
+          "monthly_search_volume": "66",
+          "search_result_top3_pages_new_product_3m_count_share": "7.46",
+          "node_id": "8975615011",
+          "page": 3,
+          "query_time": "2026-10-29T09:04:59.073Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "monthly_search_volume=66，未严格大于1000；search_result_top3_pages_new_product_3m_count_share=7.46，未严格大于15%"
+        }
+      ]
+    },
+    {
+      "keyword": "national park pass sleeve",
+      "monthly_search_volume": "1027",
+      "search_result_top3_pages_new_product_3m_count_share": "33.82",
+      "node_id": "2477398011",
+      "page": 3,
+      "path": "15743971 > Passport Covers",
+      "category": "Passport Covers",
+      "query_time": "2026-10-29T09:01:14.994Z",
+      "request_started_at": "2026-10-29T08:59:10.337Z",
+      "source_time_basis": "实际请求起始/结果接收时间",
+      "history_exact": false,
+      "history_variant": false,
+      "source_locations": [
+        {
+          "node_id": "2477398011",
+          "page": 3,
+          "path": "15743971 > Passport Covers",
+          "query_time": "2026-10-29T09:01:14.994Z",
+          "monthly_search_volume": "1027",
+          "search_result_top3_pages_new_product_3m_count_share": "33.82"
+        }
+      ],
+      "metric_conflict": false,
+      "form": "national park pass protective sleeve",
+      "chinese": "国家公园通行证保护套",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "relevance": "not_run",
+        "competition": "not_run",
+        "recent_growth": "not_run",
+        "annual_growth": "not_run",
+        "growth_persistence": "not_run"
+      },
+      "admission_status": "EXCELLENT_CASE",
+      "reason": "两项严格硬门槛均通过；规则筛选达标，待复核；指标仅属于原关键词national park pass sleeve，未移用为合并别名或子形态的指标",
+      "disposition": "EXCELLENT_CASE",
+      "direction_key": "national park pass sleeve | national park pass protective sleeve",
+      "aliases": [
+        "national park pass sleeve"
+      ],
+      "rules_version": "5.0",
+      "eligible_for_count": true,
+      "source": "direction-selection V5.0 / Sorftime US category_keywords",
+      "source_skill": "direction-selection V5.0",
+      "database_status": "待复核",
+      "page_range": "1–3（类目关键词发现分页；原指标自身为同一关键词搜索结果前三页统计）",
+      "candidate_id": 3,
+      "alias_evidence": [
+        {
+          "keyword": "national park pass sleeve",
+          "monthly_search_volume": "1027",
+          "search_result_top3_pages_new_product_3m_count_share": "33.82",
+          "node_id": "2477398011",
+          "page": 3,
+          "query_time": "2026-10-29T09:01:14.994Z",
+          "admission_status": "EXCELLENT_CASE",
+          "reason": "两项严格硬门槛均通过；规则筛选达标，待复核"
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "keyword": "2packbag with vacuum",
+      "monthly_search_volume": "46654",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "node_id": "15744041",
+      "page": 2,
+      "path": "15743971 > Travel Packing Organizers",
+      "category": "Travel Packing Organizers",
+      "query_time": "2026-10-29T09:05:28.960Z",
+      "request_started_at": "2026-10-29T09:02:47.143Z",
+      "source_time_basis": "实际请求起始/结果接收时间",
+      "history_exact": false,
+      "history_variant": false,
+      "source_locations": [
+        {
+          "node_id": "15744041",
+          "page": 2,
+          "path": "15743971 > Travel Packing Organizers",
+          "query_time": "2026-10-29T09:05:28.960Z",
+          "monthly_search_volume": "46654",
+          "search_result_top3_pages_new_product_3m_count_share": "16.00"
+        }
+      ],
+      "metric_conflict": false,
+      "form": "vacuum travel bag unclear configuration",
+      "chinese": "真空旅行收纳袋（结构未核实）",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "relevance": "not_run",
+        "competition": "not_run",
+        "recent_growth": "not_run",
+        "annual_growth": "not_run",
+        "growth_persistence": "not_run"
+      },
+      "admission_status": "REVIEW",
+      "reason": "原词含2packbag及vacuum，无法确认手动真空袋、配泵套装或具体结构，不推断电池属性；指标仅属于原关键词2packbag with vacuum，未移用为合并别名或子形态的指标",
+      "disposition": "REVIEW",
+      "direction_key": "2packbag with vacuum | vacuum travel bag unclear configuration",
+      "aliases": [
+        "2packbag with vacuum"
+      ],
+      "rules_version": "5.0",
+      "eligible_for_count": false,
+      "source": "direction-selection V5.0 / Sorftime US category_keywords",
+      "source_skill": "direction-selection V5.0",
+      "database_status": "待复核",
+      "page_range": "1–3（类目关键词发现分页；原指标自身为同一关键词搜索结果前三页统计）",
+      "candidate_id": 4,
+      "alias_evidence": [
+        {
+          "keyword": "2packbag with vacuum",
+          "monthly_search_volume": "46654",
+          "search_result_top3_pages_new_product_3m_count_share": "16.00",
+          "node_id": "15744041",
+          "page": 2,
+          "query_time": "2026-10-29T09:05:28.960Z",
+          "admission_status": "REVIEW",
+          "reason": "原词含2packbag及vacuum，无法确认手动真空袋、配泵套装或具体结构，不推断电池属性"
+        }
+      ]
+    },
+    {
+      "keyword": "body dryer for bathroom",
+      "monthly_search_volume": "38853",
+      "search_result_top3_pages_new_product_3m_count_share": "28.00",
+      "node_id": "344739011",
+      "page": 1,
+      "path": "1063238 > Hand Dryers",
+      "category": "Hand Dryers",
+      "query_time": "2026-10-29T09:14:11.486Z",
+      "request_started_at": "2026-10-29T09:11:02.447Z",
+      "source_time_basis": "实际请求起始/结果接收时间",
+      "history_exact": false,
+      "history_variant": false,
+      "source_locations": [
+        {
+          "node_id": "16351481",
+          "page": 1,
+          "path": "1063238 > Towel Warmers",
+          "query_time": "2026-10-29T08:59:14.194Z",
+          "monthly_search_volume": "38853",
+          "search_result_top3_pages_new_product_3m_count_share": "28.00"
+        },
+        {
+          "node_id": "344739011",
+          "page": 1,
+          "path": "1063238 > Hand Dryers",
+          "query_time": "2026-10-29T09:14:11.486Z",
+          "monthly_search_volume": "38853",
+          "search_result_top3_pages_new_product_3m_count_share": "28.00"
+        }
+      ],
+      "metric_conflict": false,
+      "form": "bathroom body dryer",
+      "chinese": "浴室身体烘干机",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "relevance": "not_run",
+        "competition": "not_run",
+        "recent_growth": "not_run",
+        "annual_growth": "not_run",
+        "growth_persistence": "not_run"
+      },
+      "admission_status": "REVIEW",
+      "reason": "浴室用带电烘干设备，具体电气结构、防水等级和适用合规资料未返回；指标仅属于原关键词body dryer for bathroom，未移用为合并别名或子形态的指标",
+      "disposition": "REVIEW",
+      "direction_key": "body dryer for bathroom | bathroom body dryer",
+      "aliases": [
+        "body and foot dryer",
+        "body dryer for bathroom"
+      ],
+      "rules_version": "5.0",
+      "eligible_for_count": false,
+      "source": "direction-selection V5.0 / Sorftime US category_keywords",
+      "source_skill": "direction-selection V5.0",
+      "database_status": "待复核",
+      "page_range": "1–3（类目关键词发现分页；原指标自身为同一关键词搜索结果前三页统计）",
+      "candidate_id": 5,
+      "alias_evidence": [
+        {
+          "keyword": "body dryer for bathroom",
+          "monthly_search_volume": "38853",
+          "search_result_top3_pages_new_product_3m_count_share": "28.00",
+          "node_id": "344739011",
+          "page": 1,
+          "query_time": "2026-10-29T09:14:11.486Z",
+          "admission_status": "REVIEW",
+          "reason": "浴室用带电烘干设备，具体电气结构、防水等级和适用合规资料未返回"
+        },
+        {
+          "keyword": "body and foot dryer",
+          "monthly_search_volume": "139",
+          "search_result_top3_pages_new_product_3m_count_share": "40.82",
+          "node_id": "3743411",
+          "page": 3,
+          "query_time": "2026-10-29T09:13:55.591Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "monthly_search_volume=139，未严格大于1000"
+        }
+      ]
+    },
+    {
+      "keyword": "bathroom wall heater",
+      "monthly_search_volume": "3335",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "node_id": "16351481",
+      "page": 2,
+      "path": "1063238 > Towel Warmers",
+      "category": "Towel Warmers",
+      "query_time": "2026-10-29T08:59:18.123Z",
+      "request_started_at": "2026-10-29T08:59:10.337Z",
+      "source_time_basis": "实际请求起始/结果接收时间",
+      "history_exact": false,
+      "history_variant": false,
+      "source_locations": [
+        {
+          "node_id": "16351481",
+          "page": 2,
+          "path": "1063238 > Towel Warmers",
+          "query_time": "2026-10-29T08:59:18.123Z",
+          "monthly_search_volume": "3335",
+          "search_result_top3_pages_new_product_3m_count_share": "16.00"
+        }
+      ],
+      "metric_conflict": false,
+      "form": "bathroom wall heater",
+      "chinese": "浴室壁挂加热器",
+      "gate_results": {
+        "monthly_search_volume": "pass",
+        "new_product_count_share": "pass",
+        "new_product_sales_share": "not_run",
+        "p1_price": "not_run",
+        "relevance": "not_run",
+        "competition": "not_run",
+        "recent_growth": "not_run",
+        "annual_growth": "not_run",
+        "growth_persistence": "not_run"
+      },
+      "admission_status": "REVIEW",
+      "reason": "浴室加热设备，安装方式、电气防水及适用合规资料未返回；指标仅属于原关键词bathroom wall heater，未移用为合并别名或子形态的指标",
+      "disposition": "REVIEW",
+      "direction_key": "bathroom wall heater | bathroom wall heater",
+      "aliases": [
+        "bathroom heater plug in",
+        "bathroom wall heater",
+        "wall mounted bathroom heater"
+      ],
+      "rules_version": "5.0",
+      "eligible_for_count": false,
+      "source": "direction-selection V5.0 / Sorftime US category_keywords",
+      "source_skill": "direction-selection V5.0",
+      "database_status": "待复核",
+      "page_range": "1–3（类目关键词发现分页；原指标自身为同一关键词搜索结果前三页统计）",
+      "candidate_id": 6,
+      "alias_evidence": [
+        {
+          "keyword": "bathroom wall heater",
+          "monthly_search_volume": "3335",
+          "search_result_top3_pages_new_product_3m_count_share": "16.00",
+          "node_id": "16351481",
+          "page": 2,
+          "query_time": "2026-10-29T08:59:18.123Z",
+          "admission_status": "REVIEW",
+          "reason": "浴室加热设备，安装方式、电气防水及适用合规资料未返回"
+        },
+        {
+          "keyword": "bathroom heater plug in",
+          "monthly_search_volume": "2682",
+          "search_result_top3_pages_new_product_3m_count_share": "6.00",
+          "node_id": "16351481",
+          "page": 2,
+          "query_time": "2026-10-29T08:59:18.123Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "search_result_top3_pages_new_product_3m_count_share=6.00，未严格大于15%"
+        },
+        {
+          "keyword": "wall mounted bathroom heater",
+          "monthly_search_volume": "254",
+          "search_result_top3_pages_new_product_3m_count_share": "20.00",
+          "node_id": "16351481",
+          "page": 3,
+          "query_time": "2026-10-29T08:59:22.212Z",
+          "admission_status": "NOT_QUALIFIED",
+          "reason": "monthly_search_volume=254，未严格大于1000"
+        }
+      ]
+    }
+  ],
+  "files": {
+    "directions": "E:\\10.5-脚本\\output\\direction-20261029-1652\\directions-and-reasons.csv",
+    "all_queried_keywords_and_reasons": "E:\\10.5-脚本\\output\\direction-20261029-1652\\queried-keywords-and-reasons.csv"
+  },
+  "completed_at": "2026-10-29T17:30:17.852638+08:00",
+  "status": "sampled_scope_complete_below_target",
+  "imported": 149,
+  "updated": 0,
+  "import_skipped": 0,
+  "written_rows": [
+    1317,
+    1465
+  ],
+  "fixed_serials": [
+    1311,
+    1459
+  ],
+  "database_records_after": 1459,
+  "database_sha256_after": "c0bdb8bef89fdbac1de65a9555d7f87e646c7d6f8bb5921cc6f4f2a02cb008d7",
+  "backup": "output\\direction-20261029-1652\\database-before-import.xlsx",
+  "validation": {
+    "unchanged_package_parts": 12,
+    "old_xml_rows_unchanged": 1316,
+    "old_serials_unchanged": true,
+    "all_keys_unique": true,
+    "typed_dates_verified": true,
+    "product_and_supply_sheets_unchanged": true
+  },
+  "visual_verification": [
+    "A1317:K1318",
+    "A1464:K1465",
+    "A1327:K1328"
+  ],
+  "scope_stop_reason": "本轮选定的93个节点及关键词第1–3页范围已完成；实际达标不足40，不代表全站已无更多方向",
+  "non_importable_reason": "307个品牌、宽泛意图或具体形态无法可靠确认的词未编造方向键，保留于逐词审计",
+  "source_notes": [
+    "原始category_keywords响应可能包含暂停字段，本轮仅提取两项所需原指标；未额外调用或计算暂停规则",
+    "按产品形态合并近义词，每条指标只属于保留的真实原关键词；不同别名搜索量未相加",
+    "关键词发现page=1–3与原字段描述的搜索结果前三页是不同分页概念，均保留原来源",
+    "最早一份试查结果未单记请求起始时刻，仅留标准观察；最终导入代表记录均有实际请求起始和接收时间"
+  ],
+  "next_run": "重读当前1459条方向及本轮2148个研究词，跳过历史、别名与排除项；从其他未探索Sorftime US分支重新抽样"
+}

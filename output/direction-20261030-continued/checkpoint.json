@@ -1,0 +1,2421 @@
+{
+  "continuation_start": "2026-10-30T01:04:22.092Z",
+  "seed": 2320899660,
+  "target": 20,
+  "planned_nodes": [
+    {
+      "category_name": "Jewelry Hammers",
+      "node_id": "8090798011",
+      "path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Hammers"
+    },
+    {
+      "category_name": "Jewelry Making Findings",
+      "node_id": "12896161",
+      "path": "Beading Jewelry / Jewelry Making Findings"
+    },
+    {
+      "category_name": "Drain Augers",
+      "node_id": "3226846011",
+      "path": "Pumps Plumbing / Drain Cleaning Equipment / Drain Augers"
+    },
+    {
+      "category_name": "Pipe Fittings & Pipes",
+      "node_id": "680333011",
+      "path": "Pumps Plumbing / Pipe Fittings & Pipes"
+    },
+    {
+      "category_name": "Jewelry Making Charms",
+      "node_id": "262595011",
+      "path": "Beading Jewelry / Jewelry Making Charms"
+    },
+    {
+      "category_name": "Hardware Bumpers",
+      "node_id": "16412281",
+      "path": "Industrial Hardware / Hardware Bumpers"
+    },
+    {
+      "category_name": "Team Practice Vests",
+      "node_id": "23621709011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Team Practice Vests"
+    },
+    {
+      "category_name": "Jewelry Pliers",
+      "node_id": "8090800011",
+      "path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Pliers"
+    },
+    {
+      "category_name": "Flexible Support Arms",
+      "node_id": "16412431",
+      "path": "Industrial Hardware / Flexible Support Arms"
+    },
+    {
+      "category_name": "Jewelry Casting Supplies",
+      "node_id": "8090808011",
+      "path": "Beading Jewelry / Jewelry Casting Supplies"
+    },
+    {
+      "category_name": "Tennis Court Equipment",
+      "node_id": "5682943011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Tennis Court Equipment"
+    },
+    {
+      "category_name": "Chair Pads",
+      "node_id": "3735851",
+      "path": "Kitchen Table Linens / Chair Pads"
+    },
+    {
+      "category_name": "Hardware Brackets",
+      "node_id": "16412271",
+      "path": "Industrial Hardware / Hardware Brackets"
+    },
+    {
+      "category_name": "Ironing Board Covers",
+      "node_id": "3737871",
+      "path": "Ironing / Ironing Board Covers"
+    },
+    {
+      "category_name": "Hinges",
+      "node_id": "16412531",
+      "path": "Industrial Hardware / Hinges"
+    },
+    {
+      "category_name": "Jewelry Sizers & Mandrels",
+      "node_id": "8090804011",
+      "path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Sizers & Mandrels"
+    },
+    {
+      "category_name": "Fusible Glass Supplies",
+      "node_id": "8090782011",
+      "path": "Beading Jewelry / Fusible Glass Supplies"
+    },
+    {
+      "category_name": "Coach & Referee Marker Boards",
+      "node_id": "3394851",
+      "path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Marker Boards"
+    },
+    {
+      "category_name": "Hardware Chains",
+      "node_id": "16412351",
+      "path": "Industrial Hardware / Hardware Chains"
+    },
+    {
+      "category_name": "Jewelry Making Wax Molding Materials",
+      "node_id": "12896201",
+      "path": "Beading Jewelry / Jewelry Making Wax Molding Materials"
+    },
+    {
+      "category_name": "Latches",
+      "node_id": "16412911",
+      "path": "Industrial Hardware / Latches"
+    },
+    {
+      "category_name": "Inflation Devices & Accessories",
+      "node_id": "2341089011",
+      "path": "Sports Recreation Accessories / Inflation Devices & Accessories"
+    },
+    {
+      "category_name": "Hardware Hasps",
+      "node_id": "511384",
+      "path": "Industrial Hardware / Hardware Hasps"
+    },
+    {
+      "category_name": "Hockey Rink & Field Equipment",
+      "node_id": "12118752011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Hockey Rink & Field Equipment"
+    },
+    {
+      "category_name": "Soccer Field Equipment",
+      "node_id": "5680897011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Soccer Field Equipment"
+    },
+    {
+      "category_name": "Jewelry Patterns",
+      "node_id": "8090806011",
+      "path": "Beading Jewelry / Jewelry Patterns"
+    },
+    {
+      "category_name": "Water Bottle Accessories",
+      "node_id": "2403094011",
+      "path": "Sports Recreation Accessories / Water Bottle Accessories"
+    },
+    {
+      "category_name": "Shims & Shim Stock Raw Materials",
+      "node_id": "16413251",
+      "path": "Industrial Hardware / Shims & Shim Stock Raw Materials"
+    },
+    {
+      "category_name": "Coach & Referee Whistles",
+      "node_id": "3394971",
+      "path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Whistles"
+    },
+    {
+      "category_name": "Stadium Seats & Cushions",
+      "node_id": "3395081",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Stadium Seats & Cushions"
+    },
+    {
+      "category_name": "Jewelry Loupes",
+      "node_id": "8090802011",
+      "path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Loupes"
+    },
+    {
+      "category_name": "Volleyball Court Equipment",
+      "node_id": "5710951011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Volleyball Court Equipment"
+    },
+    {
+      "category_name": "Kitchen Linen Sets",
+      "node_id": "3741961",
+      "path": "Kitchen Table Linens / Kitchen Linen Sets"
+    },
+    {
+      "category_name": "Playing Field Corner Flags",
+      "node_id": "3394991",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Corner Flags"
+    },
+    {
+      "category_name": "Baseball & Softball Field Equipment",
+      "node_id": "3395811",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Baseball & Softball Field Equipment"
+    },
+    {
+      "category_name": "Toilet & Urinal Parts",
+      "node_id": "680991011",
+      "path": "Pumps Plumbing / Toilet & Urinal Parts"
+    },
+    {
+      "category_name": "Water Storage Tanks",
+      "node_id": "215776654011",
+      "path": "Pumps Plumbing / Water Storage Tanks"
+    },
+    {
+      "category_name": "Purse Making Supplies",
+      "node_id": "3097796011",
+      "path": "Beading Jewelry / Purse Making Supplies"
+    },
+    {
+      "category_name": "Lock Bolts",
+      "node_id": "16409851",
+      "path": "Industrial Hardware / Lock Bolts"
+    },
+    {
+      "category_name": "Playing Field Bleachers",
+      "node_id": "3394811",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Bleachers"
+    },
+    {
+      "category_name": "Laundry Baskets",
+      "node_id": "3744381",
+      "path": "Ironing / Clothes Ironing Accessories / Laundry Baskets"
+    },
+    {
+      "category_name": "Awards",
+      "node_id": "2358926011",
+      "path": "Sports Recreation Accessories / Awards"
+    },
+    {
+      "category_name": "Industrial Casters",
+      "node_id": "16412291",
+      "path": "Industrial Hardware / Industrial Casters"
+    },
+    {
+      "category_name": "Gymnastics Equipment",
+      "node_id": "3412011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gymnastics Equipment"
+    },
+    {
+      "category_name": "Beading Cords & Threads",
+      "node_id": "262593011",
+      "path": "Beading Jewelry / Beading Supplies / Beading Cords & Threads"
+    },
+    {
+      "category_name": "Kitchen & Table Linen Accessories",
+      "node_id": "3741971",
+      "path": "Kitchen Table Linens / Kitchen & Table Linen Accessories"
+    },
+    {
+      "category_name": "Grommets",
+      "node_id": "16409771",
+      "path": "Industrial Hardware / Grommets"
+    },
+    {
+      "category_name": "Household Rough Plumbing Valves",
+      "node_id": "3227016011",
+      "path": "Pumps Plumbing / Household Rough Plumbing Valves"
+    },
+    {
+      "category_name": "Jewelry Metal Stamping Tools",
+      "node_id": "8090814011",
+      "path": "Beading Jewelry / Jewelry Metal Stamping Tools"
+    },
+    {
+      "category_name": "Hardware Catches",
+      "node_id": "16412341",
+      "path": "Industrial Hardware / Hardware Catches"
+    },
+    {
+      "category_name": "Outdoor Gear Repair Equipment",
+      "node_id": "10208184011",
+      "path": "Sports Recreation Accessories / Outdoor Gear Repair Equipment"
+    },
+    {
+      "category_name": "Lacrosse Field Equipment",
+      "node_id": "5680909011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Lacrosse Field Equipment"
+    },
+    {
+      "category_name": "Garbage Disposals & Parts",
+      "node_id": "680343011",
+      "path": "Pumps Plumbing / Garbage Disposals & Parts"
+    },
+    {
+      "category_name": "Football Field Equipment",
+      "node_id": "5680879011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Football Field Equipment"
+    },
+    {
+      "category_name": "Playing Field Cones & Pylons",
+      "node_id": "3394981",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Cones & Pylons"
+    },
+    {
+      "category_name": "Industrial Hooks",
+      "node_id": "16412711",
+      "path": "Industrial Hardware / Industrial Hooks"
+    },
+    {
+      "category_name": "Playing Field Line Striping Machines",
+      "node_id": "13292501",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Line Striping Machines"
+    },
+    {
+      "category_name": "Beads & Bead Assortments",
+      "node_id": "12896121",
+      "path": "Beading Jewelry / Beads & Bead Assortments"
+    },
+    {
+      "category_name": "Faucet Parts",
+      "node_id": "680334011",
+      "path": "Pumps Plumbing / Faucet Parts"
+    },
+    {
+      "category_name": "Handles & Pulls",
+      "node_id": "16412441",
+      "path": "Industrial Hardware / Handles & Pulls"
+    },
+    {
+      "category_name": "Basketball Court Equipment",
+      "node_id": "5680927011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Basketball Court Equipment"
+    },
+    {
+      "category_name": "Beading Storage",
+      "node_id": "8090936011",
+      "path": "Beading Jewelry / Beading Storage"
+    },
+    {
+      "category_name": "Playing Field Marking Equipment",
+      "node_id": "3395011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Marking Equipment"
+    },
+    {
+      "category_name": "Tea Cozies",
+      "node_id": "3118182011",
+      "path": "Kitchen Table Linens / Tea Cozies"
+    },
+    {
+      "category_name": "Knobs & Hand Wheels",
+      "node_id": "16412791",
+      "path": "Industrial Hardware / Knobs & Hand Wheels"
+    },
+    {
+      "category_name": "Gym Mats & Flooring",
+      "node_id": "12118749011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gym Mats & Flooring"
+    },
+    {
+      "category_name": "Beading Needles",
+      "node_id": "8090979011",
+      "path": "Beading Jewelry / Beading Supplies / Beading Needles"
+    },
+    {
+      "category_name": "Ball Storage",
+      "node_id": "12118748011",
+      "path": "Sports Recreation Accessories / Ball Storage"
+    },
+    {
+      "category_name": "Jewelry Making Polishing & Buffing",
+      "node_id": "12896191",
+      "path": "Beading Jewelry / Jewelry Making Polishing & Buffing"
+    },
+    {
+      "category_name": "Jewelry Making Engraving Machines & Tools",
+      "node_id": "12896151",
+      "path": "Beading Jewelry / Jewelry Making Engraving Machines & Tools"
+    },
+    {
+      "category_name": "Coach & Referee Scorebooks",
+      "node_id": "3394941",
+      "path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Scorebooks"
+    },
+    {
+      "category_name": "Braces & Joist Hangers",
+      "node_id": "16412261",
+      "path": "Industrial Hardware / Braces & Joist Hangers"
+    },
+    {
+      "category_name": "Water Pumps, Parts & Accessories",
+      "node_id": "601479011",
+      "path": "Pumps Plumbing / Water Pumps, Parts & Accessories"
+    },
+    {
+      "category_name": "Jewelry Making Display & Packaging Supplies",
+      "node_id": "8090796011",
+      "path": "Beading Jewelry / Jewelry Making Display & Packaging Supplies"
+    },
+    {
+      "category_name": "Track & Field Athletic Equipment",
+      "node_id": "12118753011",
+      "path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Track & Field Athletic Equipment"
+    },
+    {
+      "category_name": "Jewelry Making Bead Looms",
+      "node_id": "12896091",
+      "path": "Beading Jewelry / Beading Supplies / Jewelry Making Bead Looms"
+    },
+    {
+      "category_name": "Ironing Boards",
+      "node_id": "510246",
+      "path": "Ironing / Ironing Boards"
+    },
+    {
+      "category_name": "Snaps",
+      "node_id": "16410641",
+      "path": "Industrial Hardware / Snaps"
+    },
+    {
+      "category_name": "Toilet Plungers & Holders",
+      "node_id": "85976011",
+      "path": "Pumps Plumbing / Drain Cleaning Equipment / Toilet Plungers & Holders"
+    },
+    {
+      "category_name": "Vehicle Sports Racks & Carriers",
+      "node_id": "491437011",
+      "path": "Sports Recreation Accessories / Vehicle Sports Racks & Carriers"
+    },
+    {
+      "category_name": "Beading Mats, Trays & Boards",
+      "node_id": "8090708011",
+      "path": "Beading Jewelry / Beading Supplies / Beading Mats, Trays & Boards"
+    },
+    {
+      "category_name": "Jewelry Making Wire",
+      "node_id": "262596011",
+      "path": "Beading Jewelry / Jewelry Making Wire"
+    },
+    {
+      "category_name": "Biscuits & Plugs",
+      "node_id": "16409481",
+      "path": "Industrial Hardware / Biscuits & Plugs"
+    }
+  ],
+  "pages": [
+    {
+      "node_id": "8090798011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Hammers",
+      "observed_at": "2026-10-30T01:06:27.375Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090798011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Hammers",
+      "observed_at": "2026-10-30T01:06:32.526Z",
+      "count": 16,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090798011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Hammers",
+      "observed_at": "2026-10-30T01:06:36.111Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896161",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Findings",
+      "observed_at": "2026-10-30T01:06:39.184Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896161",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Findings",
+      "observed_at": "2026-10-30T01:06:42.310Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3226846011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Drain Cleaning Equipment / Drain Augers",
+      "observed_at": "2026-10-30T01:06:46.477Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3226846011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Drain Cleaning Equipment / Drain Augers",
+      "observed_at": "2026-10-30T01:06:51.032Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896161",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Findings",
+      "observed_at": "2026-10-30T01:06:54.318Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680333011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Pipe Fittings & Pipes",
+      "observed_at": "2026-10-30T01:06:58.825Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3226846011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Drain Cleaning Equipment / Drain Augers",
+      "observed_at": "2026-10-30T01:07:02.582Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "262595011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Charms",
+      "observed_at": "2026-10-30T01:07:07.238Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "680333011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Pipe Fittings & Pipes",
+      "observed_at": "2026-10-30T01:07:10.730Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680333011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Pipe Fittings & Pipes",
+      "observed_at": "2026-10-30T01:07:13.852Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "262595011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Charms",
+      "observed_at": "2026-10-30T01:07:18.516Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "262595011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Charms",
+      "observed_at": "2026-10-30T01:07:22.320Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412281",
+      "page": 2,
+      "category_path": "Industrial Hardware / Hardware Bumpers",
+      "observed_at": "2026-10-30T01:07:25.616Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412281",
+      "page": 1,
+      "category_path": "Industrial Hardware / Hardware Bumpers",
+      "observed_at": "2026-10-30T01:07:28.823Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412281",
+      "page": 3,
+      "category_path": "Industrial Hardware / Hardware Bumpers",
+      "observed_at": "2026-10-30T01:07:31.917Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "23621709011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Team Practice Vests",
+      "observed_at": "2026-10-30T01:08:03.881Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "23621709011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Team Practice Vests",
+      "observed_at": "2026-10-30T01:08:14.262Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "23621709011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Team Practice Vests",
+      "observed_at": "2026-10-30T01:08:18.417Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090800011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Pliers",
+      "observed_at": "2026-10-30T01:08:22.263Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090800011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Pliers",
+      "observed_at": "2026-10-30T01:08:27.073Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090800011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Pliers",
+      "observed_at": "2026-10-30T01:08:31.998Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412431",
+      "page": 1,
+      "category_path": "Industrial Hardware / Flexible Support Arms",
+      "observed_at": "2026-10-30T01:08:35.364Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412431",
+      "page": 2,
+      "category_path": "Industrial Hardware / Flexible Support Arms",
+      "observed_at": "2026-10-30T01:08:38.725Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412431",
+      "page": 3,
+      "category_path": "Industrial Hardware / Flexible Support Arms",
+      "observed_at": "2026-10-30T01:08:43.564Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090808011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Casting Supplies",
+      "observed_at": "2026-10-30T01:08:46.804Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090808011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Casting Supplies",
+      "observed_at": "2026-10-30T01:08:49.940Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090808011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Casting Supplies",
+      "observed_at": "2026-10-30T01:08:53.526Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5682943011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Tennis Court Equipment",
+      "observed_at": "2026-10-30T01:08:58.050Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5682943011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Tennis Court Equipment",
+      "observed_at": "2026-10-30T01:09:01.285Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3735851",
+      "page": 1,
+      "category_path": "Kitchen Table Linens / Chair Pads",
+      "observed_at": "2026-10-30T01:09:05.489Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "5682943011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Tennis Court Equipment",
+      "observed_at": "2026-10-30T01:09:08.458Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3735851",
+      "page": 3,
+      "category_path": "Kitchen Table Linens / Chair Pads",
+      "observed_at": "2026-10-30T01:09:12.804Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3735851",
+      "page": 2,
+      "category_path": "Kitchen Table Linens / Chair Pads",
+      "observed_at": "2026-10-30T01:09:17.069Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412271",
+      "page": 1,
+      "category_path": "Industrial Hardware / Hardware Brackets",
+      "observed_at": "2026-10-30T01:09:21.462Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412271",
+      "page": 2,
+      "category_path": "Industrial Hardware / Hardware Brackets",
+      "observed_at": "2026-10-30T01:09:25.626Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412271",
+      "page": 3,
+      "category_path": "Industrial Hardware / Hardware Brackets",
+      "observed_at": "2026-10-30T01:09:29.432Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3737871",
+      "page": 1,
+      "category_path": "Ironing / Ironing Board Covers",
+      "observed_at": "2026-10-30T01:09:33.131Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3737871",
+      "page": 2,
+      "category_path": "Ironing / Ironing Board Covers",
+      "observed_at": "2026-10-30T01:09:36.887Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3737871",
+      "page": 3,
+      "category_path": "Ironing / Ironing Board Covers",
+      "observed_at": "2026-10-30T01:09:40.723Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412531",
+      "page": 2,
+      "category_path": "Industrial Hardware / Hinges",
+      "observed_at": "2026-10-30T01:09:43.957Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090804011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Sizers & Mandrels",
+      "observed_at": "2026-10-30T01:09:47.798Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412531",
+      "page": 1,
+      "category_path": "Industrial Hardware / Hinges",
+      "observed_at": "2026-10-30T01:09:51.329Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090804011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Sizers & Mandrels",
+      "observed_at": "2026-10-30T01:09:54.944Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412531",
+      "page": 3,
+      "category_path": "Industrial Hardware / Hinges",
+      "observed_at": "2026-10-30T01:09:58.201Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090804011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Sizers & Mandrels",
+      "observed_at": "2026-10-30T01:10:01.951Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090782011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Fusible Glass Supplies",
+      "observed_at": "2026-10-30T01:10:34.880Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090782011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Fusible Glass Supplies",
+      "observed_at": "2026-10-30T01:10:38.499Z",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090782011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Fusible Glass Supplies",
+      "observed_at": "2026-10-30T01:10:41.931Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3394851",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Marker Boards",
+      "observed_at": "2026-10-30T01:10:45.830Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394851",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Marker Boards",
+      "observed_at": "2026-10-30T01:10:49.523Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394851",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Marker Boards",
+      "observed_at": "2026-10-30T01:10:53.185Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412351",
+      "page": 1,
+      "category_path": "Industrial Hardware / Hardware Chains",
+      "observed_at": "2026-10-30T01:10:56.740Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412351",
+      "page": 2,
+      "category_path": "Industrial Hardware / Hardware Chains",
+      "observed_at": "2026-10-30T01:11:00.171Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896201",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Wax Molding Materials",
+      "observed_at": "2026-10-30T01:11:03.653Z",
+      "count": 7,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412351",
+      "page": 3,
+      "category_path": "Industrial Hardware / Hardware Chains",
+      "observed_at": "2026-10-30T01:11:06.974Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896201",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Wax Molding Materials",
+      "observed_at": "2026-10-30T01:11:10.445Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896201",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Wax Molding Materials",
+      "observed_at": "2026-10-30T01:11:13.842Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412911",
+      "page": 1,
+      "category_path": "Industrial Hardware / Latches",
+      "observed_at": "2026-10-30T01:11:16.857Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412911",
+      "page": 2,
+      "category_path": "Industrial Hardware / Latches",
+      "observed_at": "2026-10-30T01:11:20.064Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412911",
+      "page": 3,
+      "category_path": "Industrial Hardware / Latches",
+      "observed_at": "2026-10-30T01:11:23.211Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "2341089011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Inflation Devices & Accessories",
+      "observed_at": "2026-10-30T01:11:30.030Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "2341089011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Inflation Devices & Accessories",
+      "observed_at": "2026-10-30T01:11:34.968Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "2341089011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Inflation Devices & Accessories",
+      "observed_at": "2026-10-30T01:11:41.301Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "511384",
+      "page": 1,
+      "category_path": "Industrial Hardware / Hardware Hasps",
+      "observed_at": "2026-10-30T01:11:45.099Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "511384",
+      "page": 3,
+      "category_path": "Industrial Hardware / Hardware Hasps",
+      "observed_at": "2026-10-30T01:11:49.615Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "511384",
+      "page": 2,
+      "category_path": "Industrial Hardware / Hardware Hasps",
+      "observed_at": "2026-10-30T01:11:54.403Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12118752011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Hockey Rink & Field Equipment",
+      "observed_at": "2026-10-30T01:12:00.151Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12118752011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Hockey Rink & Field Equipment",
+      "observed_at": "2026-10-30T01:12:03.245Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12118752011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Hockey Rink & Field Equipment",
+      "observed_at": "2026-10-30T01:12:06.401Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680897011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Soccer Field Equipment",
+      "observed_at": "2026-10-30T01:12:10.748Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680897011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Soccer Field Equipment",
+      "observed_at": "2026-10-30T01:12:13.929Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090806011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Patterns",
+      "observed_at": "2026-10-30T01:12:17.339Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090806011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Patterns",
+      "observed_at": "2026-10-30T01:12:20.670Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680897011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Soccer Field Equipment",
+      "observed_at": "2026-10-30T01:12:23.714Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "2403094011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Water Bottle Accessories",
+      "observed_at": "2026-10-30T01:12:30.173Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090806011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Patterns",
+      "observed_at": "2026-10-30T01:12:33.552Z",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "node_id": "16413251",
+      "page": 1,
+      "category_path": "Industrial Hardware / Shims & Shim Stock Raw Materials",
+      "observed_at": "2026-10-30T01:12:36.760Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "2403094011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Water Bottle Accessories",
+      "observed_at": "2026-10-30T01:12:42.474Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "2403094011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Water Bottle Accessories",
+      "observed_at": "2026-10-30T01:12:46.235Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16413251",
+      "page": 2,
+      "category_path": "Industrial Hardware / Shims & Shim Stock Raw Materials",
+      "observed_at": "2026-10-30T01:12:49.424Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16413251",
+      "page": 3,
+      "category_path": "Industrial Hardware / Shims & Shim Stock Raw Materials",
+      "observed_at": "2026-10-30T01:12:52.883Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3394971",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Whistles",
+      "observed_at": "2026-10-30T01:12:56.598Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394971",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Whistles",
+      "observed_at": "2026-10-30T01:13:00.280Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3395081",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Stadium Seats & Cushions",
+      "observed_at": "2026-10-30T01:13:05.102Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394971",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Whistles",
+      "observed_at": "2026-10-30T01:13:09.052Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3395081",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Stadium Seats & Cushions",
+      "observed_at": "2026-10-30T01:13:12.884Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090802011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Loupes",
+      "observed_at": "2026-10-30T01:13:16.587Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3395081",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Stadium Seats & Cushions",
+      "observed_at": "2026-10-30T01:13:20.343Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090802011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Loupes",
+      "observed_at": "2026-10-30T01:13:24.183Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090802011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Tools & Accessories / Jewelry Loupes",
+      "observed_at": "2026-10-30T01:13:27.971Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "5710951011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Volleyball Court Equipment",
+      "observed_at": "2026-10-30T01:13:47.962Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5710951011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Volleyball Court Equipment",
+      "observed_at": "2026-10-30T01:13:51.063Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5710951011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Volleyball Court Equipment",
+      "observed_at": "2026-10-30T01:13:54.228Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3741961",
+      "page": 1,
+      "category_path": "Kitchen Table Linens / Kitchen Linen Sets",
+      "observed_at": "2026-10-30T01:13:57.988Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3741961",
+      "page": 2,
+      "category_path": "Kitchen Table Linens / Kitchen Linen Sets",
+      "observed_at": "2026-10-30T01:14:01.932Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394991",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Corner Flags",
+      "observed_at": "2026-10-30T01:14:05.587Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3741961",
+      "page": 3,
+      "category_path": "Kitchen Table Linens / Kitchen Linen Sets",
+      "observed_at": "2026-10-30T01:14:09.358Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394991",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Corner Flags",
+      "observed_at": "2026-10-30T01:14:12.824Z",
+      "count": 7,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394991",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Corner Flags",
+      "observed_at": "2026-10-30T01:14:16.303Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3395811",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Baseball & Softball Field Equipment",
+      "observed_at": "2026-10-30T01:14:19.810Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3395811",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Baseball & Softball Field Equipment",
+      "observed_at": "2026-10-30T01:14:22.898Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3395811",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Baseball & Softball Field Equipment",
+      "observed_at": "2026-10-30T01:14:26.047Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680991011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Toilet & Urinal Parts",
+      "observed_at": "2026-10-30T01:14:29.179Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680991011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Toilet & Urinal Parts",
+      "observed_at": "2026-10-30T01:14:32.592Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680991011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Toilet & Urinal Parts",
+      "observed_at": "2026-10-30T01:14:35.696Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "215776654011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Water Storage Tanks",
+      "observed_at": "2026-10-30T01:14:38.831Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "215776654011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Water Storage Tanks",
+      "observed_at": "2026-10-30T01:14:42.010Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "215776654011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Water Storage Tanks",
+      "observed_at": "2026-10-30T01:14:45.347Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3097796011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Purse Making Supplies",
+      "observed_at": "2026-10-30T01:14:49.516Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3097796011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Purse Making Supplies",
+      "observed_at": "2026-10-30T01:14:53.307Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16409851",
+      "page": 1,
+      "category_path": "Industrial Hardware / Lock Bolts",
+      "observed_at": "2026-10-30T01:14:56.600Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3097796011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Purse Making Supplies",
+      "observed_at": "2026-10-30T01:15:00.379Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16409851",
+      "page": 2,
+      "category_path": "Industrial Hardware / Lock Bolts",
+      "observed_at": "2026-10-30T01:15:03.650Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16409851",
+      "page": 3,
+      "category_path": "Industrial Hardware / Lock Bolts",
+      "observed_at": "2026-10-30T01:15:06.941Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3394811",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Bleachers",
+      "observed_at": "2026-10-30T01:15:10.442Z",
+      "count": 6,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394811",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Bleachers",
+      "observed_at": "2026-10-30T01:15:13.860Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3394811",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Bleachers",
+      "observed_at": "2026-10-30T01:15:17.287Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3744381",
+      "page": 1,
+      "category_path": "Ironing / Clothes Ironing Accessories / Laundry Baskets",
+      "observed_at": "2026-10-30T01:15:21.755Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3744381",
+      "page": 2,
+      "category_path": "Ironing / Clothes Ironing Accessories / Laundry Baskets",
+      "observed_at": "2026-10-30T01:15:26.638Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3744381",
+      "page": 3,
+      "category_path": "Ironing / Clothes Ironing Accessories / Laundry Baskets",
+      "observed_at": "2026-10-30T01:15:30.506Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "2358926011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Awards",
+      "observed_at": "2026-10-30T01:15:33.547Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "2358926011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Awards",
+      "observed_at": "2026-10-30T01:15:36.750Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "2358926011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Awards",
+      "observed_at": "2026-10-30T01:15:40.202Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412291",
+      "page": 1,
+      "category_path": "Industrial Hardware / Industrial Casters",
+      "observed_at": "2026-10-30T01:15:43.411Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412291",
+      "page": 2,
+      "category_path": "Industrial Hardware / Industrial Casters",
+      "observed_at": "2026-10-30T01:15:47.127Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412291",
+      "page": 3,
+      "category_path": "Industrial Hardware / Industrial Casters",
+      "observed_at": "2026-10-30T01:15:50.252Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3412011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gymnastics Equipment",
+      "observed_at": "2026-10-30T01:15:53.804Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3412011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gymnastics Equipment",
+      "observed_at": "2026-10-30T01:15:56.981Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3412011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gymnastics Equipment",
+      "observed_at": "2026-10-30T01:16:00.055Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "262593011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Cords & Threads",
+      "observed_at": "2026-10-30T01:16:04.302Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "262593011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Cords & Threads",
+      "observed_at": "2026-10-30T01:16:08.950Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "262593011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Cords & Threads",
+      "observed_at": "2026-10-30T01:16:12.922Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3741971",
+      "page": 2,
+      "category_path": "Kitchen Table Linens / Kitchen & Table Linen Accessories",
+      "observed_at": "2026-10-30T01:16:16.074Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3741971",
+      "page": 3,
+      "category_path": "Kitchen Table Linens / Kitchen & Table Linen Accessories",
+      "observed_at": "2026-10-30T01:16:19.154Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3741971",
+      "page": 1,
+      "category_path": "Kitchen Table Linens / Kitchen & Table Linen Accessories",
+      "observed_at": "2026-10-30T01:16:22.282Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16409771",
+      "page": 1,
+      "category_path": "Industrial Hardware / Grommets",
+      "observed_at": "2026-10-30T01:17:49.865Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3227016011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Household Rough Plumbing Valves",
+      "observed_at": "2026-10-30T01:17:53.261Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16409771",
+      "page": 3,
+      "category_path": "Industrial Hardware / Grommets",
+      "observed_at": "2026-10-30T01:17:56.546Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3227016011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Household Rough Plumbing Valves",
+      "observed_at": "2026-10-30T01:17:59.778Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16409771",
+      "page": 2,
+      "category_path": "Industrial Hardware / Grommets",
+      "observed_at": "2026-10-30T01:18:02.869Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3227016011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Household Rough Plumbing Valves",
+      "observed_at": "2026-10-30T01:18:06.080Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090814011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Metal Stamping Tools",
+      "observed_at": "2026-10-30T01:18:09.871Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090814011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Metal Stamping Tools",
+      "observed_at": "2026-10-30T01:18:13.488Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412341",
+      "page": 1,
+      "category_path": "Industrial Hardware / Hardware Catches",
+      "observed_at": "2026-10-30T01:18:16.821Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090814011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Metal Stamping Tools",
+      "observed_at": "2026-10-30T01:18:20.565Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412341",
+      "page": 2,
+      "category_path": "Industrial Hardware / Hardware Catches",
+      "observed_at": "2026-10-30T01:18:23.825Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412341",
+      "page": 3,
+      "category_path": "Industrial Hardware / Hardware Catches",
+      "observed_at": "2026-10-30T01:18:26.946Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "10208184011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Outdoor Gear Repair Equipment",
+      "observed_at": "2026-10-30T01:18:30.834Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "10208184011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Outdoor Gear Repair Equipment",
+      "observed_at": "2026-10-30T01:18:34.533Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "10208184011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Outdoor Gear Repair Equipment",
+      "observed_at": "2026-10-30T01:18:38.388Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "5680909011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Lacrosse Field Equipment",
+      "observed_at": "2026-10-30T01:18:41.661Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680909011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Lacrosse Field Equipment",
+      "observed_at": "2026-10-30T01:18:44.824Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680909011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Lacrosse Field Equipment",
+      "observed_at": "2026-10-30T01:18:47.929Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680343011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Garbage Disposals & Parts",
+      "observed_at": "2026-10-30T01:18:51.149Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680343011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Garbage Disposals & Parts",
+      "observed_at": "2026-10-30T01:18:54.353Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680343011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Garbage Disposals & Parts",
+      "observed_at": "2026-10-30T01:18:57.848Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680879011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Football Field Equipment",
+      "observed_at": "2026-10-30T01:19:01.063Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680879011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Football Field Equipment",
+      "observed_at": "2026-10-30T01:19:04.586Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680879011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Football Field Equipment",
+      "observed_at": "2026-10-30T01:19:08.058Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3394981",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Cones & Pylons",
+      "observed_at": "2026-10-30T01:19:12.397Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394981",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Cones & Pylons",
+      "observed_at": "2026-10-30T01:19:16.247Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394981",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Cones & Pylons",
+      "observed_at": "2026-10-30T01:19:20.008Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412711",
+      "page": 1,
+      "category_path": "Industrial Hardware / Industrial Hooks",
+      "observed_at": "2026-10-30T01:19:23.359Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412711",
+      "page": 2,
+      "category_path": "Industrial Hardware / Industrial Hooks",
+      "observed_at": "2026-10-30T01:19:26.776Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412711",
+      "page": 3,
+      "category_path": "Industrial Hardware / Industrial Hooks",
+      "observed_at": "2026-10-30T01:19:30.280Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "13292501",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Line Striping Machines",
+      "observed_at": "2026-10-30T01:19:33.584Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "13292501",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Line Striping Machines",
+      "observed_at": "2026-10-30T01:19:36.955Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896121",
+      "page": 1,
+      "category_path": "Beading Jewelry / Beads & Bead Assortments",
+      "observed_at": "2026-10-30T01:19:41.493Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "13292501",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Line Striping Machines",
+      "observed_at": "2026-10-30T01:19:45.138Z",
+      "count": 18,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896121",
+      "page": 2,
+      "category_path": "Beading Jewelry / Beads & Bead Assortments",
+      "observed_at": "2026-10-30T01:19:49.136Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896121",
+      "page": 3,
+      "category_path": "Beading Jewelry / Beads & Bead Assortments",
+      "observed_at": "2026-10-30T01:19:52.970Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "680334011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Faucet Parts",
+      "observed_at": "2026-10-30T01:19:56.140Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680334011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Faucet Parts",
+      "observed_at": "2026-10-30T01:19:59.671Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "680334011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Faucet Parts",
+      "observed_at": "2026-10-30T01:20:02.802Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412441",
+      "page": 1,
+      "category_path": "Industrial Hardware / Handles & Pulls",
+      "observed_at": "2026-10-30T01:20:06.049Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412441",
+      "page": 2,
+      "category_path": "Industrial Hardware / Handles & Pulls",
+      "observed_at": "2026-10-30T01:20:09.290Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412441",
+      "page": 3,
+      "category_path": "Industrial Hardware / Handles & Pulls",
+      "observed_at": "2026-10-30T01:20:12.408Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680927011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Basketball Court Equipment",
+      "observed_at": "2026-10-30T01:20:15.594Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680927011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Basketball Court Equipment",
+      "observed_at": "2026-10-30T01:20:18.732Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "5680927011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Basketball Court Equipment",
+      "observed_at": "2026-10-30T01:20:23.322Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090936011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Beading Storage",
+      "observed_at": "2026-10-30T01:20:42.737Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090936011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Beading Storage",
+      "observed_at": "2026-10-30T01:20:46.383Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3395011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Marking Equipment",
+      "observed_at": "2026-10-30T01:20:50.035Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090936011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Beading Storage",
+      "observed_at": "2026-10-30T01:20:53.696Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3395011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Marking Equipment",
+      "observed_at": "2026-10-30T01:20:57.518Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3395011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Playing Field Marking Equipment",
+      "observed_at": "2026-10-30T01:21:02.684Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3118182011",
+      "page": 1,
+      "category_path": "Kitchen Table Linens / Tea Cozies",
+      "observed_at": "2026-10-30T01:21:06.391Z",
+      "count": 14,
+      "status": "ok"
+    },
+    {
+      "node_id": "3118182011",
+      "page": 2,
+      "category_path": "Kitchen Table Linens / Tea Cozies",
+      "observed_at": "2026-10-30T01:21:09.951Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "3118182011",
+      "page": 3,
+      "category_path": "Kitchen Table Linens / Tea Cozies",
+      "observed_at": "2026-10-30T01:21:13.517Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412791",
+      "page": 1,
+      "category_path": "Industrial Hardware / Knobs & Hand Wheels",
+      "observed_at": "2026-10-30T01:21:16.643Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412791",
+      "page": 2,
+      "category_path": "Industrial Hardware / Knobs & Hand Wheels",
+      "observed_at": "2026-10-30T01:21:19.820Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "16412791",
+      "page": 3,
+      "category_path": "Industrial Hardware / Knobs & Hand Wheels",
+      "observed_at": "2026-10-30T01:21:22.926Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12118749011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gym Mats & Flooring",
+      "observed_at": "2026-10-30T01:21:26.325Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12118749011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gym Mats & Flooring",
+      "observed_at": "2026-10-30T01:21:29.444Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12118749011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Gym Mats & Flooring",
+      "observed_at": "2026-10-30T01:21:32.551Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090979011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Needles",
+      "observed_at": "2026-10-30T01:21:36.398Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090979011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Needles",
+      "observed_at": "2026-10-30T01:21:40.080Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090979011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Needles",
+      "observed_at": "2026-10-30T01:21:43.654Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12118748011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Ball Storage",
+      "observed_at": "2026-10-30T01:21:47.387Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12118748011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Ball Storage",
+      "observed_at": "2026-10-30T01:21:51.360Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12118748011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Ball Storage",
+      "observed_at": "2026-10-30T01:21:55.572Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896191",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Polishing & Buffing",
+      "observed_at": "2026-10-30T01:21:59.230Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896191",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Polishing & Buffing",
+      "observed_at": "2026-10-30T01:22:03.199Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896191",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Polishing & Buffing",
+      "observed_at": "2026-10-30T01:22:06.976Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896151",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Engraving Machines & Tools",
+      "observed_at": "2026-10-30T01:22:11.055Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896151",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Engraving Machines & Tools",
+      "observed_at": "2026-10-30T01:22:14.996Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896151",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Engraving Machines & Tools",
+      "observed_at": "2026-10-30T01:22:18.775Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394941",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Scorebooks",
+      "observed_at": "2026-10-30T01:22:22.558Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394941",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Scorebooks",
+      "observed_at": "2026-10-30T01:22:26.351Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "3394941",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Coach, Referee & Umpire Gear / Coach & Referee Scorebooks",
+      "observed_at": "2026-10-30T01:22:30.209Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412261",
+      "page": 1,
+      "category_path": "Industrial Hardware / Braces & Joist Hangers",
+      "observed_at": "2026-10-30T01:22:34.182Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412261",
+      "page": 3,
+      "category_path": "Industrial Hardware / Braces & Joist Hangers",
+      "observed_at": "2026-10-30T01:22:37.756Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16412261",
+      "page": 2,
+      "category_path": "Industrial Hardware / Braces & Joist Hangers",
+      "observed_at": "2026-10-30T01:22:41.376Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "601479011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Water Pumps, Parts & Accessories",
+      "observed_at": "2026-10-30T01:22:44.596Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "601479011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Water Pumps, Parts & Accessories",
+      "observed_at": "2026-10-30T01:22:48.147Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090796011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Display & Packaging Supplies",
+      "observed_at": "2026-10-30T01:22:52.063Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "8090796011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Display & Packaging Supplies",
+      "observed_at": "2026-10-30T01:22:57.132Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12118753011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Track & Field Athletic Equipment",
+      "observed_at": "2026-10-30T01:23:01.040Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12118753011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Track & Field Athletic Equipment",
+      "observed_at": "2026-10-30T01:23:05.376Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896091",
+      "page": 1,
+      "category_path": "Beading Jewelry / Beading Supplies / Jewelry Making Bead Looms",
+      "observed_at": "2026-10-30T01:23:09.332Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "12118753011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Field, Court, Gym & Rink Equipment / Track & Field Athletic Equipment",
+      "observed_at": "2026-10-30T01:23:12.368Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "12896091",
+      "page": 2,
+      "category_path": "Beading Jewelry / Beading Supplies / Jewelry Making Bead Looms",
+      "observed_at": "2026-10-30T01:23:16.389Z",
+      "count": 18,
+      "status": "ok"
+    },
+    {
+      "node_id": "12896091",
+      "page": 3,
+      "category_path": "Beading Jewelry / Beading Supplies / Jewelry Making Bead Looms",
+      "observed_at": "2026-10-30T01:23:19.923Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "510246",
+      "page": 1,
+      "category_path": "Ironing / Ironing Boards",
+      "observed_at": "2026-10-30T01:23:25.076Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "601479011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Water Pumps, Parts & Accessories",
+      "observed_at": "2026-10-30T01:23:28.566Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "510246",
+      "page": 2,
+      "category_path": "Ironing / Ironing Boards",
+      "observed_at": "2026-10-30T01:23:32.271Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "510246",
+      "page": 3,
+      "category_path": "Ironing / Ironing Boards",
+      "observed_at": "2026-10-30T01:23:37.514Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16410641",
+      "page": 1,
+      "category_path": "Industrial Hardware / Snaps",
+      "observed_at": "2026-10-30T01:23:41.362Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "85976011",
+      "page": 1,
+      "category_path": "Pumps Plumbing / Drain Cleaning Equipment / Toilet Plungers & Holders",
+      "observed_at": "2026-10-30T01:23:46.189Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16410641",
+      "page": 2,
+      "category_path": "Industrial Hardware / Snaps",
+      "observed_at": "2026-10-30T01:23:50.685Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "85976011",
+      "page": 2,
+      "category_path": "Pumps Plumbing / Drain Cleaning Equipment / Toilet Plungers & Holders",
+      "observed_at": "2026-10-30T01:23:54.351Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "491437011",
+      "page": 1,
+      "category_path": "Sports Recreation Accessories / Vehicle Sports Racks & Carriers",
+      "observed_at": "2026-10-30T01:23:57.611Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090796011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Display & Packaging Supplies",
+      "observed_at": "2026-10-30T01:24:01.585Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "85976011",
+      "page": 3,
+      "category_path": "Pumps Plumbing / Drain Cleaning Equipment / Toilet Plungers & Holders",
+      "observed_at": "2026-10-30T01:24:05.234Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "491437011",
+      "page": 3,
+      "category_path": "Sports Recreation Accessories / Vehicle Sports Racks & Carriers",
+      "observed_at": "2026-10-30T01:24:08.263Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090708011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Mats, Trays & Boards",
+      "observed_at": "2026-10-30T01:24:12.378Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16410641",
+      "page": 3,
+      "category_path": "Industrial Hardware / Snaps",
+      "observed_at": "2026-10-30T01:24:15.780Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090708011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Mats, Trays & Boards",
+      "observed_at": "2026-10-30T01:24:19.480Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "491437011",
+      "page": 2,
+      "category_path": "Sports Recreation Accessories / Vehicle Sports Racks & Carriers",
+      "observed_at": "2026-10-30T01:24:22.811Z",
+      "count": 0,
+      "status": "normal_empty"
+    },
+    {
+      "node_id": "8090708011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Beading Supplies / Beading Mats, Trays & Boards",
+      "observed_at": "2026-10-30T01:24:26.906Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "262596011",
+      "page": 1,
+      "category_path": "Beading Jewelry / Jewelry Making Wire",
+      "observed_at": "2026-10-30T01:24:31.557Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "262596011",
+      "page": 2,
+      "category_path": "Beading Jewelry / Jewelry Making Wire",
+      "observed_at": "2026-10-30T01:24:35.906Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "262596011",
+      "page": 3,
+      "category_path": "Beading Jewelry / Jewelry Making Wire",
+      "observed_at": "2026-10-30T01:24:39.717Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16409481",
+      "page": 1,
+      "category_path": "Industrial Hardware / Biscuits & Plugs",
+      "observed_at": "2026-10-30T01:24:43.708Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16409481",
+      "page": 2,
+      "category_path": "Industrial Hardware / Biscuits & Plugs",
+      "observed_at": "2026-10-30T01:24:47.513Z",
+      "count": 20,
+      "status": "ok"
+    },
+    {
+      "node_id": "16409481",
+      "page": 3,
+      "category_path": "Industrial Hardware / Biscuits & Plugs",
+      "observed_at": "2026-10-30T01:24:53.092Z",
+      "count": 20,
+      "status": "ok"
+    }
+  ],
+  "phase": "selected_range_complete_review_pending",
+  "notes": [
+    "仅为当前已探索范围完成；不是全站无更多方向。",
+    "前段另有435次批量关键词查询（8176条返回观察），本文件另存已恢复265条数值命中；前段未保存完整返回关键词清单，不冒称完整。"
+  ]
+}

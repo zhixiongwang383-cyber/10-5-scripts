@@ -1,0 +1,14 @@
+{
+  "changes": [
+    {
+      "row": 1327,
+      "columns": [
+        "B",
+        "D"
+      ],
+      "reason": "源词未限定节日；名称改为门饰花环挂钩"
+    }
+  ],
+  "database_sha256_before_correction": "3a6f63aeb10c2677945f37e88d5dffc1a4f0880c7d3224563c50d789dfd81baa",
+  "database_sha256_after": "c0bdb8bef89fdbac1de65a9555d7f87e646c7d6f8bb5921cc6f4f2a02cb008d7"
+}

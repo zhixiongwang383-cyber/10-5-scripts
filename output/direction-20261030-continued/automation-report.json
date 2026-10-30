@@ -1,0 +1,603 @@
+{
+  "automation_id": "5-20",
+  "completed_at": "2026-10-30T09:43:50+08:00",
+  "marketplace": "US",
+  "market_data_source": "Sorftime MCP only",
+  "rules_version": "direction-selection V5.0 with current user override",
+  "target_effective": 20,
+  "target_note": "任务开头提40，后段明确持续至20；本轮按后段20执行，均未达到。",
+  "qualified": 9,
+  "remaining_to_target": 11,
+  "pending_verification": 15,
+  "numeric_fail_directions": 58,
+  "excluded_directions": 13,
+  "failed_or_excluded": 71,
+  "new_direction_records": 95,
+  "imported_new_rows": 95,
+  "updated_rows": 0,
+  "import_stage_skipped": 0,
+  "import_stage_non_importable_direction_records": 0,
+  "history_skipped_families": 63,
+  "observed_keywords_history_skipped": 1826,
+  "observed_keywords_without_reliable_direction_key": 248,
+  "thresholds": {
+    "monthly_search_volume": {
+      "operator": ">",
+      "threshold": "3000"
+    },
+    "search_result_top3_pages_new_product_3m_count_share": {
+      "operator": ">",
+      "threshold": "12",
+      "scale": "0-100 percent"
+    }
+  },
+  "paused_rules": {
+    "new_product_sales_share": "not_run",
+    "p1_price": "not_run",
+    "p1_same_form": "not_run",
+    "competition": "not_run",
+    "trend": "not_run"
+  },
+  "sampling": {
+    "continuation_seed": 2320899660,
+    "continuation_start": "2026-10-30T01:04:22.092Z",
+    "continuation_nodes": 83,
+    "continuation_category_tree_calls": 14,
+    "continuation_category_keyword_pages": 249,
+    "continuation_pages_status_counts": {
+      "normal_empty": 126,
+      "ok": 123
+    },
+    "continuation_standardized_observations": 2369,
+    "scope_status": "本次续查预先抽取的83节点及1-3页已完成；不代表全站无更多方向。"
+  },
+  "audit_coverage": {
+    "standardized_observations_saved": 2634,
+    "unique_observed_keywords_saved": 2458,
+    "early_phase_numeric_observations_recovered_from_actual_chat_tool_results": 265,
+    "early_phase_numeric_unique_keywords_recovered": 250,
+    "early_phase_full_returned_keyword_list_saved": false,
+    "early_phase_batch_observation_count_from_visible_summaries": 8176,
+    "limitations": [
+      "前段6个批量查询只输出命中摘要，完整逐词清单未保存；不能声称当前CSV覆盖全部前段返回词。",
+      "已恢复265条前段数值命中观察，保留真实原值、node_id/page；仅能注明2026-10-30真实查询日期，逐请求时刻未记录，未补造。",
+      "续查249页的2369条观察已完整标准化，含空页的来源范围见checkpoint.json；未落盘原始响应、ASIN缓存或工具日志。",
+      "首段用过Sorftime类目名称检索和顶级类目检索寻找节点；未用返回的价格/新品销售等暂停字段作判断，续查仅使用category_tree/category_keywords。"
+    ]
+  },
+  "database": {
+    "path": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+    "records_before_latest_append": 1654,
+    "records_after_append": 1749,
+    "concurrent_additions_before_our_import": 124,
+    "written_rows": [
+      1661,
+      1755
+    ],
+    "fixed_serials": [
+      1655,
+      1749
+    ],
+    "sha256_after": "07c1c68e7139488739ca6c7620686fc2f5e787258da6e8d666e6c7ed1081c893",
+    "verification": {
+      "old_xml_rows_unchanged": 1660,
+      "unchanged_package_parts": 12,
+      "old_serials_unchanged": true,
+      "all_keys_unique": true,
+      "typed_dates_verified": true,
+      "product_and_supply_sheets_unchanged": true,
+      "product_sheet_max_row": 313,
+      "all_95_original_metrics_independently_verified": true,
+      "artifact_tool_render_verified": true
+    }
+  },
+  "qualified_directions": [
+    {
+      "keyword": "outdoor cat house",
+      "chinese": "户外宠物屋",
+      "monthly_search_volume": "204731",
+      "search_result_top3_pages_new_product_3m_count_share": "27.00",
+      "database_status": "待复核",
+      "reason": "猫/犬户外屋同形态合并，保温措辞不拆成独立方向；带电加热词另列，不计入此形态。",
+      "direction_key": "outdoor cat house | outdoor pet shelter"
+    },
+    {
+      "keyword": "scythe",
+      "chinese": "手动长柄镰刀",
+      "monthly_search_volume": "89684",
+      "search_result_top3_pages_new_product_3m_count_share": "14.44",
+      "database_status": "待复核",
+      "reason": "Manual Weeders来源的镰刀形态；不从月份推断季节性，后续确认刀刃防护、包装与平台限制。",
+      "direction_key": "scythe | scythe"
+    },
+    {
+      "keyword": "cable hider",
+      "chinese": "墙面电线隐藏槽",
+      "monthly_search_volume": "83991",
+      "search_result_top3_pages_new_product_3m_count_share": "12.22",
+      "database_status": "待复核",
+      "reason": "被动墙面理线槽形态；原词指标不改作手机配件或特定子款指标。",
+      "direction_key": "cable hider | surface cable raceway"
+    },
+    {
+      "keyword": "gift tags",
+      "chinese": "礼品标签",
+      "monthly_search_volume": "61184",
+      "search_result_top3_pages_new_product_3m_count_share": "13.00",
+      "database_status": "待复核",
+      "reason": "通用礼品标签；节日及私人定制词单独排除，原词没有确认私人定制或年份。",
+      "direction_key": "gift tags | gift tag"
+    },
+    {
+      "keyword": "cat tent",
+      "chinese": "宠物帐篷",
+      "monthly_search_volume": "47838",
+      "search_result_top3_pages_new_product_3m_count_share": "13.00",
+      "database_status": "待复核",
+      "reason": "具体宠物帐篷形态；不凭关键词宣称耐候、承重或材质已核验。",
+      "direction_key": "cat tent | pet tent"
+    },
+    {
+      "keyword": "large print word search books",
+      "chinese": "大字版寻词游戏书",
+      "monthly_search_volume": "35006",
+      "search_result_top3_pages_new_product_3m_count_share": "16.00",
+      "database_status": "待复核",
+      "reason": "大字印刷寻词书形态，未见节日/年份限定；后续需自主内容与出版版式复核。",
+      "direction_key": "large print word search books | large-print word-search book"
+    },
+    {
+      "keyword": "cord protectors from pets no chew",
+      "chinese": "宠物防啃咬电线保护套",
+      "monthly_search_volume": "30358",
+      "search_result_top3_pages_new_product_3m_count_share": "13.95",
+      "database_status": "待复核",
+      "reason": "Cable Sleeves来源的被动防护套；后续确认材料和安装，未确认任何化学防咬涂层。",
+      "direction_key": "cord protectors from pets no chew | pet anti-chew cable sleeve"
+    },
+    {
+      "keyword": "game night score book",
+      "chinese": "游戏之夜记分册",
+      "monthly_search_volume": "8560",
+      "search_result_top3_pages_new_product_3m_count_share": "19.44",
+      "database_status": "待复核",
+      "reason": "通用纸质记分册，原词未见儿童专用或年份/节日限定。",
+      "direction_key": "game night score book | game-night scorebook"
+    },
+    {
+      "keyword": "hydraulic hose protector",
+      "chinese": "液压软管防护套",
+      "monthly_search_volume": "4511",
+      "search_result_top3_pages_new_product_3m_count_share": "19.57",
+      "database_status": "待复核",
+      "reason": "Cable Sleeves来源的软管外部防护套；不把原关键词指标改为承压管件指标，后续确认材料耐磨性。",
+      "direction_key": "hydraulic hose protector | hydraulic hose protective sleeve"
+    }
+  ],
+  "pending_reasons": [
+    {
+      "keyword": "fangs",
+      "reason": "口腔接触配件，具体材料、固定方式及是否含胶黏剂未确认。"
+    },
+    {
+      "keyword": "heated cat house",
+      "reason": "加热/带电宠物用品，供电、温控、耐候与运输资料未确认。"
+    },
+    {
+      "keyword": "heusom silent groom pro nail grinder",
+      "reason": "磨甲器供电、电池和运输资料未确认；保留品牌原词，不生成仿牌建议。"
+    },
+    {
+      "keyword": "dog nail file",
+      "reason": "原词未区分手工锉、磨甲板或带电磨甲器；不推断非电动结构。"
+    },
+    {
+      "keyword": "heated bleacher seat with backrest",
+      "reason": "保留座椅/坐垫混合形态；供电、电池、温控和具体结构未确认，不计数。"
+    },
+    {
+      "keyword": "in wall cable management kit",
+      "reason": "墙内套件是否包含电源插座/电气件、安装结构与电气分类未确认。"
+    },
+    {
+      "keyword": "toe grips for senior dogs",
+      "reason": "趾套结构、适用范围及是否含康复/治疗宣称未确认。"
+    },
+    {
+      "keyword": "small tablet",
+      "reason": "电池与无线电子设备，规格、运输与FCC资料未确认。"
+    },
+    {
+      "keyword": "lupas con luz de aumento profesional",
+      "reason": "带灯放大镜的供电/电池及具体形态未确认。"
+    },
+    {
+      "keyword": "cake pop roller",
+      "reason": "滚压结构与食品接触部件材质未确认，不推断硅胶/不锈钢。"
+    },
+    {
+      "keyword": "aerografo para pasteleria",
+      "reason": "喷绘器是否含电动压缩机、电池或色料，以及食品接触用途未确认。"
+    },
+    {
+      "keyword": "parking lot striping machine",
+      "reason": "机器是否电动、是否捆绑涂料/气雾罐及运输分类未确认。"
+    },
+    {
+      "keyword": "wheel barrel",
+      "reason": "原词wheel barrel位于Gardening Tools来源，尚不能区分成人园艺车与儿童玩具，不改写为已确认成人款。"
+    },
+    {
+      "keyword": "rog xbox ally x20 case",
+      "reason": "保留原词x20，型号及设备适配不明确；不擅自纠正型号。"
+    },
+    {
+      "keyword": "balance beads",
+      "reason": "车辆适配、材料、安装方法和安全用途未确认。"
+    }
+  ],
+  "failed_or_excluded_reasons": [
+    {
+      "keyword": "kitchen towels",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%"
+    },
+    {
+      "keyword": "helium tank for balloons at home",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "whistle",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%"
+    },
+    {
+      "keyword": "water balloons",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "silver polishing cloth",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%"
+    },
+    {
+      "keyword": "drain cleaner tool",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "fiberglass repair kit",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "cabinet lock",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "presta valve adaptor",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "ball pump needle",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%"
+    },
+    {
+      "keyword": "ironing board hanger wall mount",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%"
+    },
+    {
+      "keyword": "seat covers for dining room chairs",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "small storage box",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%"
+    },
+    {
+      "keyword": "long needle nose pliers",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "necklace making kit",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%"
+    },
+    {
+      "keyword": "clothes folding board",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%"
+    },
+    {
+      "keyword": "marking paint",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%"
+    },
+    {
+      "keyword": "gutter screws",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=6.45%，不严格大于12%"
+    },
+    {
+      "keyword": "dwr spray",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%"
+    },
+    {
+      "keyword": "sky dancer",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%"
+    },
+    {
+      "keyword": "balloon tie tool",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "microwave kiln",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "silver polish for silverware",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%"
+    },
+    {
+      "keyword": "valance clips for blinds",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "agility poles",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%"
+    },
+    {
+      "keyword": "fishing rod repair kit",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%"
+    },
+    {
+      "keyword": "handrail bracket",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "puck lock",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "4x4 post spike",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "referee flags",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=9.00%，不严格大于12%"
+    },
+    {
+      "keyword": "loto locks",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%"
+    },
+    {
+      "keyword": "gate kit",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "property line markers",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "mesh ball bag",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=7.00%，不严格大于12%"
+    },
+    {
+      "keyword": "volleyball cart",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=5.00%，不严格大于12%"
+    },
+    {
+      "keyword": "tent seam sealer",
+      "status": "NOT_QUALIFIED",
+      "reason": "search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "dots for spots",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=2061，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "trail markers",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=1995，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.45%，不严格大于12%"
+    },
+    {
+      "keyword": "soccer bench",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=1927，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=8.24%，不严格大于12%"
+    },
+    {
+      "keyword": "glass cabochons",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=1323，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.02%，不严格大于12%"
+    },
+    {
+      "keyword": "scorecard holder",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=910，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.56%，不严格大于12%"
+    },
+    {
+      "keyword": "tennis score keeper",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=900，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%"
+    },
+    {
+      "keyword": "pickleball court marking kit",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=789，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%"
+    },
+    {
+      "keyword": "soccer poles",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=543，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%"
+    },
+    {
+      "keyword": "portable pickleball court flooring",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=527，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.74%，不严格大于12%"
+    },
+    {
+      "keyword": "jewelers bench",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=304，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.00%，不严格大于12%"
+    },
+    {
+      "keyword": "soccer corner flags",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=247，不严格大于3000"
+    },
+    {
+      "keyword": "dugout organizer baseball",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=223，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%"
+    },
+    {
+      "keyword": "soccer red and yellow cards",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=219，不严格大于3000"
+    },
+    {
+      "keyword": "line up cards softball",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=159，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=4.00%，不严格大于12%"
+    },
+    {
+      "keyword": "football scoreboard",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=149，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%"
+    },
+    {
+      "keyword": "modeling wax",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=125，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=6.00%，不严格大于12%"
+    },
+    {
+      "keyword": "letter and number stamps",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=102，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=2.00%，不严格大于12%"
+    },
+    {
+      "keyword": "football down marker",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=99，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=0.00%，不严格大于12%"
+    },
+    {
+      "keyword": "glassline paint for glass fusing",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=97，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=1.12%，不严格大于12%"
+    },
+    {
+      "keyword": "jewelry anvil",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=92，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.30%，不严格大于12%"
+    },
+    {
+      "keyword": "fused glass molds",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=22，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=3.00%，不严格大于12%"
+    },
+    {
+      "keyword": "texture mats for clay",
+      "status": "NOT_QUALIFIED",
+      "reason": "monthly_search_volume=6，不严格大于3000；search_result_top3_pages_new_product_3m_count_share=5.81%，不严格大于12%"
+    },
+    {
+      "keyword": "waterproof phone pouch",
+      "status": "NOT_ELIGIBLE",
+      "reason": "手机/私人定制/明确节日、季节或年份限定排除；触发词：waterproof phone pouch"
+    },
+    {
+      "keyword": "laundry basket with wheels",
+      "status": "NOT_ELIGIBLE",
+      "reason": "通用收纳篮，无明确差异化证据。"
+    },
+    {
+      "keyword": "drano max gel clog remover",
+      "status": "NOT_ELIGIBLE",
+      "reason": "明确液体/凝胶/溶解剂或杀根用途，成分、运输和分类资料未确认。"
+    },
+    {
+      "keyword": "sondur travel cushion",
+      "status": "NOT_ELIGIBLE",
+      "reason": "普通坐垫，未返回差异化结构证据。"
+    },
+    {
+      "keyword": "bread scoring tool",
+      "status": "NOT_ELIGIBLE",
+      "reason": "常规烘焙割纹工具，未返回区别于标准款的结构/用途证据，按基础厨房工具饱和项排除。"
+    },
+    {
+      "keyword": "egg separator",
+      "status": "NOT_ELIGIBLE",
+      "reason": "常规基础厨房小工具，未返回差异化结构或未满足用途证据。"
+    },
+    {
+      "keyword": "bat necklace",
+      "status": "NOT_ELIGIBLE",
+      "reason": "常规主题首饰，未返回结构/设计差异证据；不因bat一词直接认定节日用品。"
+    },
+    {
+      "keyword": "yeti phone case",
+      "status": "NOT_ELIGIBLE",
+      "reason": "手机/私人定制/明确节日、季节或年份限定排除；触发词：yeti phone case"
+    },
+    {
+      "keyword": "basting brush for cooking",
+      "status": "NOT_ELIGIBLE",
+      "reason": "基础厨房刷具，未返回差异化证据。"
+    },
+    {
+      "keyword": "fantasy football draft board",
+      "status": "NOT_ELIGIBLE",
+      "reason": "用于赛季选秀的专用板，主要购买目的绑定选秀季。"
+    },
+    {
+      "keyword": "costume utility belt",
+      "status": "NOT_ELIGIBLE",
+      "reason": "普通角色服装配饰，未返回材料、适配或构造差异证据，按基础服饰饱和项排除。"
+    },
+    {
+      "keyword": "router box hider",
+      "status": "NOT_ELIGIBLE",
+      "reason": "通用电子设备收纳盒，未返回结构或用途差异证据，命中普通收纳饱和项。"
+    },
+    {
+      "keyword": "paracord tensioner",
+      "status": "NOT_ELIGIBLE",
+      "reason": "普通露营绳索张紧小配件，未返回结构或未满足用途差异证据，命中普通露营附件饱和项。"
+    }
+  ],
+  "files": {
+    "qualified_directions": "E:\\10.5-脚本\\output\\direction-20261030-continued\\qualified-directions.csv",
+    "all_new_directions_and_reasons": "E:\\10.5-脚本\\output\\direction-20261030-continued\\directions-and-reasons.csv",
+    "retained_queried_keywords_and_reasons": "E:\\10.5-脚本\\output\\direction-20261030-continued\\queried-keywords-and-reasons.csv",
+    "import_result": "E:\\10.5-脚本\\output\\direction-20261030-continued\\result.json",
+    "backup": "E:\\10.5-脚本\\output\\direction-20261030-continued\\database-before-import.xlsx"
+  }
+}

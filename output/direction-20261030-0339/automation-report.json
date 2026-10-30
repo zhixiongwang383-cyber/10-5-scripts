@@ -1,0 +1,23 @@
+{
+  "run_time": "2026-10-30T03:39:04+08:00",
+  "rules_version": "5.0",
+  "threshold_override": ">3000 and >12%",
+  "source": "Sorftime US only",
+  "target": 40,
+  "found_numeric_pass": 39,
+  "found_after_history_exclusion_and_rule_screen": 8,
+  "pending_verification": 19,
+  "failed_or_excluded": 13,
+  "imported_new_rows": 40,
+  "skipped_history_or_non_importable": "见queried-keywords.txt；未进入40条导入集",
+  "queried_scope_file": "E:\\10.5-脚本\\output\\direction-20261030-0339\\queried-keywords.txt",
+  "preview_file": "E:\\10.5-脚本\\output\\direction-20261030-0339\\preview.json",
+  "result_file": "E:\\10.5-脚本\\output\\direction-20261030-0339\\result.json",
+  "notes": [
+    "未调用新品销售占比、P1价格、P1同形态、评分竞争、搜索趋势。",
+    "新品数占比保留Sorftime原字段；F/K使用本轮批次闭合时间，单条请求时刻未由接口返回。",
+    "达到40个通过查重、排除和两项硬条件的目标未完成；当前通过数值门槛且未命中排除/历史的方向为8条，剩余32条。",
+    "数据库写入共享查重数据库序号1491-1530；产品库_ASIN模板未改。"
+  ],
+  "sha256": "f7f961ac0d38aaa08ca15c1092823e52807f1f8c6bcffc15e4ca0d807ec7882d"
+}

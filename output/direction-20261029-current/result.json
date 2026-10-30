@@ -1,0 +1,1399 @@
+{
+  "database": "E:\\10.5-脚本\\shared-direction-database-us-working.xlsx",
+  "input": "E:\\10.5-脚本\\output\\direction-20261029-current\\final-records.json",
+  "input_sha256": "cc5a1a290168c05924dc268f4b038ebbac69b092e6cedadbfe3b80145eaddb7f",
+  "source_call_requirement": "actual Sorftime US result with attributable time; supplied final records reviewed by parent",
+  "preview_time": "2026-10-29T22:51:33.064175+08:00",
+  "rolling_cutoff": "2026-10-28T22:51:33.064175+08:00",
+  "database_sha256_before": "c0bdb8bef89fdbac1de65a9555d7f87e646c7d6f8bb5921cc6f4f2a02cb008d7",
+  "source_rows": 38,
+  "preview": [
+    {
+      "候选编号": [
+        1
+      ],
+      "导入动作": "新增",
+      "标准方向键": "crinkle cutter | crinkle vegetable cutting tool",
+      "方向原词": "crinkle cutter knife",
+      "中文翻译": "波浪切菜刀",
+      "调用时间": "2026-10-29T22:23:47.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=8636; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        2
+      ],
+      "导入动作": "新增",
+      "标准方向键": "egg cracker tool | manual egg cracker",
+      "方向原词": "egg cracker tool",
+      "中文翻译": "手动蛋壳敲裂工具",
+      "调用时间": "2026-10-29T22:23:47.931000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=22508; search_result_top3_pages_new_product_3m_count_share=15.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        3
+      ],
+      "导入动作": "新增",
+      "标准方向键": "magnetic microwave splatter cover | reusable microwave cover",
+      "方向原词": "magnetic microwave splatter cover",
+      "中文翻译": "磁吸微波炉防溅罩",
+      "调用时间": "2026-10-29T22:19:16.930000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=33133; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        4
+      ],
+      "导入动作": "新增",
+      "标准方向键": "plastic bowl covers | reusable plastic bowl cover set",
+      "方向原词": "plastic bowl covers",
+      "中文翻译": "塑料碗盖套装",
+      "调用时间": "2026-10-29T22:19:16.930000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=30924; search_result_top3_pages_new_product_3m_count_share=29.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "stretch food covers | reusable stretch bowl and food covers",
+      "方向原词": "food covers stretch reusable",
+      "中文翻译": "可重复使用伸缩食物罩",
+      "调用时间": "2026-10-29T22:19:16.931000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=27526; search_result_top3_pages_new_product_3m_count_share=31.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第841行：stretch food covers | stretch food covers；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        6
+      ],
+      "导入动作": "新增",
+      "标准方向键": "silicone microwave splatter cover | reusable silicone microwave cover",
+      "方向原词": "silicone microwave splatter cover",
+      "中文翻译": "硅胶微波炉防溅罩",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=19700; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        7
+      ],
+      "导入动作": "新增",
+      "标准方向键": "silicone stretch lids | flexible bowl lids",
+      "方向原词": "silicone stretch lids",
+      "中文翻译": "硅胶伸缩碗盖",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=18270; search_result_top3_pages_new_product_3m_count_share=15.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        8
+      ],
+      "导入动作": "新增",
+      "标准方向键": "silicone bowl covers | silicone bowl cover set",
+      "方向原词": "silicone bowl covers",
+      "中文翻译": "硅胶碗盖套装",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=13036; search_result_top3_pages_new_product_3m_count_share=21.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        9
+      ],
+      "导入动作": "新增",
+      "标准方向键": "tumbler knife sharpener | tumbler style knife sharpener",
+      "方向原词": "tumbler knife sharpener",
+      "中文翻译": "滚筒式磨刀器",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=44343; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        10
+      ],
+      "导入动作": "新增",
+      "标准方向键": "quail egg peeler | manual quail egg peeling tool",
+      "方向原词": "quail egg peeler",
+      "中文翻译": "鹌鹑蛋剥壳器",
+      "调用时间": "2026-10-29T22:21:50.404000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=4281; search_result_top3_pages_new_product_3m_count_share=13.54%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        11
+      ],
+      "导入动作": "新增",
+      "标准方向键": "spoon and lid holder | combined stovetop spoon and lid rest",
+      "方向原词": "spoon and lid holder",
+      "中文翻译": "汤勺和锅盖组合支架",
+      "调用时间": "2026-10-29T22:21:50.406000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=25620; search_result_top3_pages_new_product_3m_count_share=48.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        12
+      ],
+      "导入动作": "新增",
+      "标准方向键": "spoon holder | stovetop spoon rest",
+      "方向原词": "spoon holder for stove",
+      "中文翻译": "炉灶旁汤勺架",
+      "调用时间": "2026-10-29T22:21:50.406000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=30340; search_result_top3_pages_new_product_3m_count_share=13.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        13
+      ],
+      "导入动作": "新增",
+      "标准方向键": "spoon rest | countertop spoon rest",
+      "方向原词": "spoon rest for kitchen counter",
+      "中文翻译": "台面汤勺架",
+      "调用时间": "2026-10-29T22:21:50.406000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=25581; search_result_top3_pages_new_product_3m_count_share=13.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        14
+      ],
+      "导入动作": "新增",
+      "标准方向键": "stainless steel spoon and lid holder | combined holder",
+      "方向原词": "stainless steel spoon and lid holder",
+      "中文翻译": "不锈钢汤勺锅盖组合架",
+      "调用时间": "2026-10-29T22:21:50.406000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=24704; search_result_top3_pages_new_product_3m_count_share=58.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        15
+      ],
+      "导入动作": "新增",
+      "标准方向键": "stainless steel spoon rest | countertop spoon rest",
+      "方向原词": "stainless steel spoon rest",
+      "中文翻译": "不锈钢汤勺架",
+      "调用时间": "2026-10-29T22:21:50.406000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=15291; search_result_top3_pages_new_product_3m_count_share=38.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "glass microwave splatter cover | glass microwave cover",
+      "方向原词": "microwave splatter cover glass",
+      "中文翻译": "玻璃微波炉防溅罩",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=19339; search_result_top3_pages_new_product_3m_count_share=17.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：glass microwave splatter cover",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        17
+      ],
+      "导入动作": "新增",
+      "标准方向键": "plastic food covers | plastic food cover set",
+      "方向原词": "plastic food covers",
+      "中文翻译": "塑料食物罩套装",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=14562; search_result_top3_pages_new_product_3m_count_share=13.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        18
+      ],
+      "导入动作": "新增",
+      "标准方向键": "mahjong card holder | holder for mahjong cards",
+      "方向原词": "mahjong card holder",
+      "中文翻译": "麻将牌收纳架",
+      "调用时间": "2026-10-29T22:28:55.323000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=46855; search_result_top3_pages_new_product_3m_count_share=19.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        19
+      ],
+      "导入动作": "新增",
+      "标准方向键": "automatic can opener | countertop electric can opener",
+      "方向原词": "automatic can opener",
+      "中文翻译": "自动开罐器",
+      "调用时间": "2026-10-29T22:07:03.753000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=31948; search_result_top3_pages_new_product_3m_count_share=21.00%；两项数值门槛通过，但电动/电池结构与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        20
+      ],
+      "导入动作": "新增",
+      "标准方向键": "electric can opener for seniors | assisted electric can opener",
+      "方向原词": "electric can opener for seniors",
+      "中文翻译": "老年人电动开罐器",
+      "调用时间": "2026-10-29T22:07:03.754000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=24505; search_result_top3_pages_new_product_3m_count_share=22.00%；两项数值门槛通过，但电动/电池结构与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        21
+      ],
+      "导入动作": "新增",
+      "标准方向键": "rechargeable can opener | rechargeable electric can opener",
+      "方向原词": "rechargeable can opener",
+      "中文翻译": "可充电电动开罐器",
+      "调用时间": "2026-10-29T22:07:03.753000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=9170; search_result_top3_pages_new_product_3m_count_share=20.00%；两项数值门槛通过，但电池、运输与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        22
+      ],
+      "导入动作": "新增",
+      "标准方向键": "electric knife sharpener | powered knife sharpener",
+      "方向原词": "electric knife sharpener",
+      "中文翻译": "电动磨刀器",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=94850; search_result_top3_pages_new_product_3m_count_share=13.00%；两项数值门槛通过，但电机/电源结构与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        23
+      ],
+      "导入动作": "新增",
+      "标准方向键": "food warmer mat | electric food warming mat",
+      "方向原词": "food warmer mat",
+      "中文翻译": "食物保温加热垫",
+      "调用时间": "2026-10-29T22:19:16.931000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=20176; search_result_top3_pages_new_product_3m_count_share=31.25%；两项数值门槛通过，但加热/电气结构及防火资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        24
+      ],
+      "导入动作": "新增",
+      "标准方向键": "magic butter machine | countertop butter maker",
+      "方向原词": "magic butter machine",
+      "中文翻译": "黄油制作机",
+      "调用时间": "2026-10-29T22:23:47.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=7059; search_result_top3_pages_new_product_3m_count_share=24.29%；两项数值门槛通过，但带电设备结构及食品接触合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        25
+      ],
+      "导入动作": "新增",
+      "标准方向键": "iron fish for cooking | cast iron cooking ingot",
+      "方向原词": "iron fish for cooking",
+      "中文翻译": "烹饪铸铁鱼",
+      "调用时间": "2026-10-29T22:23:47.931000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=51151; search_result_top3_pages_new_product_3m_count_share=12.16%；两项数值门槛通过，但食品接触材质与健康宣称边界未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        26
+      ],
+      "导入动作": "新增",
+      "标准方向键": "bat repellent | bat deterrent product",
+      "方向原词": "bat repellent",
+      "中文翻译": "蝙蝠驱避产品",
+      "调用时间": "2026-10-29T22:28:55.322000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=13091; search_result_top3_pages_new_product_3m_count_share=30.00%；驱避/杀虫类声明可能触发EPA/FIFRA，不能按普通家居品导入；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        27
+      ],
+      "导入动作": "新增",
+      "标准方向键": "tree hanging halloween decorations | halloween tree decor",
+      "方向原词": "tree hanging halloween decorations",
+      "中文翻译": "万圣节树上装饰",
+      "调用时间": "2026-10-29T22:28:55.322000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=14139; search_result_top3_pages_new_product_3m_count_share=16.00%；明显节日限定方向；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        28
+      ],
+      "导入动作": "新增",
+      "标准方向键": "adult eeyore costume | character costume",
+      "方向原词": "adult eeyore costume",
+      "中文翻译": "角色成人服装",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=13408; search_result_top3_pages_new_product_3m_count_share=14.00%；传统服装/角色服装及品牌形态排除；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        29
+      ],
+      "导入动作": "新增",
+      "标准方向键": "halloween window decal | seasonal window decal",
+      "方向原词": "halloween window decal",
+      "中文翻译": "万圣节窗贴",
+      "调用时间": "2026-10-29T22:00:34.597000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=3479; search_result_top3_pages_new_product_3m_count_share=15.00%；明显节日限定方向；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        30
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "caydo electric knitting machine | branded knitting machine",
+      "方向原词": "caydo electric knitting machine",
+      "中文翻译": "Caydo电动编织机",
+      "调用时间": "2026-10-29T22:13:32.832000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=13005; search_result_top3_pages_new_product_3m_count_share=16.00%；品牌/型号词，不能据此建立无品牌方向；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：caydo electric knitting machine",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        31
+      ],
+      "导入动作": "新增",
+      "标准方向键": "topps football cards | branded sports cards",
+      "方向原词": "topps football cards",
+      "中文翻译": "Topps橄榄球卡",
+      "调用时间": "2026-10-29T22:28:55.323000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=49707; search_result_top3_pages_new_product_3m_count_share=15.00%；品牌词/收藏品品牌形态；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        32
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "mahjong cards 2026 | dated mahjong cards",
+      "方向原词": "mahjong cards 2026",
+      "中文翻译": "2026麻将牌",
+      "调用时间": "2026-10-29T22:28:55.323000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=165153; search_result_top3_pages_new_product_3m_count_share=16.00%；年份限定方向；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：mahjong cards 2026",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        33
+      ],
+      "导入动作": "新增",
+      "标准方向键": "carpe | unclear product form",
+      "方向原词": "carpe",
+      "中文翻译": "carpe宽词",
+      "调用时间": "2026-10-29T21:58:27.335000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=196813; search_result_top3_pages_new_product_3m_count_share=13.00%；原词无法可靠确认具体产品形态；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        34
+      ],
+      "导入动作": "新增",
+      "标准方向键": "area rug | generic rug",
+      "方向原词": "rug",
+      "中文翻译": "普通地毯",
+      "调用时间": "2026-10-29T21:59:44.859000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=832157; search_result_top3_pages_new_product_3m_count_share=2.00%；新品数占比明确低于12%，且为宽泛同质化地毯；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        35
+      ],
+      "导入动作": "新增",
+      "标准方向键": "room decor | unclear decor form",
+      "方向原词": "room decor",
+      "中文翻译": "房间装饰宽词",
+      "调用时间": "2026-10-29T21:58:27.334000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=779989; search_result_top3_pages_new_product_3m_count_share=0.00%；新品数占比=0，且原词未确认具体产品形态；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "数据库及历史调研未精确命中；明显同义由最终清单审核",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        36
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "home decor | unclear decor form",
+      "方向原词": "home decor",
+      "中文翻译": "家居装饰宽词",
+      "调用时间": "2026-10-29T21:59:44.859000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=756890; search_result_top3_pages_new_product_3m_count_share=0.00%；新品数占比=0，且原词未确认具体产品形态；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：home decor",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        37
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "outdoor rug | generic outdoor rug",
+      "方向原词": "outdoor rug",
+      "中文翻译": "户外地毯",
+      "调用时间": "2026-10-29T21:58:27.334000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=387023; search_result_top3_pages_new_product_3m_count_share=2.00%；新品数占比明确低于12%，且为宽泛同质化地毯；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：outdoor rug",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        38
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "bunk bed | children bed form",
+      "方向原词": "bunk bed",
+      "中文翻译": "双层床",
+      "调用时间": "2026-10-29T18:10:13.613000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=174695; search_result_top3_pages_new_product_3m_count_share=11.00%；新品数占比明确低于12%，并涉及儿童家具安全复核；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：bunk bed",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    }
+  ],
+  "new_direction_count": 31,
+  "updated": 0,
+  "skipped_count": 7,
+  "non_importable_count": 0,
+  "skipped": [
+    {
+      "候选编号": [
+        5
+      ],
+      "导入动作": "已存在",
+      "标准方向键": "stretch food covers | reusable stretch bowl and food covers",
+      "方向原词": "food covers stretch reusable",
+      "中文翻译": "可重复使用伸缩食物罩",
+      "调用时间": "2026-10-29T22:19:16.931000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=27526; search_result_top3_pages_new_product_3m_count_share=31.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "命中数据库第841行：stretch food covers | stretch food covers；跳过、不更新",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        16
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "glass microwave splatter cover | glass microwave cover",
+      "方向原词": "microwave splatter cover glass",
+      "中文翻译": "玻璃微波炉防溅罩",
+      "调用时间": "2026-10-29T22:19:16.932000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=19339; search_result_top3_pages_new_product_3m_count_share=17.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run",
+      "复查状态": "待复核",
+      "重复检查": "命中历史调研词：glass microwave splatter cover",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        30
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "caydo electric knitting machine | branded knitting machine",
+      "方向原词": "caydo electric knitting machine",
+      "中文翻译": "Caydo电动编织机",
+      "调用时间": "2026-10-29T22:13:32.832000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=13005; search_result_top3_pages_new_product_3m_count_share=16.00%；品牌/型号词，不能据此建立无品牌方向；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：caydo electric knitting machine",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        32
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "mahjong cards 2026 | dated mahjong cards",
+      "方向原词": "mahjong cards 2026",
+      "中文翻译": "2026麻将牌",
+      "调用时间": "2026-10-29T22:28:55.323000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=165153; search_result_top3_pages_new_product_3m_count_share=16.00%；年份限定方向；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：mahjong cards 2026",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        36
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "home decor | unclear decor form",
+      "方向原词": "home decor",
+      "中文翻译": "家居装饰宽词",
+      "调用时间": "2026-10-29T21:59:44.859000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=756890; search_result_top3_pages_new_product_3m_count_share=0.00%；新品数占比=0，且原词未确认具体产品形态；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：home decor",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        37
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "outdoor rug | generic outdoor rug",
+      "方向原词": "outdoor rug",
+      "中文翻译": "户外地毯",
+      "调用时间": "2026-10-29T21:58:27.334000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=387023; search_result_top3_pages_new_product_3m_count_share=2.00%；新品数占比明确低于12%，且为宽泛同质化地毯；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：outdoor rug",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    },
+    {
+      "候选编号": [
+        38
+      ],
+      "导入动作": "历史已研究",
+      "标准方向键": "bunk bed | children bed form",
+      "方向原词": "bunk bed",
+      "中文翻译": "双层床",
+      "调用时间": "2026-10-29T18:10:13.613000+08:00",
+      "来源技能/脚本": "direction-selection V5.0",
+      "最近结果": "monthly_search_volume=174695; search_result_top3_pages_new_product_3m_count_share=11.00%；新品数占比明确低于12%，并涉及儿童家具安全复核；暂停字段=not_run",
+      "复查状态": "避雷",
+      "重复检查": "历史调研词命中：bunk bed",
+      "导入摘要": "保留两项原字段与来源；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%"
+    }
+  ],
+  "non_importable": [],
+  "records": [
+    {
+      "candidate_ids": [
+        1
+      ],
+      "row": 1466,
+      "serial": 1460,
+      "keyword": "crinkle cutter knife",
+      "direction_key": "crinkle cutter | crinkle vegetable cutting tool",
+      "values": [
+        1460,
+        "crinkle cutter | crinkle vegetable cutting tool",
+        "crinkle cutter knife",
+        "波浪切菜刀",
+        "2026-10-29 22:23:47.932000",
+        "2026-10-29 22:23:47.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"8636\"; search_result_top3_pages_new_product_3m_count_share=\"14.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=8636; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:23:47.932000+08:00；path=Kitchen & Dining / Kitchen Utensils / Cook's Tool & Gadget Sets；node_id=760354；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        2
+      ],
+      "row": 1467,
+      "serial": 1461,
+      "keyword": "egg cracker tool",
+      "direction_key": "egg cracker tool | manual egg cracker",
+      "values": [
+        1461,
+        "egg cracker tool | manual egg cracker",
+        "egg cracker tool",
+        "手动蛋壳敲裂工具",
+        "2026-10-29 22:23:47.931000",
+        "2026-10-29 22:23:47.931000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"22508\"; search_result_top3_pages_new_product_3m_count_share=\"15.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=22508; search_result_top3_pages_new_product_3m_count_share=15.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:23:47.931000+08:00；path=Kitchen & Dining / Kitchen Utensils / Cook's Tool & Gadget Sets；node_id=760354；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        3
+      ],
+      "row": 1468,
+      "serial": 1462,
+      "keyword": "magnetic microwave splatter cover",
+      "direction_key": "magnetic microwave splatter cover | reusable microwave cover",
+      "values": [
+        1462,
+        "magnetic microwave splatter cover | reusable microwave cover",
+        "magnetic microwave splatter cover",
+        "磁吸微波炉防溅罩",
+        "2026-10-29 22:19:16.930000",
+        "2026-10-29 22:19:16.930000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"33133\"; search_result_top3_pages_new_product_3m_count_share=\"14.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=33133; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.930000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        4
+      ],
+      "row": 1469,
+      "serial": 1463,
+      "keyword": "plastic bowl covers",
+      "direction_key": "plastic bowl covers | reusable plastic bowl cover set",
+      "values": [
+        1463,
+        "plastic bowl covers | reusable plastic bowl cover set",
+        "plastic bowl covers",
+        "塑料碗盖套装",
+        "2026-10-29 22:19:16.930000",
+        "2026-10-29 22:19:16.930000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"30924\"; search_result_top3_pages_new_product_3m_count_share=\"29.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=30924; search_result_top3_pages_new_product_3m_count_share=29.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.930000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        6
+      ],
+      "row": 1470,
+      "serial": 1464,
+      "keyword": "silicone microwave splatter cover",
+      "direction_key": "silicone microwave splatter cover | reusable silicone microwave cover",
+      "values": [
+        1464,
+        "silicone microwave splatter cover | reusable silicone microwave cover",
+        "silicone microwave splatter cover",
+        "硅胶微波炉防溅罩",
+        "2026-10-29 22:19:16.932000",
+        "2026-10-29 22:19:16.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"19700\"; search_result_top3_pages_new_product_3m_count_share=\"14.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=19700; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.932000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        7
+      ],
+      "row": 1471,
+      "serial": 1465,
+      "keyword": "silicone stretch lids",
+      "direction_key": "silicone stretch lids | flexible bowl lids",
+      "values": [
+        1465,
+        "silicone stretch lids | flexible bowl lids",
+        "silicone stretch lids",
+        "硅胶伸缩碗盖",
+        "2026-10-29 22:19:16.932000",
+        "2026-10-29 22:19:16.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"18270\"; search_result_top3_pages_new_product_3m_count_share=\"15.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=18270; search_result_top3_pages_new_product_3m_count_share=15.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.932000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        8
+      ],
+      "row": 1472,
+      "serial": 1466,
+      "keyword": "silicone bowl covers",
+      "direction_key": "silicone bowl covers | silicone bowl cover set",
+      "values": [
+        1466,
+        "silicone bowl covers | silicone bowl cover set",
+        "silicone bowl covers",
+        "硅胶碗盖套装",
+        "2026-10-29 22:19:16.932000",
+        "2026-10-29 22:19:16.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"13036\"; search_result_top3_pages_new_product_3m_count_share=\"21.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=13036; search_result_top3_pages_new_product_3m_count_share=21.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.932000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        9
+      ],
+      "row": 1473,
+      "serial": 1467,
+      "keyword": "tumbler knife sharpener",
+      "direction_key": "tumbler knife sharpener | tumbler style knife sharpener",
+      "values": [
+        1467,
+        "tumbler knife sharpener | tumbler style knife sharpener",
+        "tumbler knife sharpener",
+        "滚筒式磨刀器",
+        "2026-10-29 22:19:16.932000",
+        "2026-10-29 22:19:16.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"44343\"; search_result_top3_pages_new_product_3m_count_share=\"14.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=44343; search_result_top3_pages_new_product_3m_count_share=14.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.932000+08:00；path=Kitchen & Dining / Kitchen Utensils / Knife Sharpeners；node_id=289867；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        10
+      ],
+      "row": 1474,
+      "serial": 1468,
+      "keyword": "quail egg peeler",
+      "direction_key": "quail egg peeler | manual quail egg peeling tool",
+      "values": [
+        1468,
+        "quail egg peeler | manual quail egg peeling tool",
+        "quail egg peeler",
+        "鹌鹑蛋剥壳器",
+        "2026-10-29 22:21:50.404000",
+        "2026-10-29 22:21:50.404000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"4281\"; search_result_top3_pages_new_product_3m_count_share=\"13.54\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=4281; search_result_top3_pages_new_product_3m_count_share=13.54%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:21:50.404000+08:00；path=Kitchen & Dining / Kitchen Utensils / Kitchen Shears；node_id=289860；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        11
+      ],
+      "row": 1475,
+      "serial": 1469,
+      "keyword": "spoon and lid holder",
+      "direction_key": "spoon and lid holder | combined stovetop spoon and lid rest",
+      "values": [
+        1469,
+        "spoon and lid holder | combined stovetop spoon and lid rest",
+        "spoon and lid holder",
+        "汤勺和锅盖组合支架",
+        "2026-10-29 22:21:50.406000",
+        "2026-10-29 22:21:50.406000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"25620\"; search_result_top3_pages_new_product_3m_count_share=\"48.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=25620; search_result_top3_pages_new_product_3m_count_share=48.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:21:50.406000+08:00；path=Kitchen & Dining / Kitchen Utensils / Spoon Rests；node_id=289770；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        12
+      ],
+      "row": 1476,
+      "serial": 1470,
+      "keyword": "spoon holder for stove",
+      "direction_key": "spoon holder | stovetop spoon rest",
+      "values": [
+        1470,
+        "spoon holder | stovetop spoon rest",
+        "spoon holder for stove",
+        "炉灶旁汤勺架",
+        "2026-10-29 22:21:50.406000",
+        "2026-10-29 22:21:50.406000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"30340\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=30340; search_result_top3_pages_new_product_3m_count_share=13.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:21:50.406000+08:00；path=Kitchen & Dining / Kitchen Utensils / Spoon Rests；node_id=289770；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        13
+      ],
+      "row": 1477,
+      "serial": 1471,
+      "keyword": "spoon rest for kitchen counter",
+      "direction_key": "spoon rest | countertop spoon rest",
+      "values": [
+        1471,
+        "spoon rest | countertop spoon rest",
+        "spoon rest for kitchen counter",
+        "台面汤勺架",
+        "2026-10-29 22:21:50.406000",
+        "2026-10-29 22:21:50.406000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"25581\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=25581; search_result_top3_pages_new_product_3m_count_share=13.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:21:50.406000+08:00；path=Kitchen & Dining / Kitchen Utensils / Spoon Rests；node_id=289770；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        14
+      ],
+      "row": 1478,
+      "serial": 1472,
+      "keyword": "stainless steel spoon and lid holder",
+      "direction_key": "stainless steel spoon and lid holder | combined holder",
+      "values": [
+        1472,
+        "stainless steel spoon and lid holder | combined holder",
+        "stainless steel spoon and lid holder",
+        "不锈钢汤勺锅盖组合架",
+        "2026-10-29 22:21:50.406000",
+        "2026-10-29 22:21:50.406000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"24704\"; search_result_top3_pages_new_product_3m_count_share=\"58.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=24704; search_result_top3_pages_new_product_3m_count_share=58.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:21:50.406000+08:00；path=Kitchen & Dining / Kitchen Utensils / Spoon Rests；node_id=289770；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        15
+      ],
+      "row": 1479,
+      "serial": 1473,
+      "keyword": "stainless steel spoon rest",
+      "direction_key": "stainless steel spoon rest | countertop spoon rest",
+      "values": [
+        1473,
+        "stainless steel spoon rest | countertop spoon rest",
+        "stainless steel spoon rest",
+        "不锈钢汤勺架",
+        "2026-10-29 22:21:50.406000",
+        "2026-10-29 22:21:50.406000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"15291\"; search_result_top3_pages_new_product_3m_count_share=\"38.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=15291; search_result_top3_pages_new_product_3m_count_share=38.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:21:50.406000+08:00；path=Kitchen & Dining / Kitchen Utensils / Spoon Rests；node_id=289770；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        17
+      ],
+      "row": 1480,
+      "serial": 1474,
+      "keyword": "plastic food covers",
+      "direction_key": "plastic food covers | plastic food cover set",
+      "values": [
+        1474,
+        "plastic food covers | plastic food cover set",
+        "plastic food covers",
+        "塑料食物罩套装",
+        "2026-10-29 22:19:16.932000",
+        "2026-10-29 22:19:16.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"14562\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=14562; search_result_top3_pages_new_product_3m_count_share=13.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.932000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        18
+      ],
+      "row": 1481,
+      "serial": 1475,
+      "keyword": "mahjong card holder",
+      "direction_key": "mahjong card holder | holder for mahjong cards",
+      "values": [
+        1475,
+        "mahjong card holder | holder for mahjong cards",
+        "mahjong card holder",
+        "麻将牌收纳架",
+        "2026-10-29 22:28:55.323000",
+        "2026-10-29 22:28:55.323000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"46855\"; search_result_top3_pages_new_product_3m_count_share=\"19.00\"; 状态=EXCELLENT_CASE — 规则筛选达标，待复核",
+        "待复核",
+        "monthly_search_volume=46855; search_result_top3_pages_new_product_3m_count_share=19.00%；两项本轮覆盖门槛>3000且>12%通过；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:28:55.323000+08:00；path=Sports & Outdoors / Memorabilia Display / Collectible Card Protective Sleeves；node_id=5374109011；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        19
+      ],
+      "row": 1482,
+      "serial": 1476,
+      "keyword": "automatic can opener",
+      "direction_key": "automatic can opener | countertop electric can opener",
+      "values": [
+        1476,
+        "automatic can opener | countertop electric can opener",
+        "automatic can opener",
+        "自动开罐器",
+        "2026-10-29 22:07:03.753000",
+        "2026-10-29 22:07:03.753000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"31948\"; search_result_top3_pages_new_product_3m_count_share=\"21.00\"; 状态=REVIEW",
+        "待复核",
+        "monthly_search_volume=31948; search_result_top3_pages_new_product_3m_count_share=21.00%；两项数值门槛通过，但电动/电池结构与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:07:03.753000+08:00；path=Kitchen & Dining / Can Openers / Electric Can Openers；node_id=289756；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        20
+      ],
+      "row": 1483,
+      "serial": 1477,
+      "keyword": "electric can opener for seniors",
+      "direction_key": "electric can opener for seniors | assisted electric can opener",
+      "values": [
+        1477,
+        "electric can opener for seniors | assisted electric can opener",
+        "electric can opener for seniors",
+        "老年人电动开罐器",
+        "2026-10-29 22:07:03.754000",
+        "2026-10-29 22:07:03.754000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"24505\"; search_result_top3_pages_new_product_3m_count_share=\"22.00\"; 状态=REVIEW",
+        "待复核",
+        "monthly_search_volume=24505; search_result_top3_pages_new_product_3m_count_share=22.00%；两项数值门槛通过，但电动/电池结构与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:07:03.754000+08:00；path=Kitchen & Dining / Can Openers / Manual Can Openers；node_id=289757；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        21
+      ],
+      "row": 1484,
+      "serial": 1478,
+      "keyword": "rechargeable can opener",
+      "direction_key": "rechargeable can opener | rechargeable electric can opener",
+      "values": [
+        1478,
+        "rechargeable can opener | rechargeable electric can opener",
+        "rechargeable can opener",
+        "可充电电动开罐器",
+        "2026-10-29 22:07:03.753000",
+        "2026-10-29 22:07:03.753000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"9170\"; search_result_top3_pages_new_product_3m_count_share=\"20.00\"; 状态=REVIEW",
+        "待复核",
+        "monthly_search_volume=9170; search_result_top3_pages_new_product_3m_count_share=20.00%；两项数值门槛通过，但电池、运输与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:07:03.753000+08:00；path=Kitchen & Dining / Can Openers / Electric Can Openers；node_id=289756；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        22
+      ],
+      "row": 1485,
+      "serial": 1479,
+      "keyword": "electric knife sharpener",
+      "direction_key": "electric knife sharpener | powered knife sharpener",
+      "values": [
+        1479,
+        "electric knife sharpener | powered knife sharpener",
+        "electric knife sharpener",
+        "电动磨刀器",
+        "2026-10-29 22:19:16.932000",
+        "2026-10-29 22:19:16.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"94850\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=REVIEW",
+        "待复核",
+        "monthly_search_volume=94850; search_result_top3_pages_new_product_3m_count_share=13.00%；两项数值门槛通过，但电机/电源结构与电气合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.932000+08:00；path=Kitchen & Dining / Kitchen Utensils / Knife Sharpeners；node_id=289867；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        23
+      ],
+      "row": 1486,
+      "serial": 1480,
+      "keyword": "food warmer mat",
+      "direction_key": "food warmer mat | electric food warming mat",
+      "values": [
+        1480,
+        "food warmer mat | electric food warming mat",
+        "food warmer mat",
+        "食物保温加热垫",
+        "2026-10-29 22:19:16.931000",
+        "2026-10-29 22:19:16.931000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"20176\"; search_result_top3_pages_new_product_3m_count_share=\"31.25\"; 状态=REVIEW",
+        "待复核",
+        "monthly_search_volume=20176; search_result_top3_pages_new_product_3m_count_share=31.25%；两项数值门槛通过，但加热/电气结构及防火资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.931000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        24
+      ],
+      "row": 1487,
+      "serial": 1481,
+      "keyword": "magic butter machine",
+      "direction_key": "magic butter machine | countertop butter maker",
+      "values": [
+        1481,
+        "magic butter machine | countertop butter maker",
+        "magic butter machine",
+        "黄油制作机",
+        "2026-10-29 22:23:47.932000",
+        "2026-10-29 22:23:47.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"7059\"; search_result_top3_pages_new_product_3m_count_share=\"24.29\"; 状态=REVIEW",
+        "待复核",
+        "monthly_search_volume=7059; search_result_top3_pages_new_product_3m_count_share=24.29%；两项数值门槛通过，但带电设备结构及食品接触合规资料未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:23:47.932000+08:00；path=Kitchen & Dining / Kitchen Utensils / Cook's Tool & Gadget Sets；node_id=760354；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        25
+      ],
+      "row": 1488,
+      "serial": 1482,
+      "keyword": "iron fish for cooking",
+      "direction_key": "iron fish for cooking | cast iron cooking ingot",
+      "values": [
+        1482,
+        "iron fish for cooking | cast iron cooking ingot",
+        "iron fish for cooking",
+        "烹饪铸铁鱼",
+        "2026-10-29 22:23:47.931000",
+        "2026-10-29 22:23:47.931000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"51151\"; search_result_top3_pages_new_product_3m_count_share=\"12.16\"; 状态=REVIEW",
+        "待复核",
+        "monthly_search_volume=51151; search_result_top3_pages_new_product_3m_count_share=12.16%；两项数值门槛通过，但食品接触材质与健康宣称边界未返回，待核实；新品销售占比、P1、同形态、评分竞争、搜索趋势=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:23:47.931000+08:00；path=Kitchen & Dining / Kitchen Utensils / Cook's Tool & Gadget Sets；node_id=760354；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        26
+      ],
+      "row": 1489,
+      "serial": 1483,
+      "keyword": "bat repellent",
+      "direction_key": "bat repellent | bat deterrent product",
+      "values": [
+        1483,
+        "bat repellent | bat deterrent product",
+        "bat repellent",
+        "蝙蝠驱避产品",
+        "2026-10-29 22:28:55.322000",
+        "2026-10-29 22:28:55.322000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"13091\"; search_result_top3_pages_new_product_3m_count_share=\"30.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "monthly_search_volume=13091; search_result_top3_pages_new_product_3m_count_share=30.00%；驱避/杀虫类声明可能触发EPA/FIFRA，不能按普通家居品导入；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:28:55.322000+08:00；path=Patio, Lawn & Garden / Backyard Birding / Bat Supplies；node_id=3480654011；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        27
+      ],
+      "row": 1490,
+      "serial": 1484,
+      "keyword": "tree hanging halloween decorations",
+      "direction_key": "tree hanging halloween decorations | halloween tree decor",
+      "values": [
+        1484,
+        "tree hanging halloween decorations | halloween tree decor",
+        "tree hanging halloween decorations",
+        "万圣节树上装饰",
+        "2026-10-29 22:28:55.322000",
+        "2026-10-29 22:28:55.322000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"14139\"; search_result_top3_pages_new_product_3m_count_share=\"16.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "monthly_search_volume=14139; search_result_top3_pages_new_product_3m_count_share=16.00%；明显节日限定方向；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:28:55.322000+08:00；path=Patio, Lawn & Garden / Backyard Birding / Bat Supplies；node_id=3480654011；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        28
+      ],
+      "row": 1491,
+      "serial": 1485,
+      "keyword": "adult eeyore costume",
+      "direction_key": "adult eeyore costume | character costume",
+      "values": [
+        1485,
+        "adult eeyore costume | character costume",
+        "adult eeyore costume",
+        "角色成人服装",
+        "2026-10-29 22:19:16.932000",
+        "2026-10-29 22:19:16.932000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"13408\"; search_result_top3_pages_new_product_3m_count_share=\"14.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "monthly_search_volume=13408; search_result_top3_pages_new_product_3m_count_share=14.00%；传统服装/角色服装及品牌形态排除；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:19:16.932000+08:00；path=Kitchen & Dining / Cookware / Cookware & Bakeware Lids；node_id=289823；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        29
+      ],
+      "row": 1492,
+      "serial": 1486,
+      "keyword": "halloween window decal",
+      "direction_key": "halloween window decal | seasonal window decal",
+      "values": [
+        1486,
+        "halloween window decal | seasonal window decal",
+        "halloween window decal",
+        "万圣节窗贴",
+        "2026-10-29 22:00:34.597000",
+        "2026-10-29 22:00:34.597000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"3479\"; search_result_top3_pages_new_product_3m_count_share=\"15.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "monthly_search_volume=3479; search_result_top3_pages_new_product_3m_count_share=15.00%；明显节日限定方向；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:00:34.597000+08:00；path=Home Decor / Window Treatments / Window Treatment Sets；node_id=3736121；page=3；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        31
+      ],
+      "row": 1493,
+      "serial": 1487,
+      "keyword": "topps football cards",
+      "direction_key": "topps football cards | branded sports cards",
+      "values": [
+        1487,
+        "topps football cards | branded sports cards",
+        "topps football cards",
+        "Topps橄榄球卡",
+        "2026-10-29 22:28:55.323000",
+        "2026-10-29 22:28:55.323000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"49707\"; search_result_top3_pages_new_product_3m_count_share=\"15.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "monthly_search_volume=49707; search_result_top3_pages_new_product_3m_count_share=15.00%；品牌词/收藏品品牌形态；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T22:28:55.323000+08:00；path=Sports & Outdoors / Memorabilia Display / Collectible Card Protective Sleeves；node_id=5374109011；page=2；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        33
+      ],
+      "row": 1494,
+      "serial": 1488,
+      "keyword": "carpe",
+      "direction_key": "carpe | unclear product form",
+      "values": [
+        1488,
+        "carpe | unclear product form",
+        "carpe",
+        "carpe宽词",
+        "2026-10-29 21:58:27.335000",
+        "2026-10-29 21:58:27.335000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"196813\"; search_result_top3_pages_new_product_3m_count_share=\"13.00\"; 状态=NOT_ELIGIBLE",
+        "避雷",
+        "monthly_search_volume=196813; search_result_top3_pages_new_product_3m_count_share=13.00%；原词无法可靠确认具体产品形态；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T21:58:27.335000+08:00；path=Home Decor / Rugs / Rug Grip Tape & Pads；node_id=21487704011；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        34
+      ],
+      "row": 1495,
+      "serial": 1489,
+      "keyword": "rug",
+      "direction_key": "area rug | generic rug",
+      "values": [
+        1489,
+        "area rug | generic rug",
+        "rug",
+        "普通地毯",
+        "2026-10-29 21:59:44.859000",
+        "2026-10-29 21:59:44.859000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"832157\"; search_result_top3_pages_new_product_3m_count_share=\"2.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=832157; search_result_top3_pages_new_product_3m_count_share=2.00%；新品数占比明确低于12%，且为宽泛同质化地毯；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T21:59:44.859000+08:00；path=Home Decor / Rugs / Runner Rugs；node_id=3735831；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    },
+    {
+      "candidate_ids": [
+        35
+      ],
+      "row": 1496,
+      "serial": 1490,
+      "keyword": "room decor",
+      "direction_key": "room decor | unclear decor form",
+      "values": [
+        1490,
+        "room decor | unclear decor form",
+        "room decor",
+        "房间装饰宽词",
+        "2026-10-29 21:58:27.334000",
+        "2026-10-29 21:58:27.334000",
+        "direction-selection V5.0",
+        "monthly_search_volume=\"779989\"; search_result_top3_pages_new_product_3m_count_share=\"0.00\"; 状态=NOT_QUALIFIED",
+        "避雷",
+        "monthly_search_volume=779989; search_result_top3_pages_new_product_3m_count_share=0.00%；新品数占比=0，且原词未确认具体产品形态；暂停字段=not_run；新品销售占比、P1价格、P1同形态产品数、评分竞争、搜索趋势=not_run；本轮硬条件为月搜索量>3000及前三页新品数占比>12%",
+        "Sorftime US；2026-10-29T21:58:27.334000+08:00；path=Home Decor / Rugs / Area Rugs；node_id=684541011；page=1；page_range=1–3；source_time_basis=实际Sorftime结果接收时间（本轮工具结果）；本轮仅执行月搜索量>3000及前三页近3个月新品数占比>12%的数值条件"
+      ]
+    }
+  ],
+  "status": "imported",
+  "database_written": true,
+  "authorization": "当前自动任务明确授权导入本轮全部实际查询方向；内部预览后执行，不要求再次批准",
+  "unchanged_package_parts": 12,
+  "old_xml_rows_unchanged": 1465,
+  "old_serials_unchanged": true,
+  "all_keys_unique": true,
+  "typed_dates_verified": true,
+  "product_and_supply_sheets_unchanged": true,
+  "database_sha256_after": "6fc0d1dcf2a54f6924b6afded43596fa4ff4bba311eea0a2f0cded71b6331539",
+  "imported": 31,
+  "written_rows": [
+    1466,
+    1496
+  ],
+  "fixed_serials": [
+    1460,
+    1490
+  ],
+  "backup": "E:\\10.5-脚本\\output\\direction-20261029-current\\database-before-import.xlsx",
+  "completed_at": "2026-10-29T22:51:33.994371+08:00"
+}
