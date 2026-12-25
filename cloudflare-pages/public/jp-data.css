@@ -1,0 +1,48 @@
+dialog.jp-import {
+  width: 700px;
+}
+.jp-import .tabs {
+  height: 42px;
+  padding: 0;
+  margin: -8px 0 12px;
+  border-bottom: 1px solid var(--stroke);
+}
+.jp-import .tabs > div {
+  gap: clamp(10px, 3vw, 24px);
+}
+.jp-import input[type='file'] {
+  font-size: 13px;
+  color: #556581;
+  background: #f7f9fd;
+}
+.jp-import input::file-selector-button {
+  cursor: pointer;
+  padding: 4px 10px;
+  border: 1px solid #cfdcf0;
+  border-radius: 6px;
+  margin-right: 9px;
+  background: white;
+  color: #275dba;
+}
+.jp-import textarea {
+  display: block;
+  font-family: Consolas, 'Microsoft YaHei', monospace;
+}
+.jp-import .preview span {
+  display: inline-block;
+  margin-left: 9px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 12px;
+  color: #1c58a1;
+  background: #eef4ff;
+}
+.jp-import [role='status']:not(:empty) {
+  margin-top: 12px;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 13px;
+  color: #8b5313;
+  background: #fff6e6;
+  overflow-wrap: anywhere;
+}

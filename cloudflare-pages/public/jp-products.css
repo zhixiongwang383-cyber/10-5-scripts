@@ -1,0 +1,1023 @@
+/* 与美国站沿用相同表头、状态色和数字样式。日亚的额外字段可在表内切换。 */
+.jp-overview {
+  overflow: hidden;
+  margin-bottom: var(--gap);
+}
+.jp-overview .tabs {
+  gap: 20px;
+}
+.jp-overview .tabs > div {
+  margin-right: auto;
+}
+.jp-overview .tabs > a {
+  flex-direction: row-reverse;
+}
+.jp-overview .tabs > .jp-home-gallery {
+  flex-direction: row;
+}
+.jp-overview .batchPicker {
+  margin: 0;
+}
+.jp-overview .j-seeds,
+.jp-overview > p {
+  padding: 0 22px 12px;
+}
+.jp-overview > p {
+  padding-top: 10px;
+}
+.jp .j-home-tools {
+  align-items: start;
+  grid-template-columns: minmax(300px, 0.88fr) minmax(0, 1.5fr);
+}
+.jp .j-home-tools .j-step {
+  margin-top: 12px;
+}
+.jp .j-home-tools .j-step p {
+  margin-top: 2px;
+}
+.jp-pick-note {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #edf7f4;
+  color: #185c51;
+  font-size: 13px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  margin: 10px 0;
+}
+.jp-pick-note strong {
+  margin-right: 10px;
+}
+.jp-products-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.jp-products-title .batchPicker {
+  margin: 0;
+}
+.jp .batchPicker .select {
+  max-width: min(300px, 70vw);
+}
+.jp .batchPicker select {
+  padding-right: 30px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.jp .batchPicker svg {
+  pointer-events: none;
+}
+.jp .batchPicker .select svg:first-child {
+  right: auto;
+}
+.jp-states {
+  border-bottom: 1px solid var(--stroke);
+  overflow-x: auto;
+  gap: 6px;
+}
+.jp-states button {
+  min-width: 92px;
+}
+.jp-library .j-filters {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.jp-library .j-filters label:first-child {
+  flex: 1 1 220px;
+  max-width: 370px;
+}
+.jp-library #jp-direction {
+  width: 148px;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+.jp-views {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+  background: #f2f5fa;
+  border: 1px solid var(--stroke);
+  padding: 3px;
+  border-radius: 9px;
+}
+.jp-views button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 30px;
+  border-radius: 6px;
+  color: #556a89;
+  padding: 0 12px;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.jp-views button[aria-pressed='true'] {
+  background: white;
+  box-shadow: 0 1px 4px #2846781c;
+  color: #2161df;
+  font-weight: 600;
+}
+.jp-library #j-count {
+  margin-left: 8px;
+}
+.jp-sortbar {
+  display: none;
+  padding: 0 20px 12px;
+  font-size: 12px;
+  color: #637894;
+}
+.jp-sortbar.in-gallery {
+  display: flex;
+  justify-content: flex-end;
+}
+.jp-sortbar select {
+  border: none;
+  background: #fff;
+  color: #31558a;
+}
+.jp .jp-help {
+  margin-top: 14px;
+  color: #697e9a;
+  font-size: 12px;
+  line-height: 1.75;
+}
+.jp-table-scroll {
+  overflow: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-color: #c7d6ea #f6f8fb;
+  scrollbar-width: thin;
+}
+.jp-products {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+.jp-products td {
+  height: 72px;
+}
+.jp-products th[aria-sort='ascending'] button,
+.jp-products th[aria-sort='descending'] button {
+  color: var(--blue);
+}
+.jp-products th[aria-sort='none'] svg {
+  color: #90a1b9;
+}
+.jp-products .when {
+  display: block;
+}
+.jp-products .j-competition {
+  color: #087f68;
+  font-weight: 600;
+}
+.jp-products .j-competition small {
+  font-weight: 400;
+}
+.jp-products .marketStatus {
+  margin-left: 0;
+}
+.jp-products .delta {
+  font-variant-numeric: tabular-nums;
+}
+.jp-products .jp-brand {
+  display: block;
+  max-width: 125px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.jp-products .jp-item-name {
+  gap: 10px;
+}
+.jp-item-text > button {
+  display: block;
+  max-width: 100%;
+}
+.jp-item-text .jp-inline-batch,
+.jp-products .jp-combined {
+  display: none;
+}
+.jp-inline-batch {
+  font-size: 11px;
+  color: #3363a6;
+  line-height: 1.4;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+}
+.jp-inline-batch:hover {
+  text-decoration: underline;
+}
+.jp-products .jp-combined {
+  font-size: 11px;
+  line-height: 1.35;
+  color: #687d9b;
+  margin-top: 3px;
+  font-weight: 400;
+}
+.jp-products td .jp-item-name :is(b, small) {
+  width: clamp(168px, 11.8vw, 247px);
+  max-width: none;
+}
+.jp-products td .jp-item-name b {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-height: 1.3;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.jp-products .jp-item-name small {
+  line-height: 1.4;
+}
+.jp-products .jp-item-name button:hover b,
+.jp-tile-title:hover {
+  color: var(--blue);
+}
+.j-batch-link .when {
+  display: block;
+  max-width: 118px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #425779;
+}
+.j-batch-link:hover .when {
+  color: var(--blue);
+  text-decoration: underline;
+}
+.j-batch-link:focus-visible {
+  outline-offset: 1px;
+}
+.jp-photo {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e7ecf3;
+  border-radius: 8px;
+}
+button.jp-photo {
+  cursor: zoom-in;
+}
+button.jp-photo:hover {
+  border-color: #92b9fa;
+}
+.jp .jp-photo img,
+.jp .namecell .jp-photo img {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 2px;
+  border-radius: inherit;
+  object-fit: contain;
+  border: 0;
+}
+.j-no-image {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  color: #7c8faa;
+}
+.j-no-image svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+.jp .jp-photo .j-no-image small {
+  font-size: 10px;
+  margin: 0;
+  text-align: center;
+  max-width: 100%;
+  width: auto;
+}
+.j-hit-title {
+  min-width: 0;
+  flex: 1;
+}
+.jp .j-summary .jp-photo {
+  flex: none;
+}
+.jp .jp-detail {
+  align-items: center;
+  gap: 18px;
+}
+.jp .jp-detail .jp-photo {
+  width: 138px;
+  height: 138px;
+}
+.jp-detail-info {
+  flex: 1;
+  min-width: 0;
+}
+.jp-detail-info p[lang='ja'] {
+  font-size: 13px;
+  color: #5f7391;
+  margin: 6px 0 11px;
+  line-height: 1.6;
+}
+.jp-detail-info .j-row {
+  flex-wrap: wrap;
+  gap: 5px 16px;
+}
+.jp .jp-detail > .star {
+  align-self: flex-start;
+}
+.jp .jp-reference {
+  margin-bottom: 4px;
+  color: #765726;
+}
+.jp .j-dialog .gains {
+  margin: 14px 0 5px;
+}
+.jp-gallery {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 215px), 1fr));
+  padding: 3px 20px 22px;
+}
+.jp-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--stroke);
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  min-width: 0;
+  cursor: pointer;
+}
+.jp-tile:hover {
+  border-color: #bdd1f3;
+  box-shadow: 0 4px 13px #1a4f9c0c;
+}
+.jp-tile .jp-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.2;
+  border: 0;
+  border-radius: 6px;
+}
+.jp-tile .jp-photo img {
+  padding: 8px;
+}
+.jp-tile .star {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  background: #ffffffed;
+  color: #7d93b2;
+}
+.jp-tile-title {
+  display: -webkit-box;
+  min-height: 3em;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  font-size: 14px;
+  color: #213956;
+  line-height: 1.5;
+  margin-top: 10px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.jp-tile > small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 4px 0 10px;
+}
+.jp-tile-stats,
+.jp-tile-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+.jp-tile-stats {
+  font-size: 12px;
+  color: #657fa0;
+}
+.jp-tile-stats > b {
+  font-size: 16px;
+  color: var(--ink);
+}
+.jp-tile-stats span b {
+  color: #294673;
+}
+.jp-tile-bottom {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--stroke);
+  font-size: 12px;
+}
+.jp-tile-bottom .j-batch-link small {
+  display: block;
+  font-size: 11px;
+}
+.jp-lightbox {
+  width: min(860px, 94vw);
+  max-height: 96dvh;
+  padding: 0;
+}
+.jp-lightbox::backdrop {
+  background: #091931aa;
+}
+.jp-photo-bar,
+.jp-photo-note {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 13px 20px;
+}
+.jp-photo-bar {
+  border-bottom: 1px solid var(--stroke);
+}
+.jp-photo-bar #jp-index {
+  color: #62769a;
+  font-size: 13px;
+}
+.jp-photo-bar button,
+.jp-photo-note button {
+  margin-left: auto;
+  flex: none;
+}
+.jp-photo-note {
+  border-top: 1px solid var(--stroke);
+  background: #f9fbff;
+  padding: 16px 22px;
+}
+.jp-photo-note b {
+  display: block;
+  overflow-wrap: anywhere;
+  margin-bottom: 4px;
+  font-size: 16px;
+}
+.jp-photo-note small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.jp-photo-stage {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) 56px;
+  align-items: center;
+  padding: 12px 0;
+}
+#jp-full {
+  grid-column: 2;
+  grid-row: 1;
+}
+.jp-photo-stage .jp-photo {
+  width: 100%;
+  height: min(64dvh, 690px);
+  border: 0;
+}
+.jp-photo-stage button {
+  background: #f0f5fc;
+  border-radius: 50%;
+  padding: 9px;
+  color: #385378;
+  justify-self: center;
+}
+.jp-photo-stage button:hover {
+  color: var(--blue);
+  background: #e6efff;
+}
+.jp-photo-stage [data-pic='prev'] {
+  grid-column: 1;
+  grid-row: 1;
+}
+.jp-photo-stage [data-pic='next'] {
+  grid-column: 3;
+  grid-row: 1;
+}
+@media (min-width: 1181px) {
+  .jp .jp-library {
+    overflow: clip;
+  }
+  .jp-library .jp-table-scroll.jp-fits {
+    overflow: visible;
+  }
+  .jp-fits .jp-products thead {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    box-shadow: 0 1px 0 var(--stroke);
+  }
+  .jp-table-scroll {
+    container: jp-table / inline-size;
+  }
+  .jp .jp-products :is(th, td)[data-field] {
+    display: table-cell;
+  }
+  .jp .jp-products :is(th, td) {
+    padding-inline: 8px;
+  }
+  .jp .jp-products :is(th, td):first-child {
+    width: auto;
+    padding-left: 18px;
+  }
+  .jp .jp-products :is(th, td):last-child {
+    padding-right: 13px;
+  }
+  .jp .jp-products :is(th, td):is(:first-child, :last-child) {
+    position: sticky;
+    z-index: 1;
+  }
+  .jp .jp-products :is(th, td):first-child {
+    left: 0;
+    box-shadow: 1px 0 #eaf0f695;
+  }
+  .jp .jp-products :is(th, td):last-child {
+    right: 0;
+    box-shadow: -1px 0 #eaf0f6;
+  }
+  .jp .jp-products td:is(:first-child, :last-child) {
+    background: white;
+  }
+  .jp .jp-products tr:hover td {
+    background: #f6f9ff;
+  }
+  .jp .jp-products th button {
+    gap: 2px;
+  }
+  .jp .jp-products .cell-actions button {
+    display: grid;
+  }
+  .jp .jp-products td:first-child {
+    padding-block: 6px;
+  }
+}
+@container jp-table (max-width: 1560px) {
+  .jp .jp-products :is(th, td) {
+    padding-inline: 5px;
+  }
+  .jp .jp-products :is(th, td):first-child {
+    padding-left: 12px;
+  }
+  .jp .jp-products :is(th, td):last-child {
+    padding-right: 8px;
+    width: 65px;
+  }
+  .jp-products .jp-item-name {
+    gap: 8px;
+  }
+  .jp-products .jp-item-name .jp-photo {
+    width: 45px;
+    height: 45px;
+  }
+  .jp-products td .jp-item-name :is(b, small) {
+    width: 164px;
+  }
+  .jp-products th[aria-sort='none'] svg {
+    display: none;
+  }
+}
+/* 批次、月搜等信息在窄屏时并入相关列，始终保留批次链接和三项趋势。 */
+@container jp-table (max-width: 1350px) {
+  .jp .jp-products :is(td, th)[data-field='batchOrder'] {
+    display: none;
+  }
+  .jp-products .jp-item-text .jp-inline-batch {
+    display: block;
+  }
+  .jp-products .jp-item-text small {
+    margin-top: 1px;
+  }
+  .jp-products .jp-brand {
+    max-width: 95px;
+  }
+}
+@container jp-table (max-width: 1250px) {
+  .jp .jp-products :is(td, th)[data-field='searches'] {
+    display: none;
+  }
+  .jp-products:not(.jp-specs) [data-field='price'] .jp-combined {
+    display: block;
+  }
+  .jp .jp-products :is(th, td) {
+    padding-inline: 4px;
+  }
+  .jp .jp-specs :is(td, th)[data-field='starRating'] {
+    display: none;
+  }
+  .jp-specs [data-field='brand'] .jp-combined {
+    display: block;
+  }
+}
+@container jp-table (max-width: 1140px) {
+  .jp-products .jp-provider,
+  .jp .jp-products :is(td, th)[data-field='variations'],
+  .jp-products [data-field='parentReviewCount'] .when small,
+  .jp .jp-specs :is(td, th)[data-field='weight'] {
+    display: none;
+  }
+  .jp-products [data-field='parentReviewCount'] .jp-combined,
+  .jp-specs [data-field='longest'] .jp-combined {
+    display: block;
+  }
+  .jp-products .jp-brand {
+    max-width: 85px;
+  }
+}
+@container jp-table (max-width: 1070px) {
+  .jp .jp-products .cell-actions button:last-child {
+    display: none;
+  }
+  .jp .jp-products :is(th, td):last-child {
+    width: 43px;
+  }
+  .jp .jp-products :is(td, th)[data-field='estimatedMargin'] {
+    display: none;
+  }
+  .jp-products [data-field='estimatedGross'] .jp-combined {
+    display: block;
+  }
+  .jp-products td .jp-item-name :is(b, small),
+  .jp-item-text .jp-inline-batch {
+    width: 148px;
+  }
+}
+@container jp-table (max-width: 1000px) {
+  .jp .jp-products :is(th, td) {
+    padding-inline: 3px;
+    font-size: 12px;
+  }
+  .jp .jp-specs .jp-brand {
+    max-width: 72px;
+  }
+  .jp .jp-products .jp-item-name {
+    gap: 5px;
+  }
+  .jp .jp-specs td .jp-item-name :is(b, small),
+  .jp .jp-specs .jp-inline-batch {
+    width: 138px;
+  }
+}
+@media (max-width: 1110px) {
+  .jp .j-home-tools {
+    grid-template-columns: minmax(255px, 0.8fr) 1.3fr;
+  }
+  .jp-views button {
+    padding-inline: 8px;
+  }
+  .jp-views button svg {
+    display: none;
+  }
+  .jp-library .j-filters {
+    padding: 14px;
+    gap: 8px;
+  }
+  .jp-library #j-count {
+    margin-left: 0;
+  }
+  .jp-library .j-filters label:first-child {
+    flex-basis: 190px;
+  }
+  .jp-library #jp-direction {
+    width: 128px;
+  }
+  .jp-overview .tabs > div {
+    gap: 17px;
+  }
+  .jp-overview .tabs {
+    gap: 12px;
+    padding-inline: 16px;
+  }
+}
+@media (max-width: 1180px) {
+  .jp-table-scroll {
+    overflow: visible;
+  }
+  .jp .jp-products,
+  .jp .jp-products tbody,
+  .jp .jp-products td {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .jp .jp-products thead {
+    display: none;
+  }
+  .jp .jp-products tbody tr {
+    position: relative;
+    display: grid;
+    align-items: start;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px 6px;
+    padding: 15px;
+    border-top: 1px solid var(--stroke);
+  }
+  .jp .jp-products td[data-field] {
+    display: block;
+    grid-column: span 2;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    border: none;
+    padding: 0;
+  }
+  .jp .jp-products td[data-field='displayName'] {
+    grid-column: 1/-1;
+    padding-right: 30px;
+  }
+  .jp .jp-products td[data-field='state'] {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .jp .jp-products td[data-field='state'] small {
+    margin: 0;
+  }
+  .jp .jp-products td[data-field]:not(:first-child, [data-field='state']):before {
+    content: attr(data-label);
+    display: block;
+    color: #6a7f9f;
+    font-size: 11px;
+    margin-bottom: 3px;
+  }
+  .jp .jp-products td:last-child {
+    position: absolute;
+    right: 8px;
+    top: 12px;
+    padding: 0;
+    width: auto;
+    border: none;
+  }
+  .jp .jp-products .cell-actions button:last-child {
+    display: none;
+  }
+  .jp .jp-products td .jp-item-name :is(b, small) {
+    width: auto;
+    max-width: 100%;
+    white-space: normal;
+  }
+  .jp .jp-products .jp-item-name {
+    gap: 10px;
+  }
+  .jp .jp-products .jp-item-name .jp-photo {
+    width: 64px;
+    height: 64px;
+  }
+  .jp .jp-products :is(.j-batch-link, .j-batch-link .when, .jp-brand) {
+    max-width: 100%;
+  }
+  .jp .jp-products .when small {
+    font-size: 11px;
+  }
+  .jp
+    .jp-products.jp-specs
+    td:is([data-field='parent'], [data-field='brand'], [data-field='longest'], [data-field='starRating']) {
+    grid-column: span 3;
+  }
+  .jp .jp-products .jp-inline-batch {
+    display: block;
+  }
+  .jp .jp-products td[data-field='batchOrder'] {
+    display: none;
+  }
+  .jp .jp-products .jp-item-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .jp .jp-products .jp-item-text button {
+    max-width: 100%;
+  }
+  .jp .jp-products .jp-item-text .jp-inline-batch {
+    max-width: 100%;
+    white-space: normal;
+  }
+  .jp .jp-products.jp-specs td:is([data-field='weight'], [data-field='profit']) {
+    grid-column: span 3;
+  }
+}
+@media (min-width: 731px) and (max-width: 1180px) {
+  .jp .jp-products tbody {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .jp .jp-products tbody tr:nth-child(odd) {
+    border-right: 1px solid var(--stroke);
+  }
+  .jp-sortbar {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 730px) {
+  .jp .j-home-tools {
+    grid-template-columns: 1fr;
+  }
+  .jp-overview .tabs {
+    height: auto;
+    gap: 0;
+    flex-wrap: wrap;
+  }
+  .jp-overview .tabs > div {
+    height: 52px;
+    gap: 16px;
+  }
+  .jp-overview .tabs > div button {
+    font-size: 13px;
+  }
+  .jp-overview .tabs .textbtn {
+    font-size: 12px;
+    gap: 3px;
+  }
+  .jp-overview .tabs .batchPicker {
+    order: 3;
+    display: flex;
+    margin: 8px auto 12px 0;
+    max-width: calc(100% - 78px);
+  }
+  .jp-overview .tabs > .jp-home-gallery {
+    order: 4;
+    margin-bottom: 4px;
+  }
+  .jp-overview .tabs:has(.batchPicker) > div {
+    flex: 1 1 calc(100% - 70px);
+  }
+  .jp-overview .tabs .batchPicker .select {
+    min-width: 0;
+  }
+  .jp-overview .tabs .batchPicker select {
+    max-width: 100%;
+  }
+  .jp .batchPicker .select {
+    max-width: 100%;
+  }
+  .jp .batchPicker #batchFilter {
+    font-size: 12px;
+  }
+  .jp-products-title {
+    gap: 6px 12px;
+  }
+  .jp-products-title .batchPicker {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .jp-states {
+    display: flex;
+    padding: 8px 6px;
+    gap: 2px;
+  }
+  .jp-states button {
+    min-width: 60px;
+    padding-inline: 3px;
+    font-size: 12px;
+  }
+  .jp-library .j-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .jp-library .j-filters label:first-child {
+    max-width: none;
+  }
+  .jp-library .j-filters:has(#jp-direction) label:first-child {
+    grid-column: 1/-1;
+  }
+  .jp-library #jp-direction {
+    width: 100%;
+  }
+  .jp-library .j-filters .j-input {
+    font-size: 12px;
+    padding-inline: 6px;
+  }
+  .jp-library .jp-views {
+    grid-column: 1/-1;
+    width: 100%;
+  }
+  .jp-views button {
+    flex: 1;
+    font-size: 12px;
+    padding-inline: 2px;
+  }
+  .jp-library #j-count {
+    grid-column: 1/-1;
+    font-size: 12px;
+  }
+  .jp-sortbar,
+  .jp-sortbar.in-gallery {
+    display: flex;
+    justify-content: flex-end;
+    margin: -34px 0 8px auto;
+    padding: 0 13px 0 0;
+    width: max-content;
+  }
+  .jp-sortbar select {
+    max-width: 160px;
+  }
+  .jp-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 8px;
+    gap: 8px;
+  }
+  .jp-tile {
+    padding: 9px;
+  }
+  .jp-tile .jp-photo {
+    aspect-ratio: 1;
+  }
+  .jp-tile-title {
+    font-size: 13px;
+  }
+  .jp-tile small,
+  .jp-tile .badge {
+    font-size: 10px;
+  }
+  .jp-tile-stats,
+  .jp-tile-bottom {
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+  .jp-tile-stats > b {
+    font-size: 13px;
+  }
+  .jp-tile-bottom .badge {
+    padding: 2px 4px;
+    gap: 4px;
+  }
+  .jp-tile-bottom .j-batch-link {
+    max-width: 100%;
+  }
+  .jp-tile-bottom .j-batch-link .when {
+    max-width: 100%;
+  }
+  .jp .jp-detail {
+    display: grid;
+    grid-template-columns: 95px minmax(0, 1fr) 26px;
+    gap: 10px;
+  }
+  .jp .jp-detail .jp-photo {
+    width: 95px;
+    height: 95px;
+  }
+  .jp-detail-info {
+    display: contents;
+  }
+  .jp .jp-detail h2 {
+    grid-column: 2;
+    font-size: 16px;
+  }
+  .jp-detail-info .j-row,
+  .jp-detail-info p[lang='ja'] {
+    grid-column: 1/-1;
+    margin: 0;
+  }
+  .jp .jp-detail > .star {
+    grid-row: 1;
+    grid-column: 3;
+  }
+  .jp .jp-detail-info .j-row {
+    gap: 10px;
+  }
+  .jp-photo-stage {
+    grid-template-columns: 33px minmax(0, 1fr) 33px;
+  }
+  .jp-photo-stage button {
+    padding: 4px;
+  }
+  .jp-photo-stage .jp-photo {
+    height: min(57dvh, 460px);
+  }
+  .jp-photo-bar,
+  .jp-photo-note {
+    gap: 9px;
+    padding: 10px 13px;
+  }
+  .jp-photo-note b {
+    font-size: 14px;
+  }
+  .jp-photo-note .btn {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .jp-overview .tabs > div {
+    gap: 9px;
+  }
+  .jp-overview .tabs {
+    padding-inline: 10px;
+  }
+  .jp-overview .tabs > a svg {
+    display: none;
+  }
+  .jp .jp-products tbody tr {
+    padding-inline: 11px;
+  }
+  .jp .jp-products td[data-field] {
+    font-size: 12px;
+  }
+}

@@ -2,7 +2,9 @@
 artifact_runtime/
 artifact_work/
 outputs/
+output/
 tmp/
+.tmp_*.py
 node_modules/
 **/node_modules/
 .workbuddy/

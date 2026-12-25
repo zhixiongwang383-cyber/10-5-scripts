@@ -1,0 +1,40 @@
+.sfStrip {display:grid;grid-template-columns:minmax(270px, .85fr) minmax(400px, 1.5fr);padding:22px 24px;gap:32px;margin-bottom:var(--gap)}
+.sfIntro {background:linear-gradient(115deg,#f1f7ff,#f6fafc);border-radius:11px;padding:18px 21px}
+.sfIntro p,.sfIntro small,.sfCompare p {display:block;font-size:13px;line-height:1.65;color:#6b7e99;margin:6px 0}
+.sfIntro a {display:inline-flex;align-items:center;gap:5px;font-size:14px;color:var(--blue);margin:8px 0 0;font-weight:600;text-decoration:none}
+.sfIntro a:hover {text-decoration:underline}
+.sfIntro b {font-size:24px;margin-right:3px}
+.sfIntro svg {fill:none;stroke:currentColor;stroke-width:2}
+.sfCompare {align-self:center;min-width:0}
+.sfCompare>div,.sfCompare button {display:grid;grid-template-columns:minmax(115px, 1.35fr) 1fr 67px 67px;text-align:right;gap:12px;align-items:center;width:100%;padding:9px 6px;font-size:13px;color:#61718e}
+.sfCompare>div {border-bottom:1px solid var(--stroke)}
+.sfCompare>div b {grid-column:span 2;font-size:14px;text-align:left;color:var(--ink)}
+.sfCompare button:hover {background:#f4f8ff}
+.sfCompare button span:first-child {white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left;color:#1f385a;font-weight:550}
+.sfCompare button i {height:7px;display:block;border-radius:4px;background:#edf2fa}
+.sfCompare button i i {background:linear-gradient(90deg,#3175ef,#45abbc)}
+.sfCompare strong,.sfHigh {color:#078574;font-weight:650}
+.sfLabel {display:block;margin:16px 0;font-size:13px}
+.sfLabel input {margin-top:6px}
+#sfStatus {font-size:13px;margin:16px 0;color:#405670}
+.sfHit {text-align:left;font-size:13px;line-height:1.55}
+.sfHit small {display:block;color:var(--muted)}
+.sfHit b {margin-left:6px}
+.sfAdvanced {border-top:1px solid var(--stroke);padding-top:14px;margin-top:12px;font-size:13px}
+.sfAdvanced summary {cursor:pointer;color:var(--blue)}
+.sfReady {display:inline-block;font-size:12px;font-weight:550;color:#117f6e}
+.sfLink {font-size:13px;color:var(--blue);text-decoration:none}
+.sorftime .when small {display:block;font-size:11px;margin-top:4px;color:var(--muted);white-space:normal}
+.sfBase {color:#a25b0c;font-weight:500}
+@media(max-width:730px) {
+  .tablewrap .products td:is([data-field='newShare'],[data-field='parentListed'],[data-field='price']) {grid-column:span 2}
+  .overview-table .products td[data-field='newShare'] {display:block}
+  .sorftime .when small {font-size:10px}
+  .tablewrap .sorftime td[data-field='_order'] {grid-column:1 / -1}
+  .tablewrap .sorftime td[data-field='_order']>span[title]:after {
+    content:attr(title);display:block;white-space:normal;color:var(--muted);font-size:11px;margin-top:5px;
+  }
+}
+.sorftime td[data-field="keyword"] b {max-width:clamp(180px,21vw,380px)}
+@media(max-width:1100px){.sfStrip {grid-template-columns:1fr;gap:12px;padding:15px}.sfIntro {padding:14px}.sfIntro p {display:none}}
+@media(max-width:590px){.sfCompare>div,.sfCompare button {grid-template-columns:minmax(105px,1fr) 0 51px 51px;gap:6px;font-size:12px}.sfCompare>div b {font-size:12px}.sfCompare button i {display:none}.sfCompare strong {grid-column:3}.sfIntro small {font-size:12px}}

@@ -1,0 +1,7 @@
+build/
+assets-raw/
+.wrangler/
+node_modules/
+public/_img/
+public/_worker.js
+public/login-bg.webp

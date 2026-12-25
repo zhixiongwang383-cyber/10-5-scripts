@@ -1,0 +1,18 @@
+{
+  "name": "blueocean-workbench",
+  "compatibility_date": "2026-12-22",
+  "pages_build_output_dir": "./public",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "blueocean-workbench-db",
+      "database_id": "ab65576e-945f-4ca6-86f2-482366e92387"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "7a96b286045f4d05b7460c1583654a15"
+    }
+  ]
+}

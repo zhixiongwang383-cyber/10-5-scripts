@@ -1,0 +1,122 @@
+.jp-profit {
+  container-type: inline-size;
+  margin-top: 18px;
+  padding: 16px;
+  background: white;
+  border: 1px solid var(--stroke);
+  border-radius: 12px;
+  font-size: 13px;
+}
+.jp-profit .jpf-head,
+.jp-profit .jpf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.jp-profit h3 {
+  margin: 0;
+}
+.jp-profit a {
+  color: var(--blue);
+  font-size: 12px;
+}
+.jp-profit .jpf-fields,
+.jp-profit .jpf-results {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0 10px;
+}
+.jp-profit .jpf-fields {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.jp-profit label {
+  font-size: 12px;
+  color: #516481;
+}
+.jp-profit label span {
+  display: flex;
+  align-items: center;
+  background: #f6f8fc;
+  padding-right: 8px;
+  gap: 7px;
+  margin-top: 5px;
+  border: 1px solid #dce4ef;
+  border-radius: 7px;
+}
+.jp-profit label span:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #327cff12;
+}
+.jp-profit label span:has(input:invalid) {
+  border-color: #c43d47;
+}
+.jp-profit input,
+.jp-profit input:focus {
+  appearance: textfield;
+  color: var(--ink);
+  background: white;
+  width: 100%;
+  min-width: 0;
+  height: 32px;
+  border: 0;
+  border-radius: 6px 0 0 6px;
+  box-shadow: none;
+  outline: 0;
+  font-size: 13px;
+  margin: 0;
+  padding: 4px 8px;
+}
+.jp-profit input::-webkit-inner-spin-button,
+.jp-profit input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.jp-profit .jpf-note {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #637491;
+}
+.jp-profit .jpf-warning {
+  color: #945707;
+}
+.jp-profit .jpf-results {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 14px;
+  background: #f4f8ff;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+}
+.jp-profit strong {
+  display: block;
+  font-size: 19px;
+  color: #1b549e;
+}
+.jp-profit .jpf-loss {
+  color: #b8313c;
+}
+.jp-profit .jpf-message {
+  line-height: 1.7;
+  margin-bottom: 4px;
+}
+.jp-profit .jpf-actions {
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+.jp-profit .jpf-actions small {
+  margin-right: auto;
+}
+@container (max-width: 550px) {
+  .jp-profit .jpf-fields,
+  .jp-profit .jpf-results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .jp-profit .jpf-actions small {
+    width: 100%;
+  }
+  .jp-profit strong {
+    font-size: 16px;
+  }
+}

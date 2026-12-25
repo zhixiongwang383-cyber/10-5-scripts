@@ -1,0 +1,157 @@
+/* 确定开发清单 */
+.devLibrary .filters { gap: 12px 20px; }
+.devLibrary .input { margin-left: auto; min-width: min(300px, 100%); }
+.devLibrary #count { margin-left: 0; }
+#devTabs {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+#devTabs button {
+  color: #64758f;
+  padding: 7px 12px;
+  font-size: 13px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+#devTabs button:hover,
+#devTabs [aria-pressed=true] {
+  color: #205ed9;
+  background: #edf4ff;
+}
+#devTabs b { margin-left: 3px; }
+.devEmpty {
+  text-align: center;
+  border-top: 1px solid var(--stroke);
+  padding: clamp(40px, 10vh, 110px) 16px;
+  color: #617696;
+}
+.devEmpty > svg {
+  margin: auto;
+  color: #407dee;
+  padding: 13px;
+  width: 62px;
+  height: 62px;
+  background: #edf4ff;
+  border-radius: 18px;
+}
+.devEmpty h2 {
+  margin: 16px 0 5px;
+  justify-content: center;
+  color: var(--ink);
+}
+.devEmpty p { font-size: 13px; margin: 0 0 16px; }
+.devNames {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: clamp(150px, 18vw, 295px);
+}
+.devTotal {
+  background: #edf4ff;
+  color: #245ec2;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.devTable .estimateCell { display: grid; font-size: 13px; }
+.devTable td { font-size: 13px; }
+.devTable th:last-child, .devTable td:last-child { width: 125px; }
+#devChoices {
+  margin-top: 12px;
+  max-height: 55dvh;
+  overflow: auto;
+}
+#devChoices .namecell { min-width: 0; }
+#devChoices button:hover { color: var(--blue); }
+#devChoices .textbtn { flex: none; }
+
+/* 商品详情中的供应商信息 */
+#developmentPanel, #devChoices { font-size: 13px; }
+#developmentPanel { scroll-margin-top: 74px; }
+#developmentPanel[aria-busy] { pointer-events: none; opacity: .65; }
+.devEmpty svg, #developmentPanel svg {
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+.devActions, .devSelected, .supplierHead, .supplierHead h3, .supplierTop, .supplierLine {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.devActions { flex-wrap: wrap; margin-top: 12px; }
+.devActions > a { margin-right: auto; }
+.devActions .btn { height: 34px; padding: 0 12px; }
+.devSelected { color: #067a60; font-weight: 600; gap: 5px; }
+.devRemove { color: #718098; font-size: 12px; padding: 4px 0 4px 4px; }
+.devRemove:hover, .supplierTop .icon:hover:not(:disabled) { color: #c93d49; }
+.supplierPanel {
+  margin: 16px 0 18px;
+  border: 1px solid #d7e4fa;
+  border-radius: 13px;
+}
+.supplierHead {
+  padding: 12px 15px;
+  background: #f1f6ff;
+  border-radius: 12px 12px 0 0;
+  color: #245fc6;
+}
+.supplierHead h3 { margin: 0; font-size: 15px; color: #193c77; }
+.supplierHead span { margin-right: auto; color: #596f97; font-size: 12px; }
+.supplierPanel > p { margin: 0; padding: 15px; color: #718098; }
+.supplierCard, #supplierForm {
+  padding: 11px 15px 14px;
+  border-top: 1px solid #e4ecf8;
+  scroll-margin-block: 70px;
+}
+.supplierTop { gap: 7px; }
+.supplierTop b { font-size: 14px; margin-right: auto; overflow-wrap: anywhere; }
+.supplierTop .icon { margin-right: -6px; }
+.supplierLine {
+  gap: 10px;
+  min-height: 25px;
+  overflow-wrap: anywhere;
+}
+.supplierLine > small:first-child { flex: 0 0 53px; }
+.supplierLine > span { white-space: pre-line; min-width: 0; }
+.supplierLine a { min-width: 0; font-size: 13px; }
+.supplierLine a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.supplierLine a:hover { text-decoration: underline; }
+.supplierLine .icon { height: 25px; width: 25px; }
+#supplierForm { padding: 14px 15px 16px; }
+#supplierForm label { display: block; margin-top: 11px; color: #536885; }
+#supplierForm :is(input, textarea) { display: block; margin: 4px 0 0; padding: 8px 10px; }
+#supplierForm textarea { min-height: 62px; resize: vertical; }
+#supplierForm .actions { margin-top: 12px; justify-content: flex-end; gap: 9px; }
+#supplierForm [role=alert]:not(:empty) { color: #c1333c; margin-top: 10px; }
+
+@media (min-width: 731px) and (max-width: 1250px) {
+  .devTable :is(th, td) { padding-inline: 8px; }
+  .devTable .namecell :is(b, small) { max-width: 146px; }
+}
+@media (max-width: 730px) {
+  .devLibrary .filters { gap: 10px; }
+  .devLibrary #count { display: none; }
+  #devTabs { gap: 2px; }
+  #devTabs button { padding: 7px; font-size: 12px; }
+  .tablewrap .devTable td:first-child { padding-right: 0 !important; }
+  .tablewrap .devTable td:nth-last-child(3) { grid-column: 1 / span 2; }
+  .devNames { max-width: 100%; }
+  .tablewrap .devTable td:last-child {
+    position: static;
+    grid-column: 1 / -1;
+    justify-self: end;
+    width: auto;
+  }
+  .devTable .estimateCell { font-size: 12px; }
+  .supplierHead { padding: 11px; gap: 6px; flex-wrap: wrap; }
+  .supplierHead h3 { gap: 5px; font-size: 14px; }
+  .supplierCard, #supplierForm { padding-inline: 11px; }
+  .supplierLine { gap: 5px; }
+  .devActions { gap: 6px; }
+  .devActions .link, .devSelected { font-size: 12px; }
+}

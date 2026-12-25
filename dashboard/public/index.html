@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>蓝海选品 · 美国站工作台</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/app.css" />
+    <link rel="stylesheet" href="/selection.css?v=20261223" />
+    <link rel="stylesheet" href="/profit.css" />
+    <link rel="stylesheet" href="/sorftime.css" />
+    <link rel="stylesheet" href="/development.css?v=20261223-dev1" />
+  </head>
+  <body>
+    <aside id="side">
+      <a class="brand" href="#home"><img src="/logo.svg" alt="" /><strong>蓝海选品</strong></a>
+      <nav></nav>
+      <div class="seas" aria-hidden="true"></div>
+      <button class="db" data-go="settings">
+        <span id="light"></span><b id="connection">正在读取数据</b><small>本地工作区 · Excel 只读</small>
+      </button>
+    </aside>
+    <div class="shade" data-do="collapse"></div>
+    <div class="shell">
+      <header>
+        <div class="bar">
+          <button class="icon" data-do="collapse" aria-label="展开或收起侧栏">
+            <svg><use href="/icons.svg#panel-left" /></svg>
+          </button>
+          <i class="divider"></i>
+          <div class="crumbs">
+            工作台 <svg><use href="/icons.svg#chevron-right" /></svg> <span id="current">选品总览</span>
+          </div>
+          <button id="search" data-do="search" aria-label="搜索当前站点">
+            <svg><use href="/icons.svg#search" /></svg><span>搜索关键词、方向或 ASIN</span><kbd>Ctrl K</kbd>
+          </button>
+          <div class="markets" role="group" aria-label="切换站点">
+            <a class="market" href="/" data-site="US" aria-current="page"><span class="flag"></span>美国站</a>
+            <a class="market" href="/?market=JP" data-site="JP"><span class="flag japan"></span>日本站</a>
+          </div>
+          <i class="divider"></i>
+          <button class="icon" data-do="help" aria-label="使用帮助" title="使用帮助">
+            <svg><use href="/icons.svg#circle-help" /></svg>
+          </button>
+        </div>
+      </header>
+      <main><div class="empty">正在读取本地工作库…</div></main>
+    </div>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="/market.js" data-us="/app.js?v=20261223-dev1"></script>
+  </body>
+</html>

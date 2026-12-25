@@ -1,0 +1,224 @@
+/* 日元是原始金额。人民币换算单独成行，避免两个货币使用同一个符号。 */
+.jp .jp-subtitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 12px;
+}
+.jp-exchange {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  border: 1px solid #dce7fa;
+  border-radius: 6px;
+  background: #f7faff;
+  color: #38587e;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 2px 8px;
+}
+.jp-exchange:hover {
+  background: #edf4ff;
+  border-color: #afcaff;
+}
+.jp .jp-exchange small {
+  color: #7084a0;
+  font-size: 11px;
+}
+.jp-exchange-edit {
+  color: #2563d8;
+}
+.jp-money {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 3px;
+  line-height: 1.3;
+  vertical-align: middle;
+  font-variant-numeric: tabular-nums;
+}
+.jp .jp-money .jp-yuan,
+.jp .jp-profit-percent {
+  display: block;
+  font-size: 11px;
+  line-height: 1.25;
+  color: #45699b;
+  margin: 0;
+  font-weight: 500;
+}
+.jp .jp-money :is(.jp-yen, .jp-yuan) {
+  white-space: nowrap;
+}
+.jp .jp-products td[data-field='price'] .jp-yen {
+  font-weight: 600;
+}
+.jp .jp-products .estimateCell .jp-yen {
+  font-weight: 600;
+}
+.jp .jp-products .estimateCell .jp-yuan {
+  color: inherit;
+}
+.jp .jp-products .estimateCell .jp-money {
+  gap: 1px;
+}
+.jp .jp-products [data-field='searches'] .jp-money {
+  font-size: 11px;
+  margin-top: 3px;
+  color: var(--muted);
+  gap: 1px;
+}
+.jp .jp-products .jp-combined {
+  margin-top: 2px;
+}
+.jp .jp-tile .jp-yuan,
+.jp .j-facts .jp-yuan {
+  font-size: 12px;
+}
+.jp .jp-tile .jp-money {
+  gap: 4px;
+}
+.jp .jp-tile-stats {
+  align-items: baseline;
+}
+.jp .jp-fx-editor {
+  display: grid;
+  gap: 16px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.jp .jp-fx-editor p {
+  font-size: 13px;
+  margin: 0;
+}
+.jp .jp-fx-source {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  background: #f4f8ff;
+  border: 1px solid #e0eafb;
+  border-radius: 10px;
+  padding: 16px;
+}
+.jp-fx-source b,
+.jp-fx-source small {
+  display: block;
+}
+.jp-fx-source b {
+  font-size: 19px;
+  margin: 3px 0;
+}
+.jp-fx-source a {
+  font-size: 13px;
+}
+.jp-fx-editor label {
+  font-weight: 600;
+}
+.jp-fx-editor label span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 6px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.jp .jp-fx-editor input {
+  font-size: 16px;
+}
+.jp-fx-editor .actions {
+  justify-content: flex-end;
+}
+.jp-fx-editor [data-fx-preview] {
+  font-size: 13px;
+  color: #45699b;
+  margin: 7px 0 18px;
+}
+.jp-fx-status {
+  color: #496690;
+  font-size: 13px;
+}
+.jp-fx-status:empty {
+  display: none;
+}
+.jp [data-rules-cny] {
+  display: block;
+  margin-top: 3px;
+  color: #45699b;
+}
+@media (max-width: 730px) {
+  .jp .jp-exchange {
+    font-size: 11px;
+    gap: 3px 6px;
+    padding-inline: 5px;
+  }
+  .jp .jp-tile .jp-yuan {
+    font-size: 11px;
+  }
+  .jp .jp-fx-source {
+    padding: 12px;
+  }
+  .jp .jp-fx-editor .actions {
+    gap: 6px;
+  }
+  .jp .jp-fx-editor .btn {
+    padding-inline: 9px;
+    font-size: 12px;
+  }
+  .jp .jp-fx-editor .jp-fx-source b {
+    font-size: 16px;
+  }
+}
+
+.jp .jp-profit label span {
+  white-space: nowrap;
+}
+.jp .jp-profit .jpf-conversion {
+  display: block;
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #355e98;
+  font-variant-numeric: tabular-nums;
+}
+.jp .jp-profit .jpf-conversion:empty {
+  display: none;
+}
+.jp .jp-profit .jpf-conversion.jpf-loss {
+  color: #b8313c;
+}
+.jp .jp-profit .jpf-rate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  margin: 10px 0 0;
+  color: #657993;
+  font-size: 12px;
+}
+.jp .jp-profit .jpf-rate button {
+  font-size: 12px;
+}
+.jp .jp-profit .jpf-results .jpf-conversion {
+  font-size: 13px;
+}
+.jp .jp-profit .jpf-results strong {
+  line-height: 1.3;
+  margin-top: 3px;
+}
+.jp .jp-money .jp-yuan {
+  font-variant-numeric: tabular-nums;
+}
+@container (max-width: 420px) {
+  .jp .jp-profit .jpf-conversion {
+    font-size: 11px;
+  }
+  .jp .jp-profit label span {
+    gap: 4px;
+    padding-right: 5px;
+  }
+  .jp .jp-profit input {
+    padding-inline: 5px;
+  }
+}

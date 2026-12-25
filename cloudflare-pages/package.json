@@ -1,0 +1,13 @@
+{
+  "name": "blueocean-workbench-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export": "python scripts/export_data.py && python scripts/build_d1_sql.py",
+    "bundle": "node scripts/bundle_worker.mjs",
+    "verify": "node scripts/verify_parity.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
